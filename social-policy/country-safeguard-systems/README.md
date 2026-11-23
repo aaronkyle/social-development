@@ -1,3 +1,15 @@
+# Country safeguard systems research
+
+[Preliminary analysis index](./preliminary-analysis-index.md) · [Source register](./preliminary-analysis-sources.json) · [Historical overview on Applied Anthro](https://applied-anthro.com/social-policy/country-safeguard-systems/)
+
+The preliminary-analysis index now covers all 40 countries represented in the supplied historical CSS capture: 100 listed assessments, 82 recovered assessment pages and 11 recovered matrix PDFs. A further 271 supporting PDFs are preserved in private S3 and catalogued through Docs Archive. Country notes distinguish recovered PDFs, recovered pages, listing-only evidence and areas not shown in the capture.
+
+This repository keeps research notes and source references. The Applied Anthro website develops the historical context and discussion separately. The recovered matrices are labelled **FOR DISCUSSION ONLY**; their historical comparisons do not establish current law or approval to rely on country systems.
+
+## Earlier project note
+
+The following note is retained as part of the collection’s history. References to ongoing work and access reflect that earlier note.
+
 ## What are country safeguard systems?
 
 The term 'country safeguard systems' refers to aspects of a country’s legal and institutional framework that pertain to environmental and social safeguards. This includes laws, regulations, rules, and procedures, as well as national, subnational, or sectoral implementing institutions and agencies.

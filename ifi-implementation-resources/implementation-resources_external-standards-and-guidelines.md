@@ -4,7 +4,7 @@ Selected practical references for social and environmental assessment, engagemen
 
 - American Conference of Governmental Industrial Hygienists (ACGIH). n.d. *[TLV/BEI Guidelines](https://www.acgih.org/science/tlv-bei-guidelines/)*. Online reference and annual publication information.
 
-- Colchester, Marcus, and Sophie Chao. 2014. *[Respecting Free, Prior and Informed Consent: Practical Guidance for Governments, Companies, NGOs, Indigenous Peoples and Local Communities in Relation to Land Acquisition](https://www.fao.org/family-farming/detail/en/c/284553/)*. Governing Tenure Technical Guide 3. Rome: Food and Agriculture Organization of the United Nations.
+- Colchester, Marcus, and Sophie Chao. 2014. *[Respecting Free, Prior and Informed Consent: Practical Guidance for Governments, Companies, NGOs, Indigenous Peoples and Local Communities in Relation to Land Acquisition](https://www.fao.org/family-farming/detail/en/c/284553/)*. Governing Tenure Technical Guide 3. Rome: Food and Agriculture Organization of the United Nations. [Archived publisher page (5 August 2025)](https://web.archive.org/web/20250805133354/https://www.fao.org/family-farming/detail/en/c/284553/).
 
 - Danish Institute for Human Rights. 2020. *[Human Rights Impact Assessment Guidance and Toolbox](https://www.humanrights.dk/tools/human-rights-impact-assessment-guidance-toolbox)*. Copenhagen: Danish Institute for Human Rights.
 
@@ -22,17 +22,17 @@ Selected practical references for social and environmental assessment, engagemen
 
 - Ipieca. 2019. *[Community Development Agreements Guidance](https://www.ipieca.org/resources/community-development-agreements-guidance)*. London: Ipieca.
 
-- National Institute for Occupational Safety and Health (NIOSH). n.d. *[NIOSH Pocket Guide to Chemical Hazards](https://www.cdc.gov/niosh/npg/npg.html)*. Online edition. Centers for Disease Control and Prevention.
+- National Institute for Occupational Safety and Health (NIOSH). n.d. *[NIOSH Pocket Guide to Chemical Hazards](https://www.cdc.gov/niosh/npg/default.html)*. Online edition. Centers for Disease Control and Prevention.
 
-- Occupational Safety and Health Administration. n.d. *[Permissible Exposure Limits: Annotated Tables](https://www.osha.gov/annotated-pels)*. Washington, DC: U.S. Department of Labor.
+- Occupational Safety and Health Administration. n.d. *[Permissible Exposure Limits: Annotated Tables](https://www.osha.gov/annotated-pels)*. Washington, DC: U.S. Department of Labor. [Archived publisher page (10 September 2026)](https://web.archive.org/web/20260910144758/https://www.osha.gov/annotated-pels).
 
-- Office of the United Nations High Commissioner for Human Rights. 2012. *[The Corporate Responsibility to Respect Human Rights: An Interpretive Guide](https://digitallibrary.un.org/record/734366)*. HR/PUB/12/2. New York and Geneva: United Nations.
+- Office of the United Nations High Commissioner for Human Rights. 2012. *[The Corporate Responsibility to Respect Human Rights: An Interpretive Guide](https://digitallibrary.un.org/record/734366)*. HR/PUB/12/2. New York and Geneva: United Nations. [Archived publisher page (14 August 2025)](https://web.archive.org/web/20250814062911/https://digitallibrary.un.org/record/734366).
 
-- Organisation for Economic Co-operation and Development. 2017. *[OECD Due Diligence Guidance for Meaningful Stakeholder Engagement in the Extractive Sector](https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-meaningful-stakeholder-engagement-in-the-extractive-sector_9789264252462-en.html)*. Paris: OECD Publishing.
+- Organisation for Economic Co-operation and Development. 2017. *[OECD Due Diligence Guidance for Meaningful Stakeholder Engagement in the Extractive Sector](https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-meaningful-stakeholder-engagement-in-the-extractive-sector_9789264252462-en.html)*. Paris: OECD Publishing. [Archived publisher page (11 November 2026)](https://web.archive.org/web/20261111075022/https://www.oecd.org/en/publications/oecd-due-diligence-guidance-for-meaningful-stakeholder-engagement-in-the-extractive-sector_9789264252462-en.html).
 
-- Organisation for Economic Co-operation and Development. 2018. *[OECD Due Diligence Guidance for Responsible Business Conduct](https://www.oecd.org/en/publications/2018/02/oecd-due-diligence-guidance-for-responsible-business-conduct_c669bd57.html)*. Paris: OECD Publishing.
+- Organisation for Economic Co-operation and Development. 2018. *[OECD Due Diligence Guidance for Responsible Business Conduct](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/02/oecd-due-diligence-guidance-for-responsible-business-conduct_c669bd57/15f5f4b3-en.pdf)*. Paris: OECD Publishing.
 
-- Organisation for Economic Co-operation and Development and Food and Agriculture Organization of the United Nations. 2016. *[OECD-FAO Guidance for Responsible Agricultural Supply Chains](https://www.oecd.org/en/publications/2016/10/oecd-fao-guidance-for-responsible-agricultural-supply-chains_g1g63c3a.html)*. Paris: OECD Publishing.
+- Organisation for Economic Co-operation and Development and Food and Agriculture Organization of the United Nations. 2016. *[OECD-FAO Guidance for Responsible Agricultural Supply Chains](https://www.oecd.org/en/publications/2016/10/oecd-fao-guidance-for-responsible-agricultural-supply-chains_g1g63c3a.html)*. Paris: OECD Publishing. [Archived publisher page (18 May 2026)](https://web.archive.org/web/20260518083102id_/https://www.oecd.org/en/publications/2016/10/oecd-fao-guidance-for-responsible-agricultural-supply-chains_g1g63c3a.html).
 
 - Stephenson, Peter J., and Giulia Carbone. 2021. *[Guidelines for Planning and Monitoring Corporate Biodiversity Performance](https://iucn.org/resources/publication/guidelines-planning-and-monitoring-corporate-biodiversity-performance)*. Gland: International Union for Conservation of Nature.
 

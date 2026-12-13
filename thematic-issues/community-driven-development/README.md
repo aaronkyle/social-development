@@ -1,3 +1,40 @@
+# Community-driven development
+
+Community-driven development (CDD) gives community groups meaningful control over development decisions and resources. It is different from informing people about a project, seeking comments, providing a corporate donation, or asking volunteers to collect monitoring data. The defining questions are who can decide, what they control, and to whom they are accountable.
+
+Sourcebook chapter 9 describes the case for CDD and the conditions needed to support it. Its proposals should be read alongside Mansuri and Rao's later review, *Localizing Development* (2013), which examines how participation interacts with context, inequality, local elites and the state. Neither source supports assuming that a committee or a grant automatically produces inclusive decisions.
+
+## Establish the actual delegation
+
+Describe the resources and decisions transferred: identifying priorities, choosing designs, selecting contractors, managing funds, verifying work, or maintaining an asset. Record restrictions, approval powers and rights of appeal. If an external institution retains all material choices, describe the activity as engagement or consultation rather than CDD.
+
+A community is not a single actor. Identify residents, tenants, seasonal users, customary groups, workers and people living outside the settlement who depend on its resources. Ask how representatives are chosen and replaced; how women, younger people and less influential groups can influence priorities; and how dissent is protected. Avoid treating recognition by one authority as sufficient evidence of legitimacy for every affected group.
+
+## Design accountability around power and delivery
+
+Transparent budgets help, but information alone does not create the ability to challenge a decision. People need an accessible explanation of the choice, an opportunity to question it, protection from retaliation and an institution able to act on a substantiated concern. Publish decisions and reasons in locally usable forms, while protecting personal and sensitive information.
+
+Examine the institutions surrounding the community organization. Who holds legal authority over land and procurement? Who owns the completed asset? Who pays for maintenance? Can local government supply staff or operating funds? Small grants can create an infrastructure obligation without a viable service if these questions are deferred. See [governance and accountability](https://applied-anthro.com/thematic-issues/governance-and-accountability/index.html).
+
+An illustrative water-point program might delegate site selection and maintenance funds. Evaluation should then ask whether different users influenced the location, whether fees exclude particular households, whether the committee accounts for expenditure, and whether the facility works through the dry season. Counting meetings and completed water points would leave these questions unanswered.
+
+## Distinguish community monitoring from community control
+
+Community-based monitoring can contribute knowledge about environmental change, resource use and service performance. It does not necessarily give participants control over a budget or project design. Specify which observations will affect which decisions, who owns the data, whether participants are compensated, and how results are returned. Local or Indigenous knowledge should not become open project data simply because it has been shared with a researcher.
+
+The Arctic materials collected below concern community-based monitoring and knowledge. They remain valuable for their own contexts; they are not presented as evaluations of all CDD programs or as proof that a particular model transfers unchanged. Compare them with the [monitoring and learning guide](https://applied-anthro.com/thematic-issues/monitoring-and-learning/index.html), and use the [FPIC discussion](../fpic/FPIC_definitions.md) where consent requirements are relevant.
+
+
+## Sources
+
+Dongier, Philippe, Julie Van Domelen, Elinor Ostrom, Andrea Rizvi, Wendy Wakeman, Anthony Bebbington, Sabina Alkire, Talib Esmail, and Margaret Polski. 2002. “[Community-Driven Development](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf#page=315).” In *A Sourcebook for Poverty Reduction Strategies*, edited by Jeni Klugman, vol. 1, chap. 9. Washington, DC: World Bank.
+
+Mansuri, Ghazala, and Vijayendra Rao. 2013. [*Localizing Development: Does Participation Work?*](https://documents1.worldbank.org/curated/en/461701468150309553/pdf/NonAsciiFileName0.pdf). Washington, DC: World Bank.
+
+## Earlier community-based monitoring collection
+
+The existing publication descriptions and language links are retained below. Their older links and publication contexts should be checked when selecting a particular instrument.
+
 
 Examples:
 
@@ -52,7 +89,7 @@ Examples:
 
 ### [A Strategy for Facilitating and Developing Community-based Monitoring: Approaches in Arctic Biodiversity Monitoring](https://www.caff.is/community-based-monitoring/community-based-monitoring-publications/51-a-strategy-for-facilitating-and-developing-community-based-monitoring-approaches)
 
-![|100x144](https://www.caff.is/images/_Organized/document_covers/Strategy_CBM.JPG)A strategy for integrating Arctic community-based monitroing efforts into the Circumpolar Biodiversity Monitoring Program (CBMP). 
+![|100x144](https://www.caff.is/images/_Organized/document_covers/Strategy_CBM.JPG)A strategy for integrating Arctic community-based monitroing efforts into the Circumpolar Biodiversity Monitoring Program (CBMP).
 
 [Available in Russian / на русском языке](https://www.caff.is/images/_Organized/Publications/Russian_documents/Community_Based_Monitoring_Strategy_Russian_March_2008.pdf)
 
@@ -63,7 +100,7 @@ Examples:
 
 ![|100x141](https://www.caff.is/images/_Organized/document_covers/cbmp5yrimple.JPG)Description of the main activities and focus of the Circumpolar Biodiversity Monitoring Program (CBMP) from March 2008-2013.
 
- 
+
 
 [Available in Russian / на русском языке](https://www.caff.is/images/_Organized/Publications/Russian_documents/CBMP_5_Year_Implementation_Plan_Russian_March_2008.pdf)
 
@@ -95,10 +132,9 @@ Examples:
 
 ![|100x142](https://www.caff.is/images/_Organized/document_covers/CBM_Handbook_2010.JPG)A broad assessment of community based monitoring for diverse audiences that explores different community based monitoring programs in an effort to highlight the best and most successful practices of each. It is also designed for use as a framework for custom-tailoring specific community-based monitoring projects, and as an application to monitoring efforts in non-Arctic regions.
 
- 
+
 
 [Available in Chinese](https://www.caff.is/images/_Organized/Publications/Other_Languages/CMB_Handbook_Chinese_Version_May_2014.pdf)
-
 
 
 ### References:

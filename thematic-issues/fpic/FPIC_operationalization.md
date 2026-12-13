@@ -1,10 +1,10 @@
 # Operationalising FPIC
 
-How can (and do) financial lenders ensure that Indigenous Peoples' rights to free, prior and informed consent are meaningfully recognized in development practices? This article identifies some different facets of the concept of 'FPIC' and offers some recommendations for how the *principle* of FPIC can be operationalized via policy provisions and practice approaches.
+How can (and do) financial lenders ensure that Indigenous Peoples' rights to free, prior and informed consent are meaningfully recognized in development practices? This article identifies some different facets of the concept of 'FPIC' and offers some recommendations for how the *principal* of FPIC can be operationalized via policy provisions and practice approaches.
 
 by Aaron Kyle Dennis<br />
-<span style="font-size:small;">Published 2011-Feb-23 by Cross-Cultural Consulting Services, PLCC.</span><br />
-<span style="font-size:small;">[Attribution; Share Alike](http://creativecommons.org/licenses/by-sa/3.0/us/)</span>
+<span>Published 2011-Feb-23 by Cross-Cultural Consulting Services, PLCC.</span><br />
+<span>[Attribution; Share Alike](http://creativecommons.org/licenses/by-sa/3.0/us/)</span>
 
 <p>&nbsp;</p>
 
@@ -13,12 +13,12 @@ by Aaron Kyle Dennis<br />
 Substantively, the principle of free, prior and informed consent recognizes indigenous peoples’ inherent and prior rights to their lands and resources and respects their legitimate authority to require that third parties enter into an equal and respectful relationship with them based on the principle of informed consent. Procedurally, free, prior and informed consent requires processes that allow and support meaningful choices by indigenous peoples about their development path.
 </blockquote>
 
-&mdash; <cite><span style="font-size:small;">Antoanella-Iulia Motoc; Tebtebba Foundation <a href="#ref,Motoc,Tebtebba">[1]</a></span></cite>
+&mdash; <cite><span>Antoanella-Iulia Motoc; Tebtebba Foundation <a href="#ref,Motoc,Tebtebba">[1]</a></span></cite>
 
 
 ## FPIC as an “operational requirement”
 
-Toward substantively respecting Indigenous Peoples’ right to [free, prior and informed consent](./FPIC_definitions.md) (FPIC), development financial institutions mandate that potential borrowers demonstrate compliance with procedural (operational) requirements [read: ‘policy’]. Borrower eligibility for financing is assessed at different ‘checkpoints’ and (ostensibly) lenders tailor their loan conditions to each specific project initiative—accounting for differentiated forms of risk (social, environmental, financial, etc.).
+Toward substantively respecting Indigenous Peoples’ right to [free, prior and informed consent](https://applied-anthro.com/thematic-issues/fpic/FPIC_operationalization.html) (FPIC), development financial institutions mandate that potential borrowers demonstrate compliance with procedural (operational) requirements [read: ‘policy’]. Borrower eligibility for financing is assessed at different ‘checkpoints’ and (ostensibly) lenders tailor their loan conditions to each specific project initiative—accounting for differentiated forms of risk (social, environmental, financial, etc.).
 
 One challenge faced by the policy makers at development financial institutions is how in their sequences of procedural checkpoints one can demonstrate that a project has achieved the free-prior and informed consent of affected communities. More critical still, to what are these communities consenting?
 
@@ -28,8 +28,8 @@ Take, for example, the challenge of demonstrating just “prior” consent. Woul
 ## FPIC as “participation methodology”
 
 <a id="Support_Group"></a><blockquote>The key principle with regard to consultation is the establishment of mechanisms that ensure that communities are able to give their free, prior and informed consent to activities affecting them after a process that takes into account their own methods of decision-making.</blockquote>
-<div style="margin-left: 2em;">
-&mdash;<cite><span style="font-size:small;">Inter-Agency Support Group on Indigenous Issues <a href="#ref,Support_Group">[2]</a>
+<div>
+&mdash;<cite><span>Inter-Agency Support Group on Indigenous Issues <a href="#ref,Support_Group">[2]</a>
 </span></cite></span>
 </div>
 <br />
@@ -64,14 +64,14 @@ An analysis of international law and international formulations of FPIC suggests
 * United Nations organizations and other intergovernmental organizations that undertake studies on the impact of projects to be implemented in indigenous peoples’ territories.
 * policies and legislation dealing with or affecting indigenous peoples.
 * any policies or programmes that may lead to the removal of their children, or their removal, displacement or relocation from their traditional territories.
- 
+
 
 ## Citations
- 
+
 <a href="#Motoc,Tebtebba">[↑Ref. 1]</a><a id="ref,Motoc,Tebtebba">&nbsp;</a> Quote from a preliminary working paper on the principle of free, prior and informed consent, submitted to the UN Commission on Human Rights, Working Group on Indigenous Populations (twenty-second session). Document ID: E/CN.4/Sub.2/AC.4/2004/4 (08 July 2004).
 Available at: http://www2.ohchr.org/english/issues/indigenous/docs/wgip22/4.pdf
 
- 
+
 <a href="#Support_Group">[↑Ref. 2]</a><a id="ref,Support_Group">&nbsp;</a>“Report of the Inter-Agency Support Group on Indigenous Issues on its 2004 session” [Annex III: Technical Position Paper] Document ID: E/C.19/2005/2 (14 February 2005).
 
 Available at: http://daccess-dds-ny.un.org/doc/UNDOC/GEN/N05/237/10/PDF/N0523710.pdf?OpenElement;

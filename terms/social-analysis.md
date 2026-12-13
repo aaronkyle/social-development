@@ -4,8 +4,27 @@ date: 2005-12-06
 category: terminology
 tags: meta-phenomenon, field of practice
 slug: social-analysis
-summary: the practice of analyzing a situation or social issue, problem or trend through objective, systematic exploration&mdash;often with the aim of prompting change
+summary: "Social analysis is the systematic examination of social conditions, institutions, relationships and processes to understand a situation or proposed intervention"
 ---
+
+# Social analysis
+
+## Definition
+
+Social analysis is the systematic examination of social conditions, institutions, relationships and processes to understand a situation or proposed intervention; it considers whose interests and experiences are represented and how benefits, risks and opportunities may be distributed.
+
+*Adapted definition; the cited source retains its own wording and scope.*
+
+## Sources
+
+World Bank. 2013. “[Design & Implementation: Economic and Social Analysis](http://www.worldbank.org/en/topic/communitydrivendevelopment/brief/cdd-economic-social-analysis).” June 6.
+
+World Bank. n.d. “[Glossary of Key Terms](https://web.archive.org/web/20220327060526/http://web.worldbank.org/archive/website01028/WEB/0__CO-32.HTM).” *Social Analysis*. Internet Archive snapshot, March 27, 2022; retrieved November 15, 2026.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/social-analysis.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!---
 ---
@@ -157,3 +176,5 @@ World Bank. Social Analysis.[Home > Topics > Social Development > Social Analysi
 [Social Analysis in the Urban Sector: A Guidance Note](http://siteresources.worldbank.org/EXTSOCIALDEVELOPMENT/Resources/244362-1164107274725/3182370-1164107324437/Social_Analysis_in_the_Urban_Sector.pdf?resourceurlname=Social_Analysis_in_the_Urban_Sector.pdf)
 
 -->
+
+</details>

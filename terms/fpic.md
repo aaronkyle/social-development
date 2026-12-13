@@ -4,9 +4,53 @@ date: 2005-12-06 09:08
 category: terminology
 tags:
 slug: fpic
-summary: ""
+summary: "Free, prior and informed consent is a process through which affected Indigenous Peoples reach a collective decision about proposed activities on the basis of timely, accessible information and culturally appropriate deliberation, without coercion. The applicable framework determines when consent is required and how it is established; consultation alone does not demonstrate consent."
 status: draft
 ---
+
+# Free prior and informed consent
+
+## Definition
+
+Free, prior and informed consent is a process through which affected Indigenous Peoples reach a collective decision about proposed activities on the basis of timely, accessible information and culturally appropriate deliberation, without coercion. The applicable framework determines when consent is required and how it is established; consultation alone does not demonstrate consent.
+
+*Reconciled working definition; the cited institutions and editions remain distinct.*
+
+## Sources
+
+-->
+
+<a href="#UNDRIP_framework_2008,alt">[↑Ref. 4]</a><a id="ref,UNDRIP_framework_2008,alt">&nbsp;</a>Also presented to: the UN Expert Seminar on Indigenous Peoples’ Permanent Sovereignty over Natural Resources and their Relationship to Land in Geneva (January 2006); the 2nd United Nations Expert Seminar on Treaties, Agreements and Constructive Arrangements between States and Indigenous Peoples in Samson Cree Nation, Alberta Canada (November 2006); the Mining and Indigenous Peoples Issues Roundtable (Sydney Australia, January 2008) organized by the World Conservation Union (IUCN) and the International Council on Mining and Metals (ICMM); and most recently, the Symposium on the Implementation of the United Nations Declaration on the Rights of Indigenous Peoples co-hosted by the Assembly of First Nations and the First Nations Leadership Council, (Vancouver Canada, February 2008).
+
+<a href="#UNDRIP_framework_2008">[↑Ref. 3]</a><a id="ref,UNDRIP_framework_2008">&nbsp;</a> International Indian Treaty Council. 2008. “The UN Declaration on the Rights of Indigenous Peoples, Treaties and the Right to Free, Prior and Informed Consent - The Framework For a New Mechanism for Reparations, Restitution and Redress.” Submitted March 9, 2008 as a Conference Room Paper for the United Nations Permanent Forum on Indigenous Issues at its Seventh Session (New York 21 April - 2 May 2008).
+
+Available for download at:
+<a href="http://www.un.org/esa/socdev/unpfii/documents/E_C19_2008_CRP_12.doc">http://www.un.org/esa/socdev/unpfii/documents/E_C19_2008_CRP_12.doc</a>
+
+<a href="#UN_IP_2005">[↑Ref. 1]</a><a id="fn,UN_IP_2005">&nbsp;</a>United Nations Economic and Social Council. 2005. Report of the International Workshop on Methodologies regarding Free, Prior and Informed Consent and Indigenous Peoples (New York, 17-19 January 2005). [E/C.19/2005/3; Distr: General, 17 February 2005.] Endorsed by the UN Permanent Forum on Indigenous Issues at its Fourth Session (New York, 16-27 May 2005).
+
+Document accessible from link at:
+<span title="Source reference no longer available">http://social.un.org/index/IndigenousPeoples/MeetingsandWorkshops/InternationalWorkshoponFPIC.aspx</span>.
+
+<!---
+
+International Finance Corporation. 2012. "Guidance Note 7: Indigenous Peoples." Performance Standards and Guidance Notes - 2012 Edition. Washington D.C.: International Finance Corporation. Available online at: http://www.ifc.org/wps/wcm/connect/50eed180498009f9a89bfa336b93d75f/Updated_GN7-2012.pdf?MOD=AJPERES [Accessed 02 November 2013].
+
+International Finance Corporation. 2012. *[Performance Standards on Environmental and Social Sustainability](https://www.ifc.org/content/dam/ifc/doc/2010/2012-ifc-performance-standards-en.pdf)*. January 1. Washington, DC: International Finance Corporation.
+
+<a href="#Tebtebba_2005">[↑Ref. 2]</a><a id="ref,Tebtebba_2005"></a>United Nations Commission on Human Rights. 2005. “Standard-Setting: Legal Commentary On The Concept Of Free, Prior And Informed Consent” [[E/CN.4/Sub.2/AC.4/2005/WP.1]; Distr. Restricted, 14 July 2005], an expanded working paper offering guidelines to govern the practice of implementation of the principle of free, prior and informed consent of indigenous peoples in relation to development affecting their lands and natural resources submitted by Mrs. Antoanella-Iulia Motoc and the Tebtebba Foundation to the Working Group on Indigenous Populations, Sub-Commission on the Promotion and Protection of Human Rights at its Twenty-Third Session (18-22 July 2005).
+
+Available online at:
+http://www2.ohchr.org/english/issues/indigenous/docs/wgip23/WP1.doc.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/fpic.html#sources).
+
+## Related terms
+
+[consultation](./consultation.md) · [engagement](./engagement.md) · [stakeholders](./stakeholders.md) · [stakeholder analysis](./stakeholder-analysis.md) · [informed consultation and participation](./informed-consultation-and-participation.md) · [good faith negotiations](./good-faith-negotiations.md)
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 
@@ -191,3 +235,5 @@ Available for download at:
 International Finance Corporation. 2012. "Guidance Note 7: Indigenous Peoples." Performance Standards and Guidance Notes - 2012 Edition. Washington D.C.: International Finance Corporation. Available online at: http://www.ifc.org/wps/wcm/connect/50eed180498009f9a89bfa336b93d75f/Updated_GN7-2012.pdf?MOD=AJPERES [Accessed 02 November 2013].
 
 -->
+
+</details>

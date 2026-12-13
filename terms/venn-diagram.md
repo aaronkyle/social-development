@@ -5,8 +5,29 @@ category: terminology
 tags: tools,
 slug: venn-diagrams
 status: draft
-summary:
+summary: "A Venn diagram uses overlapping or related shapes to represent relationships among sets, actors or interests"
 ---
+
+# Venn diagram
+
+## Definition
+
+A Venn diagram uses overlapping or related shapes to represent relationships among sets, actors or interests; in participatory stakeholder analysis, size, overlap and proximity may be used by agreement to discuss importance, shared interests and interaction.
+
+## Sources
+
+Food and Agriculture Organization of the United Nations. n.d. “<span title="Source reference no longer available">Venn Diagram on Institutions: An Example from a Participatory Household Food Security and Nutrition Project in Ethiopia</span>.” *Field Tools @ Participation*.
+
+International Institute for Sustainable Development. n.d. “<span title="Source availability unconfirmed">Venn Diagrams, Webs and Trees</span>.” Original publication date unverified; the legacy source location has not been recovered.
+
+International Institute of Rural Reconstruction. 1998. *Participatory Methods in Community-Based Coastal Resource Management*. 3 vols. Silang, Cavite, Philippines: International Institute of Rural Reconstruction.
+
+<span title="Original citation location; source recovered at the linked location"></span>Wilde, Vicki. 2001. *[Field Level Handbook](https://www.fao.org/4/ak214e/ak214e00.pdf)*. Socio-Economic and Gender Analysis Programme. Rome: Food and Agriculture Organization of the United Nations.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/venn-diagram.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 ## Venn or Chapatti Diagram / Institutional analysis
 
@@ -23,3 +44,5 @@ The Venn diagram is often referred to as a chapatti diagram in participatory res
 * SEAGA (2001), [Field Level Handbook](http://www.fao.org/sd/seaga/downloads/Eng/Field_Engl.2002.pdf)], Socio-Economic and Gender Analysis Programme, [[Food and Agriculture Organisation]] [[Food and Agriculture Organisation | (FAO)]]
 * IIRR, Participatory Methods in Community-Based Coastal Resource Management, 3 vols., International Institute of Rural Reconstruction, Silang, Cavite, Philippines, 1998
 * IISD Venn diagrams, webs and trees [IISD Venn Diagrams](http://iisd1.iisd.ca/casl/CASLGuide/RepRel.htm#Venn)
+
+</details>

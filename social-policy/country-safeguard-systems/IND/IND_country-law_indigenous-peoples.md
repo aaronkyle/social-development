@@ -1,3 +1,6 @@
+***
+---
+
 ## Legislation Pertinent to Indigenous Peoples
 
 | Year | Law |

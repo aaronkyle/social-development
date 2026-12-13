@@ -4,6 +4,10 @@
 
 ## Good Practice Notes & Handbooks
 
+The [IFC resource catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_ifc.html) brings these and other publications together. Keep the policy edition separate from the date of implementation guidance: the 2023 resettlement handbook explains practice under PS5; it is not a new edition of that Performance Standard.
+
+* [Good Practice Handbook: Land Acquisition and Involuntary Resettlement](https://www.ifc.org/en/insights-reports/2023/handbook-land-acquisition-and-involuntary-resettlement) (2023). Covers planning, compensation, livelihood restoration, implementation, and monitoring. The 2002 handbook below remains a separate historical publication.
+
 * [Stakeholder Engagement: A Good Practice Handbook for Companies Doing Business in Emerging Markets](https://www.ifc.org/en/insights-reports/2000/publications-handbook-stakeholderengagement--wci--1319577185063 "original URL: http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_StakeholderEngagement_Full/$FILE/IFC_StakeholderEngagement.pdf")
 * [Handbook on Stakeholder Engagement](https://www.ifc.org/en/insights-reports/2000/publications-handbook-stakeholderengagement--wci--1319577185063 "original URL: http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_Handbook_StakeholderEngagement")
 * [Handbook on Doing Better Business through Effective Public Consultation](https://www.ifc.org/en/insights-reports/1990/publications-handbook-doingbetterbusiness--wci--1319576642349 "original URL:http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_Handbook_DoingBetterBusiness")

@@ -4,8 +4,43 @@ date: 2005-10-23 21:20
 category: terminology
 tags: disclosure, ADB, IFC, IFC PS1, World Bank
 slug: disclosure
-summary: the act of disseminating information.
+summary: "Disclosure is the provision of relevant information to affected people, other stakeholders, or the public; in environmental and social practice, it enables people to understand proposed activities, risks, impacts and decisions, and to participate on an informed basis. It includes proactive publication and responses to requests, with timing, accessibility, language and any limits on disclosure governed by the applicable policy."
 ---
+
+# Disclosure
+
+## Definition
+
+Disclosure is the provision of relevant information to affected people, other stakeholders, or the public; in environmental and social practice, it enables people to understand proposed activities, risks, impacts and decisions, and to participate on an informed basis. It includes proactive publication and responses to requests, with timing, accessibility, language and any limits on disclosure governed by the applicable policy.
+
+*Reconciled working definition; the cited institutions and editions remain distinct.*
+
+## Discussion
+
+Disclosure operates at two levels: an institution’s responsibility to make its own records available, and a project proponent’s responsibility to provide affected people with usable project information. The ADB 2011 and IFC 2012 information policies address the former; ADB’s 2009 safeguards, IFC Performance Standard 1 and World Bank ESS10 specify the latter.
+
+The sources differ in who must disclose, which information is covered, and when and how it must be made accessible. The working definition identifies their shared purpose without reducing disclosure to posting a document online. The linked source records retain the detailed responsibilities, timing requirements and qualifications of each cited edition.
+
+## Sources
+
+“PCDP Glossary.” 2013. English–Indonesian Abadi project workbook, October 31. Compiler unverified. Retained original spreadsheet; citations within it are secondary attributions.
+
+Asian Development Bank. 2009. *[Safeguard Policy Statement](https://www.adb.org/sites/default/files/institutional-document/32056/safeguard-policy-statement-june2009.pdf)*. Manila: Asian Development Bank.
+
+Asian Development Bank. 2011. *[Public Communications Policy 2011: Disclosure and Exchange of Information](https://www.adb.org/documents/pcp-2011)*. Manila: Asian Development Bank.
+
+<span id="citation-ifc-glossary-2006"></span>International Finance Corporation. 2006. “<span title="Source reference no longer available">Glossary of Terms</span>.” *IFC Policy & Performance Standards and Guidance Notes*. Washington, DC: International Finance Corporation.
+
+<span></span>International Finance Corporation. 2012. *[Access to Information Policy](https://www.ifc.org/en/insights-reports/2012/ifc-access-to-information-policy)*. Washington, DC: International Finance Corporation.
+
+International Finance Corporation. 2012. *[Performance Standards on Environmental and Social Sustainability](https://www.ifc.org/content/dam/ifc/doc/2023/ifc-performance-standards-2012-en.pdf)*. January 1. Washington, DC: International Finance Corporation.
+
+World Bank. 2016. *[Environmental and Social Framework](https://thedocs.worldbank.org/en/doc/837721522762050108-0290022018/original/ESFFramework.pdf)*. ©2017 publication. Washington, DC: World Bank.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/disclosure.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 The term **disclosure** refers to the act of disseminating information. Disclosure may occur through various means, including (but not limited to) dissemination of written/printed materials, audio-visual media, and person-to-person interactions.
 
@@ -82,3 +117,5 @@ If your interested to learn more about how social policy is articulated among de
 * International Finance Corporation *[Access to Information Policy (AIP)](https://disclosures.ifc.org/#/accessInfoPolicy)* Washington D.C.: World Bank Group
 * International Finance Corporation *[Environmental and Social Performance Standards and Guidance Notes](http://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/ifc+sustainability/our+approach/risk+management/performance+standards/environmental+and+social+performance+standards+and+guidance+notes)* Washington D.C.: World Bank Group
 World Bank. 2016. *[Environmental and Social Framework](http://web.worldbank.org/WBSITE/EXTERNAL/PROJECTS/EXTPOLICIES/EXTSAFEPOL/0,,menuPK:584441~pagePK:64168427~piPK:64168435~theSitePK:584435,00.html)* Washington D.C.: World Bank Group
+
+</details>

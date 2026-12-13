@@ -4,9 +4,58 @@ date: 2005-12-06 09:08
 category: terminology
 tags:
 slug: international-law
-summary: The term **international law** commonly refers to a body of rules, norms, and standards that govern the conduct of independent nations in their relationships with one another.
+summary: "International law comprises rules and obligations governing relations among states and other recognized international actors; in this application, claims of legal obligation are distinguished from policy commitments, interpretive decisions and nonbinding guidance, with the relevant source and actor identified."
 status: draft
 ---
+
+# International law
+
+## Definition
+
+International law comprises rules and obligations governing relations among states and other recognized international actors; in this application, claims of legal obligation are distinguished from policy commitments, interpretive decisions and nonbinding guidance, with the relevant source and actor identified.
+
+*Adapted definition; the cited source retains its own wording and scope.*
+
+## Sources
+
+<span id="source-note-8"></span>"C-26/62 Van Gend en Loos v. Nederlanse Administratie Der Belastingen". Eur-Lex. Retrieved 2007-01-19.
+
+“PCDP Glossary.” 2013. English–Indonesian Abadi project workbook, October 31. Compiler unverified. Retained original spreadsheet; citations within it are secondary attributions.
+
+<span id="source-note-17"></span>*Asylum Case (Colombia v Peru)* [1950] ICJ Rep 266 at 277; *Advisory Opinion on the Legality of the Threat or Use by a State of Nuclear Weapons in Armed Conflict* [1996] ICJ Reports 226.
+
+<span id="source-note-10"></span>[<span title="Source reference no longer available">http://www.icj-cij.org/documents/index.php?p1=4&amp;p2=2&amp;p3=0</span> Statute of the International Court of Justice] CHAPTER II - COMPETENCE OF THE COURT, Article 38
+
+<span id="source-note-11"></span>D’Amato, A. 1971. *The Concept of Custom in International Law*. Ithaca, NY: Cornell University Press. P. 88.
+
+<span id="source-note-21"></span>*Fisheries Case (United Kingdom v Norway) (Judgment)* [1951] ICJ Reports 116, at 131.
+
+<span id="source-note-14"></span>*Fisheries Jurisdiction Case (United Kingdom v Iceland) (Merits)* [1974] ICJ Reports 3 at 50.
+
+[FN1](): [Merriam-Webster.com](http://www.m-w.com). Springfield: Merriam-Webster, Inc. Available online at: http://www.merriam-webster.com/dictionary/international%20law  [Accessed: 22 October 2013].
+
+Houghton Mifflin Company. 2000. “International Law.” *The American Heritage Dictionary of the English Language*. 4th ed. Reproduced in *The Free Dictionary*; updated 2009. Accessed September 13, 2011.
+
+<span id="source-note-15"></span>*North Sea Continental Shelf Cases (Federal Republic of Germany v Denmark; Federal Republic of Germany v Netherlands*) [1969] ICJ Reports 4 at 42.
+
+<span id="source-note-5"></span>Office of the United Nations High Commissioner for Human Rights. n.d. “[International Human Rights Law](https://www.ohchr.org/en/instruments-and-mechanisms/international-human-rights-law).” Accessed November 14, 2026.
+
+<span id="source-note-13"></span>See *Case Concerning Military and Paramilitary Activities in and against Nicaragua (Nicaragua v United States of America) (Merits)* [1986] ICJ Reports 14.
+
+<span id="source-note-9"></span>Slomanson, William. 2011. *Fundamental Perspectives on International Law*. Boston: Wadsworth. Pp. 4–5.
+
+The [Merriam-Webster Inc. 2013 definition of 'international law'](http://www.merriam-webster.com/dictionary/international%20law International Law) suggests that the term refers princiaply to agreements "regarded and accepted as binding in relations between [states](https://applied-anthro.com/terms/international-law.html)".[FN1](#) If adopting this definition, however, one must carefully differentiate between binding forms of 'law' another other aspects of '[jurisprudence](https://applied-anthro.com/terms/international-law.html)'.
+
+The term was coined by Jeremy Bentham in "Introduction to the Principles of Morals and Legislation" in 1780. See Bentham, Jeremy (1789), An Introduction to the Principles of Morals and Legislation, London: T. Payne, p. 6, retrieved 2012-12-05.
+
+<span id="source-note-12"></span>Thirlway, H. 1972. *International Customary Law and Its Codification*. Leiden: A. W. Sijthoff. P. 58.
+
+<span id="source-note-4"></span>United Nations. n.d. “<span title="Source reference no longer available">International Law</span>.” *Global Issues*.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/international-law.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <ref> "international law". The Free Dictionary. The American Heritage® Dictionary of the English Language, Fourth Edition copyright ©2000 by Houghton Mifflin Company. Updated in 2009. Retrieved 13 September 2011.</ref> <ref>The term was coined by Jeremy Bentham in "Introduction to the Principles of Morals and Legislation" in 1780. See Bentham, Jeremy (1789), An Introduction to the Principles of Morals and Legislation, London: T. Payne, p. 6, retrieved 2012-12-05</ref>
 
@@ -338,3 +387,5 @@ The [Merriam Webster Inc. 2013 definition of 'international law'](http://www.mer
 * [Official United Nations website](http://www.un.org)
 * [Official UN website on International Law](http://www.un.org/law)
 * [Official website of the International Court of Justice](http://www.icj-cij.org/)
+
+</details>

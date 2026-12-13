@@ -1,3 +1,27 @@
+# India: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined India’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover involuntary resettlement and environment. The wider legal bibliography also includes Indigenous Peoples references.
+
+## Country context
+
+The country research connects environmental decision-making, land acquisition and the recognition of community and forest rights. These areas involve different institutions and kinds of entitlement, so a single national equivalence label cannot establish how an affected household will be treated.
+
+The land-acquisition work follows the transition from the 1894 Act to the [2013 land acquisition, rehabilitation and resettlement Act](https://www.indiacode.nic.in/bitstream/123456789/2121/1/A2013-30.pdf) and associated rules. The analysis needs to distinguish landowners and other affected families, valuation and compensation, and the delivery of rehabilitation and livelihood measures. State-level implementation and the edition applicable to a particular acquisition remain part of that enquiry.
+
+Constitutional, PESA and forest-rights references also connect legal recognition with customary use and collective decision-making. Those questions belong alongside the environmental and resettlement analysis, with attention to which institution can recognise a claim, implement a commitment or provide a remedy.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/IND/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # India: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -25,5 +49,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 
 - India: Involuntary Resettlement Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/india/involuntary-resettlement/india-involuntary-resettlement`
 - India: Environment Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/india/environment/india-environment-equivalence-assessment`
+
+</details>
 
 </details>

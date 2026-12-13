@@ -4,9 +4,60 @@ date: 2005-10-20 03:38
 category: terminology
 tags:
 slug: sacred-sites
-summary: ""
+summary: "places recognized by the people or communities concerned as having particular spiritual or religious significance; may include natural features, built structures, and connected landscapes"
 status: draft
 ---
+
+# Sacred sites
+
+## Definition
+
+Sacred sites are places—including natural features, built structures, and connected landscapes—that the people or communities concerned recognize as having particular spiritual or religious significance; their meaning may be expressed through ancestral relationships, ceremonial practices, customary uses, or responsibilities of care.
+
+*Working definition for this discussion of social policy.*
+
+*Reconciled working definition; the cited institutions and editions remain distinct.*
+
+## Discussion
+
+### Recognition and meaning
+
+The word *sacred* brings different traditions into a shared discussion, but it does not describe a single, universal category. The account should begin with the meanings and terms used by the people concerned, including those with customary knowledge or custodial responsibilities. These meanings may involve spiritual presence, religious observance, ancestors, origin narratives, or obligations of care. Allowable uses and access rules vary between traditions and between sites. [Thorley and Gunn](https://applied-anthro.com/terms/sacred-sites.html#sources) and the [Sacred Land Film Project](https://applied-anthro.com/terms/sacred-sites.html#sources) explain why a definition based only on recognizable religious buildings or public rituals is too limited.
+
+### Places, relationships, and continuity
+
+A site may be a distinct feature or part of a wider landscape; routes, surrounding land or water, and relationships between places may be important to its meaning. Its significance may be difficult to infer from appearance alone. Descriptions should distinguish physical features from the relationships and practices attributed to them, and should record differences in perspective where these are relevant. Patterns of use may also be seasonal, restricted, historical, or interrupted. The working definition therefore allows a place to be understood through both its material setting and its continuing or remembered relationships. [Thorley and Gunn](https://applied-anthro.com/terms/sacred-sites.html#sources) provide the broader conceptual account.
+
+### Scope in social policy and assessment
+
+Different sources address different questions. IUCN's category of [sacred natural sites](https://applied-anthro.com/terms/sacred-sites.html#sources) concerns land and water; the World Bank's [heritage classification](https://applied-anthro.com/terms/sacred-sites.html#sources) includes burial sites and places of religious or spiritual significance. The [1996 U.S. executive order](https://applied-anthro.com/terms/sacred-sites.html#sources) supplies a deliberately narrower definition for its federal-land context. These formulations retain their own scope when used as comparisons.
+
+For social-policy analysis, the record should identify who attributes significance, how that account was obtained, and which relationships or uses may be affected by an intervention. Custodians' protocols also matter when documenting a place: some information may be restricted, and a useful record need not disclose sensitive locations or practices publicly. IUCN's [guidance on confidentiality and demarcation](https://applied-anthro.com/terms/sacred-sites.html#sources) addresses this issue directly. Questions of ownership, access, formal protection, and project obligations remain distinct inquiries under the relevant framework.
+
+## Sources
+
+Asian Development Bank. 2003. “Cultural Heritage.” *[Environmental Assessment Guidelines](https://www.adb.org/sites/default/files/institutional-document/32635/files/environmental-assessment-guidelines.pdf)*. Manila: Asian Development Bank. Table 22, printed pp. 93–94, is a later classification credited to the World Bank's Update 8.
+
+<span id="citation-sacred-land"></span>Sacred Land Film Project. n.d. “<a href="https://sacredland.org/tools-for-action/">What Is a Sacred Site?</a>” Background on cultural interpretation, connected places, and the challenges of a shared definition.
+
+<span id="citation-thorley-gunn"></span>Thorley, Anthony, and Celia M. Gunn. 2007. *[Sacred Sites: An Overview](https://sacredland.org/wp-content/uploads/2017/07/Sacred-Sites-an-Overview.pdf)*. Report for The Gaia Foundation. Retained full-report version, © 2007, 2008. Working-definition discussion, pp. 72–77; operational definition and characteristics, pp. 76–77.
+
+<span id="citation-eo13007"></span>United States. 1996. “[Indian Sacred Sites](https://www.govinfo.gov/content/pkg/FR-1996-05-29/pdf/96-13597.pdf).” Executive Order 13007, May 24. *Federal Register* 61 (104), May 29: 26771–72. Section 1(b)(iii). Historical example of a definition with a specific jurisdiction and purpose.
+
+Wikipedia contributors. n.d. “[Australian Aboriginal Sacred Site](https://en.wikipedia.org/wiki/Australian_Aboriginal_sacred_sites).” *Wikipedia*. Accessed November 14, 2026. Additional Australian context retained from the earlier entry.
+
+<span id="citation-iucn-sacred"></span>Wild, Robert, and Christopher McLeod, eds. 2008. *[Sacred Natural Sites: Guidelines for Protected Area Managers](https://portals.iucn.org/library/sites/library/files/documents/PAG-016.pdf)*. Best Practice Protected Area Guidelines Series 16. Gland, Switzerland: IUCN. Glossary, p. xi; guidelines 2.3–2.4 on confidentiality and demarcation.
+
+<span id="citation-wb-capture-9f4527b7c1252355"></span>World Bank, Environment Department. 1994. “[Cultural Heritage in Environmental Assessment](https://documents1.worldbank.org/curated/en/756971468741378197/pdf/multi0page.pdf).” Environmental Assessment Sourcebook Update, no. 8 (September 1994), reissued with minor revisions December 1996. Prepared by June Taboroff. In Environmental Assessment Sourcebook Updates 1994, Numbers 6–8, Report No. 21924. Washington, DC: World Bank. Table 1, printed p. 3 (PDF p. 20), supplies the heritage classification reproduced above.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/sacred-sites.html#sources).
+
+## Related terms
+
+[cultural heritage](./cultural-heritage.md) · [intangible cultural heritage](./cultural-heritage_intangible.md) · [cultural landscapes](./cultural-landscape.md) · [archaeological sites](./archaeological-site.md)
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 icon: file-code-o
@@ -209,3 +260,5 @@ http://www.serageldin.com/Attachment/KZUuNhbs8r_20150209155227613.pdf
 
 
 -->
+
+</details>

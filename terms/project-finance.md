@@ -5,7 +5,23 @@ category: terminology
 tags: equator principles,
 slug: project-finance
 status: draft
+summary: "Project finance is financing for which repayment and security depend primarily on a defined project’s revenues and assets"
 ---
+
+# Project finance
+
+## Definition
+
+Project finance is financing for which repayment and security depend primarily on a defined project’s revenues and assets; the project’s financial structure and lender arrangements therefore matter when identifying the activities financed and the responsibilities attached to them.
+
+## Sources
+
+Equator Principles Association. 2013. *[The Equator Principles: A Financial Industry Benchmark for Determining, Assessing and Managing Environmental and Social Risk in Projects](https://equator-principles.com/app/uploads/The_Equator_Principles_III_June2013.pdf)*. June.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/project-finance.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 icon: file-code-o
@@ -17,3 +33,5 @@ value of the Project’s assets. For reference go to: “Basel Committee on Bank
 ### References
 
 http://www.equator-principles.com/resources/equator_principles_III.pdf
+
+</details>

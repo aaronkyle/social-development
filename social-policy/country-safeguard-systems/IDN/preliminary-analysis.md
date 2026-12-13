@@ -1,3 +1,27 @@
+# Indonesia: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Indonesia’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover involuntary resettlement, environment.
+
+## Country context
+
+The historical institutional research traces the development of environmental oversight, decentralisation and sectoral responsibilities. It examines AMDAL within a wider system of review, approval, pollution control and enforcement. An agency description from an earlier reform period needs to be read as part of that history.
+
+An updated comparison must also consider later instruments, including [Government Regulation No. 22 of 2021 on Environmental Protection and Management](https://peraturan.bpk.go.id/Details/161852/pp-no-22-tahun-2021). Its subject matter includes environmental approvals, pollution and waste management, supervision and administrative sanctions. The legal edition and the institution responsible for each function matter as much as the existence of an assessment document.
+
+The additional country-law collection broadens the original ADB material. It provides evidence for following changes in forestry, land, permitting and other sectoral rules. Comparing written requirements with consultation, inspection and enforcement practice remains necessary before drawing conclusions about implementation.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Indonesia: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -43,5 +67,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Indonesia: Involuntary Resettlement Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/indonesia/involuntary-resettlement/indonesia-involuntary-resettlement`
 - Indonesia: Environment Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/indonesia/environment/indonesia-environment-equivalence-assessment`
 - Environment matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/INO_Env_Equivalence%20assessment%20matrix%20from%20final%20report_for%20upload.pdf`
+
+</details>
 
 </details>

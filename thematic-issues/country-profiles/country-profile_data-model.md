@@ -1,5 +1,3 @@
-
-
 ## [010-bib, Indigenous Peoples -Africa](https://docs.google.com/spreadsheets/d/1uDPIbtEiB1ZeLdLxxpgHRIwPYx67YKn7-yCLCOZ6Ncg/edit?usp=sharing)
 
 * literature

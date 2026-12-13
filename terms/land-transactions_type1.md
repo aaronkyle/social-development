@@ -4,9 +4,29 @@ date:
 category: terminology
 tags:
 slug: land-transaction-type-1
-summary: ""
+summary: "Land rights for a private sector project acquired through expropriation or other compulsory procedures."
 status: draft
 ---
+
+# Land transaction (type-1)
+
+## Definition
+
+Land rights for a private sector project acquired through expropriation or other compulsory procedures.<sup><a href="https://applied-anthro.com/terms/land-transactions_type1.html#sources">[1]</a></sup>
+
+*Adapted definition; the cited source retains its own wording and scope.*
+
+## Sources
+
+Griffith-Charles, Charisse. 2004. *[The Impact of Land Titling on Land Transaction Activity and Registration System Sustainability: A Case Study of St. Lucia](http://etd.fcla.edu/UF/UFE0006631/griffithcharles_c.pdf)*. PhD diss., University of Florida.
+
+<span id="citation-legacy-1"></span><span id="citation-ifc-glossary-2006"></span>
+International Finance Corporation. 2006. “<span title="Source reference no longer available">Glossary of Terms</span>.” *IFC Policy & Performance Standards and Guidance Notes*. Washington, DC: International Finance Corporation. Accessed November 1, 2013.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/land-transactions_type1.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 summary:
@@ -31,4 +51,4 @@ UNIVERSITY OF FLORIDA
 2004 
 http://etd.fcla.edu/UF/UFE0006631/griffithcharles_c.pdf
 
-
+</details>

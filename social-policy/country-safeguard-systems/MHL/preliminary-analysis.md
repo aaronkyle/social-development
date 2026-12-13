@@ -1,3 +1,19 @@
+# Marshall Islands: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Marshall Islands’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover involuntary resettlement, environment.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/MHL/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Marshall Islands: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -27,5 +43,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Marshall Islands: Environment Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/marshall-islands/environment/marshall-islands-environment-equivalence`
 - Involuntary Resettlement matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/RMI_IR_equivalence%20assessment%20matrix_draft%20as%20of%20Oct2016.pdf`
 - Environment matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/RMI_Env_Equivalence%20Assessment%20matrix_draft%20as%20of%20Jul2015_0.pdf`
+
+</details>
 
 </details>

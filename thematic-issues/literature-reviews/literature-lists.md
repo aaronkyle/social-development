@@ -8,7 +8,7 @@ summary:
 status: draft
 ---
 
-# literature related to Indigenous Peoples by country / region
+# Literature Relatied to Indigneous Peoples by Country / Region
 
 
 * [000-bib, Indigenous Peoples](https://docs.google.com/spreadsheet/ccc?key=0AvCbKDJqtSI7dHhWbkJfRGRCQmlxaDc2d3E2R1pjRVE)
@@ -23,7 +23,6 @@ status: draft
     - [Annex 04 Indonesian Laws Relevant to PCDP (LNG subset).xlsx](https://docs.google.com/spreadsheets/d/1uGlOsOFTpWeLXp25MAi5IexiKnTT4fh8pz-lj5ljNho/edit#gid=1705918973)
 
 
-  
 ## Topics in Social Development
 
 * [000 index - free, prior and informed consent (FPIC)](https://docs.google.com/spreadsheets/d/1UEYvinfewTT_KU9bWxyap7rKf6b_Qpt2GocQMNIY43E/edit#gid=1)

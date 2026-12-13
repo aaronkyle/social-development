@@ -4,8 +4,31 @@ date: 2005-10-13
 category: terminology
 tags: tools
 slug: survey
-summary: a sampling, or partial collection, of facts, figures, or opinions
+summary: "A survey systematically collects information from a defined population or sample using specified questions or observations. Its interpretation depends on coverage, sampling, measurement and response; it should be distinguished from a complete census and from an informal collection of views."
 ---
+
+# Survey
+
+## Definition
+
+A survey systematically collects information from a defined population or sample using specified questions or observations. Its interpretation depends on coverage, sampling, measurement and response; it should be distinguished from a complete census and from an informal collection of views.
+
+*Adapted definition; the cited source retains its own wording and scope.*
+
+## Sources
+
+“PCDP Glossary.” 2013. English–Indonesian Abadi project workbook, October 31. Compiler unverified. Retained original spreadsheet; citations within it are secondary attributions.
+
+Farlex. n.d. “[Survey](https://www.thefreedictionary.com/survey).” *The Free Dictionary*. Huntingdon Valley: Farlex. Accessed October 8, 2013. Original available-online address: www.thefreedictionary.com/survey.
+
+Kumar, Krishna. 1990. *[Conducting Mini Surveys in Developing Countries](http://pdf.usaid.gov/pdf_docs/pnadg566.pdf)*. USAID Program Design and Evaluation Methodology Report. Revised 2006. Accessed November 20, 2013.
+
+Payne, Geoffrey, and Michael Majale, eds. 2004. *The Urban Housing Manual: Making Regulatory Frameworks Work for the Poor*. London: Earthscan.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/survey.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 icon: file-code-o
@@ -112,3 +135,5 @@ Examples of questionnaires used to study regulatory frameworks using a Sustainab
 * Owen, F.; Jones, R. 1994. ''Statistics.'' Upper Saddle River, NJ: FT Press.
 * Poate, C. D.; Daplyn, P. F. 1993. ''Data for Agrarian Development.'' Cambridge University Press.
 * Rowntree, Derek. 1991. ''Statistics Without Tears: a primer for non-mathematicians.'' London: Penguin.
+
+</details>

@@ -1,3 +1,16 @@
+***
+---
+
+
+# South Africa: legal and institutional context
+
+The South Africa research extends the country-systems discussion beyond the ADB regional programme. The historical references connect economic transformation, land and sectoral regulation with the institutions responsible for implementation and public accountability.
+
+The working collection includes empowerment codes, mining charters, consultation documents and institutional reports. These have different legal roles: an enacted rule, a policy framework, a proposed revision and an annual report provide different kinds of evidence. Their dates and status need to remain visible as the country analysis develops.
+
+The continuing analysis should connect the relevant requirements with whose interests receive protection, how decisions are made and implemented, and which remedies are available. New legal editions and evidence of practice can extend or revise the earlier findings.
+
+## Historical country references
 
 https://www.gov.za/
 
@@ -70,48 +83,3 @@ https://www.gov.za/
 |Department of Defence Annual Report 2006/2007|01 October 2007|
 |Department of Labour Annual Report 2000/2001|01 August 2001|
 |Statistics South Africa Annual Report 2002/2003|30 September 2003|
-
-
-
-
-
-
-
-<!--
-
-
-STAATSKOERANT, 23 APRIL 2004 No. 26275 3
-DEPARTMENT OF MINERALS AND ENERGY
-No. R. 527 23 April 2004
-[MINERAL AND PETROLEUM RESOURCES DEVELOPMENT ACT, 2002 (Act No. 28 of 2002): MINERAL AND PETROLEUM RESOURCES DEVELOPMENT REGULATIONS ](https://www.gov.za/sites/default/files/gcis_document/201409/26275rg7949gon527.pdf)
-
-https://cer.org.za/wp-content/uploads/2014/02/Regualtions.pdf
-(18 April 2011 – to date)
-MINERAL AND PETROLEUM RESOURCES DEVELOPMENT ACT 28 OF 2002
-(Gazette No. 23922, Notice No. 1273 dated 10 October 2002. Commencement date: 1 May 2004 [Proc. No.
-R25, Gazette No. 26264])
-MINERAL AND PETROLEUM RESOURCES DEVELOPMENT REGULATIONS
-Published under Government Notice R527 in Government Gazette 26275 dated 23 April 2004.
-Commencement date: 23 April 2004.
-
-
-https://dspace.nwu.ac.za/bitstream/handle/10394/1036/booyens_sarela.pdf;jsessionid=59AC5F67B29CCFF2F316B1B429746072;jsessionid=59AC5F67B29CCFF2F316B1B429746072?sequence=1
-
-The Scorecard for the
-Broad-Based Socio-Economic
-Empowerment Charter
-for the South African Mining Industry:
-A Performance Measuring Instrument
-SA BOOYENS
-Mini-dissertation submitted in partial fulfilment of the requirements for the degree
-Master of Development and Management at the North-West University
-Supervisor: Prof G van der Waldt
-POTCHEFSTROOM CAMPUS
-
-
-
-https://www.gov.za/search?search_query=2004+mining+charter+scorecard
-
-
-
--->

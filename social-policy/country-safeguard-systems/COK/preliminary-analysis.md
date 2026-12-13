@@ -1,3 +1,19 @@
+# Cook Islands: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Cook Islands’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover involuntary resettlement, indigenous peoples, environment.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/COK/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Cook Islands: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -26,5 +42,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Cook Islands: Indigenous Peoples Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/cook-islands/indigenous-peoples/cook-islands-indigenous-peoples`
 - Cook Islands: Environment Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/cook-islands/environment/cook-islands-environment-equivalence-assessment`
 - Involuntary Resettlement matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/COO_IR_equivalence%20assessment%20matrix_draft%20as%20of%20Nov2016.pdf`
+
+</details>
 
 </details>

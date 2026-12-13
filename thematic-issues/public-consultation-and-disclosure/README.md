@@ -1,96 +1,63 @@
-# Public Consultation and Disclosure
+# Consultation, disclosure and participation
 
-Companies seeking international financing must commit to an ongoing consultation engagement process that extends throughout the life of the project.
+Consultation is meaningful when people can understand a proposal, explain how it affects them, influence decisions that remain open, and see how their concerns were addressed. Disclosure supports that process by making information usable and timely. Neither a large attendance count nor the publication of a technical report establishes that participation was effective.
 
-Consultation and engagement efforts encompasses a broad range of activities and approaches—from information sharing and consultation to negotiation, participatory decision-making, and partnerships—to ensure that a project and its operators maintain their social license to operate.
+Sourcebook chapter 7 examines participation through the development of poverty-reduction strategies. Its transferable lesson is to connect the process to a decision and an institution able to respond. IFC's 2007 stakeholder-engagement handbook brings that inquiry into the project cycle. Later evidence reviewed by Mansuri and Rao (2013) warns against assuming that a participatory format overcomes unequal power.
 
-<!--
+## Specify what people can influence
 
-## IFC Context
+List the decisions open to influence: alternatives, routes, access arrangements, timing, compensation processes, mitigation measures or monitoring arrangements. Explain constraints honestly. If a location has already been selected, consultation should not imply that all locations remain equally available. Record how new evidence can reopen a decision where material risks have been missed.
 
+Match engagement to the decision and the people affected. A public meeting may identify broad concerns but be a poor setting for discussing household losses, workplace intimidation or violence. Participatory mapping can identify resource use without establishing legal ownership. A focus group can explain an issue without estimating how common it is. Use methods for the question they can answer.
 
+## Examine representation and exclusion
 
-## PS1: Social and Environmental Assessment and Management System
+Identify people directly affected, their representatives, other interested parties and institutions with authority. Examine customary relationships, tenants, mobile and seasonal users, informal workers and people who cannot easily attend. Representatives can be essential intermediaries, but should not be assumed to express every member's view. Seek ways to hear disagreement and less influential accounts without creating additional risk.
 
-Among other issues, Performance Standard 1 establishes the importance of effective community engagement through disclosure of project-related information and consultation with local communities on matters that directly affect them. Community engagement is defined as “an on-going process involving the client’s disclosure of information… free of external manipulation, interference, or coercion, and intimidation, and conducted on the basis of timely, relevant, understandable and accessible information”. The purpose such engagement is “to build and maintain over time a constructive relationship with these communities”. The nature and frequency of community engagement must reflect the project’s risks to and adverse impacts on the affected communities. 
+The Sourcebook's discussion of stakeholder analysis (printed p. 250) raises representation and participation barriers. Some national processes use organizational registration to identify participants; that should not become a rule excluding customary groups or informal resource users from project engagement. Rights and exposure do not depend on possessing the preferred institutional form.
 
-IFC articulates three general topics within the framework of community engagement: disclosure, consultation and grievance mechanisms.
+## Make information usable
 
-**Disclosure**
+Provide the information people need for the decision: what may change, where, when, which alternatives exist, who may be affected, what response is proposed and how to challenge it. Use suitable language, formats, locations and timing. A translated summary can be useful without replacing access to the underlying assessment. Consider oral explanation, accessible formats and opportunities for questions.
 
-IFC requires that clients publicly disclose the Assessment document. If communities face potential risks or adverse impacts from the project, clients must provide such communities with access to information on the purpose, nature and scale of the project, the duration of proposed project activities, and the nature of such potential risks and impacts. Disclosure should occur early in the Social and Environmental Assessment process and in any event before the project construction commences; disclosure must also be continued on an ongoing basis.
+Do not disclose personal compensation details, survivor accounts or sensitive cultural locations in the name of transparency. Agree appropriate handling of community-held knowledge. Check understanding through dialogue rather than assuming that delivery of a document demonstrates comprehension.
 
-**Consultation**
+## Close the feedback loop
 
-If affected communities may be subject to risks or adverse impacts from a project, IFC requires that clients undertake a process of consultation in a manner that provides the affected communities with opportunities to express their views on project risks, impacts, and mitigation measures. Such consultation should also allow the client to consider and respond to community inputs. Effective consultation:
-* (i)	should be based on the prior disclosure of relevant and adequate information, including draft documents and plans
-* (ii)	should begin early in the Social and Environmental Assessment process
-* (iii)	must focus on the social and environmental risks and adverse impacts, and the proposed measures and actions to address these
-* (iv)	must be carried out on an ongoing basis as risks and impacts arise. 
+Maintain a record of the issue raised, the affected group or pathway, the decision-maker, the response, any resulting design or management change and the unresolved disagreement. Explain why a suggestion was accepted, modified or declined. Return the response through channels people can actually use.
 
-Consultation must be undertaken in a manner that is inclusive and culturally appropriate—tailoring the consultation process to the language preferences and decision-making process of the affected communities and to the needs of disadvantaged or vulnerable groups.
+Sourcebook box 7.3 (printed p. 245) describes Vietnam's participatory poverty assessment and its connection to policy processes. The lesson is institutional: local evidence needs a route into a forum that can act. The case does not establish that holding a workshop causes better outcomes in every setting.
 
-For projects with significant adverse impacts on affected communities, consultation must ensure their free, prior and informed consultation and facilitate their informed participation. Informed participation involves organised and iterative consultation, leading to the client’s incorporating into their decision-making process the views of the affected communities on matters that affect them directly (such as proposed mitigation measures, the sharing of development benefits and opportunities, and implementation issues). The consultation must be documented—particularly the measures taken to avoid or minimise risks to and adverse impacts on the affected communities.
+| Practical question | Evidence beyond an attendance list |
+| --- | --- |
+| Could affected people participate? | Barriers, non-participation, accessible formats and accounts from excluded groups |
+| Could the process change a decision? | Options still open, decision records and documented changes |
+| Were concerns addressed? | Responses, reasons, unresolved issues and follow-up |
+| Was participation safe? | Confidential channels, retaliation concerns and appropriate safeguards |
 
-**Grievance Mechanism**
+## Keep distinct processes distinct
 
-IFC mandates that clients respond to communities’ concerns. If anticipating ongoing risks to or adverse impacts on affected communities, the client must establish a grievance mechanism to receive and facilitate resolution of communities’ concerns and grievances. The grievance mechanism should be scaled to the risks and adverse impacts of the project. It should address concerns promptly using an understandable and transparent process that is culturally appropriate and readily accessible to all segments of the affected communities—at no cost and without retribution. The mechanism should not impede access to judicial or administrative remedies.
-The client must inform the affected communities about the project grievance mechanism in the course of its community engagement process.
+Consultation, negotiated agreement, community-driven development and free, prior and informed consent have different purposes and requirements. A grievance mechanism supports accountability during implementation; it does not substitute for engagement before a decision. A community vote is not automatically evidence of FPIC or a waiver of individual rights.
 
-**Reporting**
+Under IFC PS7, FPIC is required in specified circumstances. Determine the applicable law, standard and circumstances rather than treating all Indigenous engagement as either a generic meeting or a universal consent procedure. Use the [FPIC discussion](../fpic/FPIC_definitions.md) for that analysis, and the [resettlement section](../involuntary-resettlement/README.md) where land and livelihood losses arise.
 
-In terms of external reporting, IFC requires clients to disclose to affected communities an Action Plan describing specific mitigation measures and actions necessary for the project to comply with applicable laws and regulations and to meet the requirements of the Performance Standards. Clients must also provide periodic reports that describe progress with Action Plan implementation on issues that involve ongoing risk to or impacts on affected communities, and on issues of concern identified via the consultation process or grievance mechanism. These reports must also be in a format accessible to the affected communities and in a frequency proportionate to the concerns of affected communities (but not less than annually).
-
-
-## PS 2: Labor and Working Conditions
-
-Performance Standard 2 requires consultation to be carried out in cases where large-scale retrenchment is necessary (e.g. at the end of the project operation phase). In these cases, the client must ensure consultation with employees, their representative organisations and the government (where appropriate) in a manner that is absent of discrimination.
-IFC PS 2 also stipulates the need for a grievance mechanism for workers (and their organisations, where they exist) to raise reasonable workplace concerns. This mechanism should involve an appropriate level of management and address concerns promptly, using an understandable and transparent process that provides feedback to those concerned, without any retribution. The mechanism should not impede access to other judicial or administrative remedies that might be available under law or through existing arbitration procedures, or substitute for grievance mechanisms provided through collective agreements. IFC obligates clients to inform their workforce of the grievance mechanism at the time of hire, and make it easily accessible to them.
+The [CDD guide](../community-driven-development/README.md) examines delegated decision control. [Governance and accountability](https://applied-anthro.com/thematic-issues/governance-and-accountability/index.html) and [monitoring](https://applied-anthro.com/thematic-issues/monitoring-and-learning/index.html) address what happens when commitments are not delivered.
 
 
-## PS 3: Pollution Prevention and Abatement
+## Sources
 
-Performance Standard 3 does not contain any specific provisions calling for community consultation/participation, disclosure, or grievance redress
+International Finance Corporation. 2007. [*Stakeholder Engagement: A Good Practice Handbook for Companies Doing Business in Emerging Markets*](https://www.ifc.org/content/dam/ifc/doc/mgrt/ifc-stakeholderengagement1.pdf). Washington, DC: International Finance Corporation.
 
+International Finance Corporation. 2012. [*Performance Standards on Environmental and Social Sustainability*](https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards). Washington, DC: International Finance Corporation.
 
-## PS 4: Community Health Safety and Security
+Mansuri, Ghazala, and Vijayendra Rao. 2013. [*Localizing Development: Does Participation Work?*](https://documents1.worldbank.org/curated/en/461701468150309553/pdf/NonAsciiFileName0.pdf). Washington, DC: World Bank.
 
-Performance Standard 4 does not contain any specific provisions calling for community consultation/participation, disclosure, or grievance redress
-
-
-## PS 5: Land Acquisition and Involuntary Resettlement
-
-Performance Standard 5 also makes clear statements requiring consultation evidencing the informed participation of affected persons and communities in decision-making processes. It stipulates that consultation “will continue during the implementation, monitoring, and evaluation of compensation payment and resettlement”. 
-
-For instances of physical displacement, consultations must help clients to offer displaced persons choices among feasible resettlement options, and provide relocation assistance suited to the needs of each group of displaced persons—with particular attention to the needs of the poor and the vulnerable. Consultations are also necessary to inform clients’ determinations of relocation assistance that suffice to restore the standards of living of affected people and communities.
-
-IFC also mandates that clients establish special grievance mechanisms for receive and addresses concerns specific to compensation and relocation.
+Tikare, Seema, Deborah Youssef, Paula Donnelly-Roark, and Parmesh Shah. 2002. “[Participation](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf#page=249).” In *A Sourcebook for Poverty Reduction Strategies*, edited by Jeni Klugman, vol. 1, chap. 7. Washington, DC: World Bank.
 
 
-## PS 6: Biodiversity Conservation and Sustainable Natural Resource Management
-
-
-For Performance Standard 6, the need for community consultation is understood as integral to defining an appropriate system of independent certification for the sustainable management of the resources.
-
-
-## PS 7: Indigenous Peoples
-
-Information disclosure, consultation and informed participation are key issues in IFC Performance Standard 7. When a project initiative will affect communities of Indigenous Peoples, the Client is to establish an ongoing relationship from as early as possible in the project planning and to maintain it throughout the life of the project. In projects with adverse impacts, the consultation process will ensure the free, prior, and informed consultation on affected communities of Indigenous Peoples and facilitate their informed participation on matters that affect them directly. Processes of community engagement must be culturally appropriate and commensurate with the risks and potential impacts to the Indigenous Peoples.
-
-To ensure these aims, IFC mandates the following steps:
-* involve Indigenous Peoples’ representative bodies (e.g. councils of elders or village councils, etc.)
-* be inclusive of both women and men and of various age groups in a culturally appropriate manner
-* provide sufficient time for Indigenous Peoples’ collective decision-making processes
-* facilitate the Indigenous Peoples’ expression of their views, concerns, and proposals in the language of their choice, without external manipulation, interference, or coercion, and without intimidation
-* ensure that the grievance mechanism is culturally appropriate and accessible for Indigenous Peoples
-
-For projects affecting communities of Indigenous Peoples, IFC also requires clients to “seek to identify, through the process of free, prior, and informed consultation with and the informed participation of the affected communities of Indigenous Peoples, opportunities for culturally appropriate development benefits.” Such opportunities and benefits should be commensurate with the degree of project impacts, with the aim of improving their standard of living and livelihoods in a culturally appropriate manner, and to fostering the long-term sustainability of the natural resource on which Indigenous Peoples communities. The client must document identified development benefits and make them accessible to Indigenous Peoples communities in a timely and equitable manner.
-
-
-## PS 8:	Cultural Heritage
-
-Performance Standard 8 states that where a project may affect cultural heritage, clients must consult with affected communities who use, or have used within living memory, the cultural heritage for longstanding cultural purposes and must incorporate the views of the affected communities on such cultural heritage into the client’s decision-making process. Consultation will also involve the relevant national or local regulatory agencies that are entrusted with the protection of cultural heritage.&nbsp;
-
-
-
--->
+<footer id="observablehq-footer">
+<nav>
+<a href="https://applied-anthro.com/thematic-issues/public-consultation-and-disclosure/index.html"><span>Baseline Data Capture</span></a>
+<a href="../migration/README.md"><span>Migration</span></a>
+</nav>
+</footer>

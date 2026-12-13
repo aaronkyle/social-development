@@ -63,3 +63,5 @@ Landscape Analysis of High Conservation Value Forests (Version 1)"</td><td></td>
 <!--
 https://docs.google.com/spreadsheets/d/1rcH3dnHwwoSA4dN7vyDp-Sbp7nPAx5S9894IyNsMIY4/edit#gid=0
 -->
+
+[Updated discussion and linked material](https://applied-anthro.com/thematic-issues/social-impact-assessment/methodology/methods_geospatial-analysis.html).

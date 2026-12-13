@@ -4,9 +4,26 @@ date: 2005-11-16 15:59
 category: terminology
 tags:
 slug: human-rights
-summary:
+summary: "Human rights are rights and freedoms grounded in human dignity and held by people as human beings. Assessment identifies the rights and duty bearers relevant to an activity and examines how decisions affect people’s ability to enjoy those rights."
 status: draft
 ---
+
+# Human rights
+
+## Definition
+
+Human rights are rights and freedoms grounded in human dignity and held by people as human beings. Assessment identifies the rights and duty bearers relevant to an activity and examines how decisions affect people’s ability to enjoy those rights.
+
+*Reconciled working definition; the cited institutions and editions remain distinct.*
+
+## Sources
+
+Perruchoud, Richard, and Jillyanne Redpath-Cross, eds. 2011. *Glossary on Migration*. 2nd ed. International Migration Law 25. Geneva: International Organization for Migration. [Publisher catalogue](https://publications.iom.int/books/international-migration-law-ndeg25-glossary-migration).
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/human-rights.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 summary:
@@ -56,3 +73,5 @@ Through ratification of international human rights treaties, Governments underta
 
 <references/>
 [[Category:Terms]]
+
+</details>

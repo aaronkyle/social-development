@@ -4,9 +4,43 @@ date: 2006-02-12 15:22
 category: terminology
 tags: meta-phenomenon
 slug: development-paradigm
-summary: actions, activities, and programmes based on, and extending from, salient theories and beliefs about what constitutes '[development](./development.md)'
+summary: "A development paradigm is a connected set of assumptions, values and explanations about what development means, how change occurs and which outcomes and actions should be pursued"
 ---
 
+# Development paradigm
+
+## Definition
+
+A development paradigm is a connected set of assumptions, values and explanations about what development means, how change occurs and which outcomes and actions should be pursued; it shapes the way institutions define problems and justify interventions.
+
+## Sources
+
+<span id="citation-9"></span>“<span title="Source availability unconfirmed">New Development Paradigm (Bhutan website)</span>.” n.d. Original author, publication date and site title unverified; the label retains the original citation context.
+
+<span id="citation-8"></span>“<span title="Source reference no longer available">Unidentified article at Natural Capitalism Solutions</span>.” 2013. May 31. Original author and article title unverified; the date is retained from the original citation.
+
+<span id="citation-5"></span><span></span>City of Johannesburg. 2006. “Development Paradigm.” Chap. 3 in *[Growth and Development Strategy 2006](https://joburg.org.za/departments_/Pages/Link%20pages/Growth-and-Development-Strategy-2006.aspx)*. Johannesburg: City of Johannesburg. The linked primary edition index identifies Chapter 3; the original chapter PDF has not been recovered.
+
+<span id="citation-7"></span><span title="Original citation location; source recovered at the linked location"></span>Korten, David. 2013. “[The Pursuit of Happiness: A New Development Paradigm](https://davidkorten.org/wp-content/uploads/Korten%2C%20Defining%20the%20New%20Development%20Paradigm%20January%2025%2C%202013.pdf).” January 25. The original citation labelled this resource “Growth and Development Strategy”; the recovered document supplies its actual title.
+
+<span id="citation-4"></span>Kuhn, Thomas S. 1970. *The Structure of Scientific Revolutions*. 2nd ed. Chicago: University of Chicago Press. P. 85.
+
+<span id="citation-3"></span>Kuhn, Thomas S. 1970. *The Structure of Scientific Revolutions*. 2nd ed. Chicago: University of Chicago Press. Sec. V, pp. 43–51. ISBN 0-226-45804-0.
+
+<span id="citation-2"></span>Kuhn, Thomas S. 1996. *The Structure of Scientific Revolutions*. 3rd ed. Chicago: University of Chicago Press. P. 10.
+
+<span id="citation-1"></span>Oxford Dictionaries. n.d. “[Paradigm](http://www.oxforddictionaries.com/definition/english/paradigm?q=paradigm).” [Oxford Dictionaries website](http://www.oxforddictionaries.com/).
+
+<span id="citation-6"></span><span title="Original citation location; source recovered at the linked location"></span>Schuftan, Claudio. 2003. “[The Emerging Sustainable Development Paradigm: A Global Forum on the Cutting Edge of Progressive Thinking](https://sites.tufts.edu/praxis/files/2020/05/11.-Schuftan.pdf).” *Praxis: The Fletcher Journal of International Development* 18: 73–78.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/development-paradigm.html#sources).
+
+## Related terms
+
+[meta-phenomenon](./meta-phenomenon.md) · [development](./development.md)
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 icon: file-code-o
@@ -62,3 +96,5 @@ Within the international community, too, are a variety of different (and sometim
 [^7]: ["Growth and Development Strategy"](http://livingeconomiesforum.org/sites/files/pdfs/Korten,%20Defining%20the%20New%20Development%20Paradigm%20January%2025,%202013.pdf)
 [^8]: 31 May 2013. http://natcapsolutions.org/2013/05/31/toward-a-new-development-paradigm/#.VNAxBN8ad5E
 [^9]: http://www.newdevelopmentparadigm.bt/
+
+</details>

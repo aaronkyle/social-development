@@ -1,3 +1,19 @@
+# Thailand: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Thailand’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover involuntary resettlement, indigenous peoples, environment.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/THA/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Thailand: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -28,5 +44,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Involuntary Resettlement matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/THA_IR_Equivalence%20Assessment%20matrix_draft%20as%20of%20May2015.pdf`
 - Indigenous Peoples matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/THA_IP_Equivalence%20Assessment%20matrix_draft%20as%20of%20May2015.docx_.pdf`
 - Environment matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/THA_Env_Equivalence%20Assessment%20matrix_draft%20as%20of%20Dec2015.pdf`
+
+</details>
 
 </details>

@@ -1,535 +1,245 @@
-<a name="adb"></a>
-<a name="adb-policy"></a>
+<div id="adb"></div>
+<div id="adb-policy"></div>
 
 # Asian Development Bank
 
-Investments of the Asian Development Bank must accord with the [ADB Charter](http://www.adb.org/documents/agreement-establishing-asian-development-bank-adb-charter "*Agreement Establishing the Asian Development Bank*, 1965"), which defines as the bank's purpose "to foster economic growth and co-operation in the region of Asia and the Far East... and to contribute to the acceleration of the process of economic development of the developing member countries in the region, collectively and individually."
+Investments of the Asian Development Bank (ADB) must accord with the [ADB Charter](https://www.adb.org/documents/agreement-establishing-asian-development-bank-adb-charter). The Charter establishes the Bank's purpose of promoting economic growth and regional cooperation and contributing to the economic development of its developing member countries. It also defines the institution's functions, financial powers, rules of operation and governing bodies. This is the institutional frame within which the Bank's activities and investment transactions take place.
 
-Investment decisions are made in deference to internal strategies for reaching developmental targets, and their implementation is guided by ADB's [Regulations of Ordinary and Special Operations (OCR regulations)](http://www.adb.org/site/funds/ocr) as well as by  [a series of operational policies](https://www.adb.org/documents/operations-manual).  [Social Policy](#adb-social-policy), in this context, is defined with respect to specific dimensions of ADB work, e.g. governance and anti-corruption.  Client obligations to avoid and mitigate social and environmental risks are specified in the ADB's **[Safeguard Policy Statement](#adb-safeguards-policy)**.
+The Charter vests the Bank's powers in the Board of Governors, with provision for delegation and certain powers reserved to the Governors. The Board of Directors directs the Bank's general operations. The President conducts its current business under the Directors' direction and is responsible for organizing and managing its staff. Policy decisions and implementation arrangements therefore need to be understood in relation to the authority through which they are adopted. [Charter, Articles 1–2, 28, 31 and 34](https://www.adb.org/sites/default/files/institutional-document/32120/amended-adb-charter-1mar2026.pdf)
+
+Within this framework, the [Operations Manual](https://www.adb.org/documents/operations-manual) provides a central reference for the operational policies and procedures governing the Bank's work. It brings these operational requirements together, while separately adopted policy and strategy documents record important institutional decisions and objectives. [Strategy 2030](https://www.adb.org/documents/strategy-2030-prosperous-inclusive-resilient-sustainable-asia-pacific), for example, sets out the Bank's long-term development direction and priorities. The manual should therefore be read alongside the relevant policy and strategy documents.
+
+Social policy is one part of that institutional context and the principal concern of this discussion. Its development can be traced through the requirements ADB establishes for its own work, the obligations it places on borrowers and clients, and its changing understanding of what socially beneficial development requires. The record of these policy changes helps us understand the present institutional context and trace trends, including the closer integration of environmental and social requirements under ADB's Environmental and Social Framework (ESF).
+
+<div id="adb-operational-policy"></div>
+<div id="the-adb-operation-manual-om"></div>
 
 ## The ADB Operations Manual (OM)
 
-The ADB [Operations Manual (OM)](http://www.adb.org/documents/operations-manual) collects operational policies known as [Bank Policies (BPs)](# "short, focused statements defining borrower and client obligations") that follow from ADB Charter, regulations of the [ADF](http://www.adb.org/site/adf/main) and [OCR](http://www.adb.org/site/funds/ocr), as well as [other operational policies and strategies](http://www.adb.org/about/other-operational-policies-and-strategies) adopted by the [ADB Board of Directors](http://www.adb.org/about/board-directors). The OM also includes [Operational Procedures (OPs)](# "procedural requirements for ABD staff and guidance on policy implementation") that spell out procedural requirements and guidance on policy implementation.
+The ADB [Operations Manual](https://www.adb.org/documents/operations-manual) collects operational policies derived from the Charter, the regulations governing the Bank's funds and operations, and operational policies adopted by the Board of Directors. It also sets out procedures through which staff implement those requirements. Earlier editions distinguish Bank Policies (BPs) and Operational Procedures (OPs); the current collection includes sections issued as Policies and Procedures. The title, date and operative provisions of each section establish what it does and whom it addresses.
+
+The manual covers country strategies, sector and thematic policies, financing products, analysis, project administration, evaluation and accountability. Its sections are updated separately. A new issue of the safeguards section can therefore coexist with earlier issues of sections on social analysis, gender or lending instruments. The collection provides a view of the guiding norms across the institution, beyond the requirements of any one policy field.
+
+The expandable index below retains the sections and issue dates displayed by ADB at the review date. Subject links lead to ADB's own document endpoints. Where the index directs readers to a policy paper, that direction is preserved; the section identified as non-disclosable has no public download link. The dates distinguish these editions even if the publisher later replaces a file at the same address.
 
 
-
-<button class="btn btn-primary" type="button" data-toggle="collapse" data-target="#collapseExample" aria-expanded="false" aria-controls="collapseExample">
-    ADB Operations Manual
-</button>
-
-<div class="collapse" id="collapseExample">
-<div class="card card-block">
-<p><a name="adb-operational-policy"></a></p>
-<h4 id="the-adb-operation-manual-om">Operation Manual (OM)</h4>
-
-
-<table class="table table-responsive table-bordered table-striped table-condensed">
-<thead>
-<tr>
-<th>Group</th>
-<th>New OM No.</th>
-<th>Subject</th>
-<th>Date of Issue</th>
-</tr>
-</thead>
+<details id="collapseExample">
+<summary><strong>ADB Operations Manual</strong> — sections and dates of issue</summary>
+<p>The <a href="https://www.adb.org/documents/operations-manual">official Operations Manual index</a>, checked 19 October 2026, lists the following sections. Issue dates identify the manual editions; policy approval and effective dates may differ.</p>
+<p>The accompanying <a href="https://applied-anthro.com/social-policy/social-policy_adb.html#sources" download>public edition index (JSON)</a> records the editions listed in this observed public index. Separate BP and OP editions may occur in one file, and different files may represent the same edition. Capture locations, exact files and private provenance are reviewed in the authenticated source catalogue.</p>
+<div>
+<table>
+<caption>Operations Manual index, 19 October 2026</caption>
+<thead><tr><th scope="col">OM section</th><th scope="col">Subject and source</th><th scope="col">Date of issue</th></tr></thead>
 <tbody>
-<tr>
-<td>A</td><td colspan="4">Country Classification and Country Focus</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Classification and Graduation of Developing Member Countries</td><td>4 September 2013</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Country Partnership Strategy</td><td>1 February 2013</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Performance-Based Allocation of Asian Development Fund Resources</td><td>3 October 2014</td>
-</tr>
-<tr>
-<td>B</td><td colspan="4">Regional and Subregional Cooperation</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Regional Cooperation and Integration</td><td>30 June 2010</td>
-</tr>
-<tr>
-<td>C</td><td colspan="4">Sector and Thematic Policies</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Poverty Reduction</td><td>14 July 2004</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Gender and Development</td><td>6 December 2010</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Incorporation of Social Dimensions into ADB Operations</td><td>6 December 2010</td>
-</tr>
-<tr>
-<td></td><td>4</td><td>Governance</td><td>23 December 2010</td>
-</tr>
-<tr>
-<td></td><td>5</td><td>Anticorruption</td><td>4 October 2010</td>
-</tr>
-<tr>
-<td></td><td>6</td><td>Enhancing ADB's role in Combating Money Laundering and the Financing of Terrorism</td><td>1 July 2010</td>
-</tr>
-<tr>
-<td>D</td><td colspan="4">Business Products and Instruments</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Lending Policies for Sovereign and Sovereign-Guaranteed Borrowers (Ordinary Capital Resources)</td><td>24 February 2014</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Lending and Grant Policies (Asian Development Fund)</td><td>6 August 2013</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Sector Lending</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td></td><td>4</td><td>Policy-Based Lending</td><td>1 April 2013</td>
-</tr>
-<tr>
-<td></td><td>5</td><td>Sector Development Programs</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td></td><td>6</td><td>Financial Intermediation Loans</td><td>15 December 2003</td>
-</tr>
-<tr>
-<td></td><td>7</td><td>Disaster and Emergency Assistance</td><td>15 June 2004</td>
-</tr>
-<tr>
-<td></td><td>8</td><td>Guarantee and Security Arrangements for Loans</td><td>15 December 2003</td>
-</tr>
-<tr>
-<td></td><td>9</td><td>Credit Enhancement Operations</td><td>18 December 2007</td>
-</tr>
-<tr>
-<td></td><td>10</td><td>Nonsovereign Operations</td><td>2 January 2013</td>
-</tr>
-<tr>
-<td></td><td>11</td><td>Processing Sovereign and Sovereign-Guaranteed Loan Proposals</td><td>1 January 2010</td>
-</tr>
-<tr>
-<td></td><td>12</td><td>Technical Assistance</td><td>13 December 2013</td>
-</tr>
-<tr>
-<td></td><td>13</td><td>Exposure and Investment Limitations on Nonsovereign Operations</td><td>17 February 2010</td>
-</tr>
-<tr>
-<td></td><td>14</td><td>Multitranche Financing Facility</td><td>17 February 2015</td>
-</tr>
-<tr>
-<td>E</td><td colspan="4">Partnerships</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Financing Partnerships</td><td>3 October 2014</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Japan Fund for Poverty Reduction</td><td>1 March 2011</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Cooperation Arrangements for Development Partnership</td><td>26 March 2009</td>
-</tr>
-<tr>
-<td></td><td>4</td><td>Promotion of Cooperation with NGOs</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td>F</td><td colspan="4">Safeguard Policies</td>
-</tr>
-<tr>
-<td>G</td><td colspan="4">Analyses</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Economic Analysis of Projects</td><td>15 December 2003</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Financial Management, Cost Estimates, Financial Analysis and Financial Performance Indicators</td><td>12 March 2014</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Poverty and Social Analysis</td><td>under preparation</td>
-</tr>
-<tr>
-<td>H</td><td colspan="4">Financial</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Financing of Interest and Other Charges During Construction</td><td>18 July 2006</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Financing Indirect Foreign Exchange Cost of Projects</td><td>22 October 2008</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Cost Sharing and Eligibility of Expenditures for ADB Financing</td><td>3 January 2012</td>
-</tr>
-<tr>
-<td></td><td>4</td><td>Retroactive Financing</td><td>21 July 2006</td>
-</tr>
-<tr>
-<td></td><td>5</td><td>Additional Financing</td><td>24 February 2011</td>
-</tr>
-<tr>
-<td></td><td>6</td><td>Use of Surplus Loan Proceeds</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td></td><td>7</td><td>Foreign Exchange Risk</td><td>19 December 2008</td>
-</tr>
-<tr>
-<td>J</td><td colspan="4">Project Administration</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Project Performance Management System</td><td>28 October 2011</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Consultants</td><td>6 August 2013</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Procurement</td><td>6 August 2013</td>
-</tr>
-<tr>
-<td></td><td>4</td><td>Loan Covenants</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td></td><td>5</td><td>Effectiveness of the Loan Agreement</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td></td><td>6</td><td>Disbursement</td><td>4 May 2012</td>
-</tr>
-<tr>
-<td></td><td>7</td><td>Project Accounting, Financial Reporting, and Auditing</td><td>7 June 2012</td>
-</tr>
-<tr>
-<td>K</td><td colspan="4">Evaluation</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Independent Evaluation</td><td>1 October 2013</td>
-</tr>
-<tr>
-<td>L</td><td colspan="4">Other Policies and Operational Procedures</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>ADB Accountability Mechanism</td><td>24 May 2012</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Internal Audit</td><td>15 December 2003</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Public Communications</td><td>2 April 2012</td>
-</tr>
-<tr>
-<td></td><td>4</td><td>Retroactive Financing</td><td>21 July 2006</td>
-</tr>
-<tr>
-<td></td><td>5</td><td>Additional Financing</td><td>24 February 2011</td>
-</tr>
-<tr>
-<td></td><td>6</td><td>Use of Surplus Loan Proceeds</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td></td><td>7</td><td>Foreign Exchange Risk</td><td>19 December 2008</td>
-</tr>
-<tr>
-<td>J</td><td colspan="4">Project Administration</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Project Performance Management System</td><td>28 October 2011</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Consultants</td><td>6 August 2013</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Procurement</td><td>6 August 2013</td>
-</tr>
-<tr>
-<td></td><td>4</td><td>Loan Covenants</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td></td><td>5</td><td>Effectiveness of the Loan Agreement</td><td>29 October 2003</td>
-</tr>
-<tr>
-<td></td><td>6</td><td>Disbursement</td><td>4 May 2012</td>
-</tr>
-<tr>
-<td></td><td>7</td><td>Project Accounting, Financial Reporting, and Auditing</td><td>7 June 2012</td>
-</tr>
-<tr>
-<td>K</td><td colspan="4">Evaluation</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>Independent Evaluation</td><td>1 October 2013</td>
-</tr>
-<tr>
-<td>L</td><td colspan="4">Other Policies and Operational Procedures</td>
-</tr>
-<tr>
-<td></td><td>1</td><td>ADB Accountability Mechanism</td><td>24 May 2012</td>
-</tr>
-<tr>
-<td></td><td>2</td><td>Internal Audit</td><td>15 December 2003</td>
-</tr>
-<tr>
-<td></td><td>3</td><td>Public Communications</td><td>2 April 2012</td>
-</tr>
+<tr><th scope="rowgroup" colspan="3">A. Country Classification and Country Focus</th></tr>
+<tr><th scope="row">A1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-a1.pdf">Classification and Graduation of Developing Member Countries</a></td><td><time datetime="2025-07-14">14 July 2025</time></td></tr>
+<tr><th scope="row">A2</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-a2.pdf">Country Partnership Strategy</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">A3</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-a3.pdf">Allocation of Concessional Resources</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">B. Regional and Subregional Cooperation</th></tr>
+<tr><th scope="row">B1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-b1.pdf">Regional Cooperation and Integration</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">C. Sector and Thematic Policies</th></tr>
+<tr><th scope="row">C1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-c1.pdf">Poverty Reduction</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">C2</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-c2.pdf">Gender and Development in ADB Operations</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">C3</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-c3.pdf">Incorporation of Social Dimensions into ADB Operations</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">C4</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-c4.pdf">Governance</a></td><td><time datetime="2022-02-10">10 February 2022</time></td></tr>
+<tr><th scope="row">C5</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-c5.pdf">Anticorruption</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">C6</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-c6.pdf">Enhancing the ADB&#39;s role in Combating Money Laundering and the Financing of Terrorism</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">D. Business Products and Instruments</th></tr>
+<tr><th scope="row">D1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d1.pdf">Lending Policies for Sovereign and Sovereign-Guaranteed Borrowers (Regular Ordinary Capital Resources)</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">D2</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d2.pdf">Lending and Grant Policies (Concessional Assistance)</a></td><td><time datetime="2024-07-01">1 July 2024</time></td></tr>
+<tr><th scope="row">D3</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d3.pdf">Sector Lending</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">D4</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d4.pdf">Policy-Based Lending</a></td><td><time datetime="2024-07-19">19 July 2024</time></td></tr>
+<tr><th scope="row">D5</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d5.pdf">Sector Development Programs</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">D6</th><td>Sovereign Financial Intermediation Lending<br>See Appendix 1 of <a href="https://www.adb.org/documents/financial-intermediation-lending-policy-review">Financial Intermediation Lending Policy Review</a>.</td><td><time datetime="2025-11-05">5 November 2025</time></td></tr>
+<tr><th scope="row">D7</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d7.pdf">Disaster and Emergency Assistance</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">D8</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d8.pdf">Guarantee and Security Arrangements for ADB Loans</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">D9</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d9.pdf">Credit Enhancement Operations</a></td><td><time datetime="2007-12-18">18 December 2007</time></td></tr>
+<tr><th scope="row">D10</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d10.pdf">Nonsovereign Operations</a></td><td><time datetime="2016-05-24">24 May 2016</time></td></tr>
+<tr><th scope="row">D11</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d11.pdf">Sovereign and Sovereign-Guaranteed Financing</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">D12</th><td>Technical Assistance<br>See Appendix 1 of <a href="https://www.adb.org/documents/ta-policy-and-establishment-adb-center-excellence">Technical Assistance Policy and Establishment of ADB Center of Excellence</a>.</td><td><time datetime="2026-01-29">29 January 2026</time></td></tr>
+<tr><th scope="row">D13</th><td>Exposure and Investment Limitations on Operations Portfolio<br>[Non-disclosable in accordance with the Access to Information Policy (2018) paragraph 17, (viii).]</td><td><time datetime="2025-02-13">13 February 2025</time></td></tr>
+<tr><th scope="row">D14</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d14.pdf">Multitranche Financing Facility</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">D15</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d15.pdf">Transaction Advisory Services</a></td><td><time datetime="2017-10-20">20 October 2017</time></td></tr>
+<tr><th scope="row">D16</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d16.pdf">Project Readiness Financing</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">D17</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d17.pdf">Small Expenditure Financing Facility</a></td><td><time datetime="2019-08-02">2 August 2019</time></td></tr>
+<tr><th scope="row">D18</th><td>Results-Based Lending for Programs<br>See Appendix 1 of <a href="https://www.adb.org/documents/strengthening-results-based-lending-programs-policy-paper">Strengthening Results-Based Lending for Programs: Policy Paper</a>.</td><td><time datetime="2025-09-05">5 September 2025</time></td></tr>
+<tr><th scope="row">D19</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-d19.pdf">Emergency Assistance Loan</a></td><td><time datetime="2022-05-23">23 May 2022</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">E. Partnerships</th></tr>
+<tr><th scope="row">E1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-e1.pdf">Financing Partnerships</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">E3</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-e3.pdf">Development Partnerships</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">E4</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-e4.pdf">Promotion of Engagement with Civil Society Organizations</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">F. Environmental and Social Framework</th></tr>
+<tr><th scope="row">F1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-f1.pdf">Environmental and Social Framework</a><br>Effective 1 January 2026.</td><td><time datetime="2025-12-05">5 December 2025</time></td></tr>
+<tr><th scope="row">SPS — legacy</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-f1-sps.pdf">Safeguard Policy Statement</a><br>F1/BP and F1/OP; retained for projects under the SPS.</td><td><time datetime="2013-10-01">1 October 2013</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">G. Analyses</th></tr>
+<tr><th scope="row">G1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-g1.pdf">Economic Analysis of Projects</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">G2</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-g2.pdf">Financial Due Diligence in Sovereign Operations</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">H. Financial</th></tr>
+<tr><th scope="row">H1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-h1.pdf">Financing of Interest and Other Charges During Implementation</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">H2</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-h2.pdf">Financing Indirect Foreign Exchange Cost of Projects</a></td><td><time datetime="2008-10-22">22 October 2008</time></td></tr>
+<tr><th scope="row">H3</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-h3.pdf">Cost Sharing and Eligibility of Expenditures for ADB Financing</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">H4</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-h4.pdf">Retroactive Financing</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">H5</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-h5.pdf">Additional Financing</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">H6</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-h6.pdf">Use of Surplus Loan Proceeds</a></td><td><time datetime="2003-10-29">29 October 2003</time></td></tr>
+<tr><th scope="row">H7</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-h7.pdf">Foreign Exchange Risk</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">J. Project Administration</th></tr>
+<tr><th scope="row">J1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-j1.pdf">Project Performance Management System</a></td><td><time datetime="2011-10-28">28 October 2011</time></td></tr>
+<tr><th scope="row">J2</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-j2.pdf">Consultants</a></td><td><time datetime="2013-08-06">6 August 2013</time></td></tr>
+<tr><th scope="row">J3</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-j3.pdf">Procurement</a></td><td><time datetime="2013-08-06">6 August 2013</time></td></tr>
+<tr><th scope="row">J4</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-j4.pdf">Loan Covenants</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">J5</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-j5.pdf">Effectiveness of the Loan Agreement</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">J6</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-j6.pdf">Disbursement</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">J7</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-j7.pdf">Financial Reporting, Auditing, Management, and Monitoring in Sovereign Operations</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">K. Evaluation</th></tr>
+<tr><th scope="row">K1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-k1.pdf">Independent Evaluation</a></td><td><time datetime="2013-10-01">1 October 2013</time></td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="3">L. Other Policies and Operational Procedures</th></tr>
+<tr><th scope="row">L1</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-l1.pdf">Accountability Mechanism</a></td><td><time datetime="2012-05-24">24 May 2012</time></td></tr>
+<tr><th scope="row">L3</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-l3.pdf">Access to Information Policy</a></td><td><time datetime="2023-06-30">30 June 2023</time></td></tr>
+<tr><th scope="row">L4</th><td><a href="https://www.adb.org/sites/default/files/institutional-document/31483/om-l4.pdf">No-Objection Procedure</a></td><td><time datetime="2024-07-19">19 July 2024</time></td></tr>
 </tbody>
 </table>
-
-
 </div>
-</div>
+</details>
 
 
-<a name="adb-social-policy"></a>
+Section [F1](https://www.adb.org/sites/default/files/institutional-document/31483/om-f1.pdf) now addresses the Environmental and Social Framework. Its issue date, 5 December 2025, differs from the framework's effective date, 1 January 2026. ADB also retains the [2013 F1 provisions for the Safeguard Policy Statement](https://www.adb.org/sites/default/files/institutional-document/31483/om-f1-sps.pdf). These sit within a wider set of social policy instructions, including [C2 on gender](https://www.adb.org/sites/default/files/institutional-document/31483/om-c2.pdf) and [C3 on the incorporation of social dimensions into ADB operations](https://www.adb.org/sites/default/files/institutional-document/31483/om-c3.pdf).
 
-## Social Policy
+<div id="adb-social-policy"></div>
 
-Social policy at the Asian Development Bank can be conceptually divided into two groups:
+## Social policy
 
-1. **[safeguard policies](#adb-safeguards-policy)**, which seek to avoid, minimise, or mitigate adverse impacts of ADB operations <!-- one clause elaboration-->,<br /> - and - <br />
-2. **[aspirational / developmental policies](#adb-development-policy)**, which articulate the ABD's aspirational notion of 'social development' and specify how these aims can be realized in practice.
+Social policy at ADB can be considered through two related areas:
 
-<a name="adb-safeguards-policy"></a>
+1. **Safeguard policies**, which establish requirements for avoiding, minimizing, mitigating and, where required, compensating for adverse effects of ADB-supported activities.
+2. **Development policies and strategies**, which articulate the social outcomes the Bank seeks to advance, including gender equality, poverty reduction, social protection and more inclusive access to development opportunities.
 
----
+This distinction helps explain the historical organization of policy and professional work within the Bank. It does not establish that every development policy is merely optional or aspirational. An institutional aim can be accompanied by mandatory analysis, procedures and project commitments. [OM C3](https://www.adb.org/sites/default/files/institutional-document/31483/om-c3.pdf), for example, requires consideration of social dimensions across country strategy formulation, programming and the project cycle.
 
-## **Safeguards Policy**
+<div id="adb-safeguards-policy"></div>
 
-In 2009, the Asian Development Bank adopted its *[Safeguard Policy Statement (SPS)](http://www.adb.org/site/safeguards/policy-statement)*. The SPS defines safeguard principles and outlines implementation and delivery processes for safeguard policy compliance. <sup><a href="http://www.adb.org/site/safeguards/main">ref</a></sup> ADB clients are obligated to avoid, where possible, and mitigate, where inevitable, associated social and environmental risks per SPS specification.
+## Safeguards policy
 
-<div class="well">
-<p><strong>Current Safeguard Policy Framework</strong></p>
-<ul>
-<li><em><a href="http://www.adb.org/sites/default/files/institutional-document/32056/safeguard-policy-statement-june2009.pdf">Safeguard Policy Statement</a></em> (Jun 2009) | <sup><a href="http://www.adb.org/documents/safeguard-policy-statement">ADB SPS website</a></sup></li>
-<li><em><a href="http://www.adb.org/sites/default/files/institutional-document/31483/om-f1-20131001.pdf">Operational Manual Section F1</a></em> (2013)</li>
-</ul>
-</div>
+### Environmental and Social Framework
 
-<!--
-ADB’s gender and development policy is a critical mainstreaming strategy in promoting gender equality, and includes the following key points:
-Gender sensitivity: Particular attention should be paid to women’s needs and expectations in consideration of impacts of the ADB-financed project on men and women;
-Gender analysis: A systematic analysis of the project’s impacts on men and women should be made to learn their economic and social connections;
-Gender planning: A special strategy that offers equal opportunities to men and women should be developed;
-Mainstreaming: ADB considers the gender issue in all aspects of the project, and encourages women to participate in decision-making in the development process actively.
--->
+ADB's [Environmental and Social Framework (ESF)](https://www.adb.org/sites/default/files/institutional-document/1033311/environmental-social-framework.pdf) was approved by the Board on **22 November 2024** and became effective on **1 January 2026**. The published framework incorporates a November 2025 amendment to its Prohibited Investment Activities List. The change brings ADB's policy architecture closer to the integrated environmental and social frameworks used by other development finance institutions, while retaining provisions specific to ADB's mandate and financing products. Similar headings across institutions still require attention to differences in definitions, scope and requirements. [ADB's explanation of the ESF](https://www.adb.org/who-we-are/environmental-social-requirements/environmental-social-framework), [IFC discussion](./social-policy_ifc.md), [World Bank discussion](./social-policy_world-bank.md)
 
-<!--
-**Current Safeguard Policy Framework**
-* *[Safeguard Policy Statement](http://www.adb.org/documents/safeguard-policy-statement)* (Jun 2009) | [PDF](http://www.adb.org/Documents/Policies/Safeguards/Safeguard-Policy-Statement-June2009.pdf)
-* *[Operational Manual Section F1](http://www.adb.org/sites/default/files/institutional-document/31483/om-f1-20131001.pdf)* (2013)
--->
+The ESF followed a policy review launched in August 2020 and a consultation process extending over several years. Its [policy paper](https://www.adb.org/documents/environmental-and-social-framework-policy-paper), including Appendix 1, records a phase of stakeholder consultations from June 2021 to March 2023. The draft framework was disclosed on 7 September 2023, with written comments accepted through 6 May 2024 and consultation events from November 2023 to May 2024. These exchanges involved governments, clients, civil society and project-affected people, among other stakeholders. They formed part of the process through which the proposal was revised before Board approval.
 
-<!--
-    - [Safeguards Operational Review: ADB Processes, Portfolio, Country Systems, and Financial Intermediaries](http://www.adb.org/documents/safeguards-operational-review-adb-processes-portfolio-country-systems-and-financial-interm)
--->
+The framework separates institutional responsibilities from borrower and client requirements:
 
-The SPS builds upon (and supersedes) three previous safeguard policies: (i) the 2002 *[Environment Policy](http://www.adb.org/documents/environment-policy-asian-development-bank)*, (ii) the 1998 *[Policy on Indigenous Peoples](http://www.adb.org/documents/policy-indigenous-peoples)*, and (iii) the 1995 *[Policy on Involuntary Resettlement](http://www.adb.org/documents/policy-involuntary-resettlement)*. <sup>[ref](http://www.adb.org/documents/safeguard-policy-statement?ref=site/safeguards/publications "Asian Development Bank (ADB). 2009. *Safeguard Policy Statement (SPS)*. Manila: Asian Development Bank.").</sup>
+| Part | Function |
+| --- | --- |
+| I. Vision | ADB's aspirations for environmental and social sustainability |
+| II. Environmental and Social Policy | Mandatory responsibilities of ADB, including due diligence, decisions and oversight |
+| III. Environmental and Social Standards (ESSs) | Mandatory borrower and client requirements, where applicable |
+| IV. Financing modalities and products | How requirements apply across the Bank's different forms of financing |
+| V. Prohibited Investment Activities List | Activities ineligible for financing |
 
-<div class="well">
+#### Environmental and social standards
 
-<p><strong>Previous Safeguard Policies</strong></p>
+The ten standards provide a common structure for assessment and management. Each is linked below to its corresponding guidance note.
 
-<ul>
-<li><em><a href="http://www.adb.org/documents/environment-policy-asian-development-bank">Environment Policy</a></em> (Nov 2002) | <a href="http://www.adb.org/sites/default/files/institutional-document/33343/files/environment-policy.pdf">PDF</a></li>
-<ul>
-<li><a href="http://www.adb.org/documents/environmental-safeguards">Operations Evaluation Department Evaluation Study: Environmental Safeguards</a> (Sept 2006) | <a href="http://www.adb.org/sites/default/files/evaluation-document/35443/files/ses-es.pdf">PDF</a></li>
-</ul>
-</ul>
+| Standard | Subject | Guidance |
+| --- | --- | --- |
+| ESS1 | Assessment and Management of Environmental and Social Risks and Impacts | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-1-guidance-note) |
+| ESS2 | Labor and Working Conditions | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-2-guidance-note) |
+| ESS3 | Resource Conservation and Pollution Prevention | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-3-guidance-note) |
+| ESS4 | Health, Safety, and Security | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-4-guidance-note) |
+| ESS5 | Land Acquisition and Land Use Restriction | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-5-guidance-note) |
+| ESS6 | Biodiversity Conservation and Sustainable Natural Resources Management | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-6-guidance-note) |
+| ESS7 | Indigenous Peoples | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-7-guidance-note) |
+| ESS8 | Cultural Heritage | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-8-guidance-note) |
+| ESS9 | Climate Change | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-9-guidance-note) |
+| ESS10 | Stakeholder Engagement and Information Disclosure | [Guidance note](https://www.adb.org/documents/environmental-social-standard-ess-10-guidance-note) |
 
-<ul>
-<li><em><a href="http://www.adb.org/documents/policy-indigenous-peoples">Policy on Indigenous Peoples</a></em> (1998) | <a href="http://www.adb.org/sites/default/files/institutional-document/33441/files/policy-indigenous-peoples.pdf">PDF</a> | <a href="" title="NOTES: ADB 1998 Indigenous Peoples Policy">NOTES</a></li>
-<ul>
-<li><em><a href="http://www.adb.org/documents/manuals/operations/OMF03-25Sep06.pdf">Operations Manual Section F3/B 'Indigenous Peoples'</a></em> (25 September 2006)</li>
-<li><em><a href="http://www.oecd.org/dataoecd/43/22/38984072.pdf">Operations Evaluation Department Evaluation Study: Indigenous Peoples Safeguards</a></em> (Feb 2007) | <a href="http://www.adb.org/sites/default/files/evaluation-document/35441/files/sst-reg-2007-01.pdf">PDF</a></li>
-</ul>
-</ul>
+The [guidance notes](https://www.adb.org/documents/series/environmental-social-standards-ess-guidance-notes), issued from December 2025, explain the standards without establishing additional mandatory policy requirements. Their revision dates are distinct from the framework's approval. Financial intermediary requirements are developed in Part IV; ADB's ESS9 concerns climate change, whereas the [World Bank's ESS9](./social-policy_world-bank.md#environmental-and-social-standards) concerns financial intermediaries.
 
-<ul>
-<li><em><a href="http://www.adb.org/documents/policy-involuntary-resettlement">Involuntary Resettlement Policy</a></em> (Aug 1995) |
-<a href="http://www.adb.org/sites/default/files/institutional-document/32515/files/involuntary-resettlement.pdf">PDF</a> | <a href="" title="NOTES: ADB 1995 Involuntary Resettlement Policy">NOTES</a></li>
-<ul>
-<li><em><a href="http://www.adb.org/documents/involuntary-resettlement-safeguards">Operations Evaluation Department Evaluation Study: Involuntary Resettlement Safeguards</a></em> (Sept 2006) | <a href="http://www.adb.org/sites/default/files/evaluation-document/35442/files/sst-reg-2006-14.pdf">PDF</a></li>
-</ul>
-</ul>
+The main institutional achievement of this revision is the broader scope of requirements brought into a common environmental and social framework. Labor and working conditions receive a dedicated standard. Health, safety and security, climate change, and stakeholder engagement also receive explicit treatment within the same architecture. The framework introduces an integrated risk classification and a more adaptive approach to management, with agreed environmental and social commitment plans and/or action plans linking requirements to implementation. ADB appraises and oversees the operation; borrowers and clients carry responsibility for delivering the applicable measures. [ESF policy paper](https://www.adb.org/documents/environmental-and-social-framework-policy-paper)
 
+This development builds on an earlier consolidation under the SPS. Gender equality, social protection and other dimensions of social development already had their own policy and operational foundations. The ESF brings a wider range of risks and institutional responsibilities into the safeguards framework while those broader policy fields continue to shape the Bank's work.
 
-</div>
+The transition retains the **2009 SPS** for projects already approved, or with a concept note approved, before **1 January 2026**. New projects with concept notes approved on or after that date use the ESF. Many existing investments therefore remain subject to the SPS and their associated legal commitments. The framework and manual edition applicable to an operation remain part of its policy history. [ESF, Environmental and Social Policy, paragraph 72](https://www.adb.org/sites/default/files/institutional-document/1033311/environmental-social-framework.pdf), [published SPS applicability](https://www.adb.org/documents/safeguard-policy-statement)
 
-<!--
-**Previous Safeguard Policies**
+### The 2009 Safeguard Policy Statement
 
-* *[Environment Policy](http://www.adb.org/documents/environment-policy-asian-development-bank)* (Nov 2002) | [PDF](http://www.adb.org/sites/default/files/institutional-document/33343/files/environment-policy.pdf)
-    - [Operations Evaluation Department Evaluation Study: Environmental Safeguards](http://www.adb.org/documents/environmental-safeguards) (Sept 2006) | [(PDF)](http://www.adb.org/sites/default/files/evaluation-document/35443/files/ses-es.pdf)
+The [Safeguard Policy Statement (SPS)](https://www.adb.org/documents/safeguard-policy-statement) was approved in **July 2009** and applied to ADB-supported projects reviewed by management after **20 January 2010**. It brought the Bank's environment, involuntary resettlement and Indigenous Peoples safeguards into one policy framework, with three corresponding sets of safeguard requirements. Its objectives included avoiding adverse impacts where possible, addressing unavoidable effects, and strengthening borrower and client systems and capacity. [SPS and its application](https://www.adb.org/who-we-are/environmental-social-requirements/safeguard-policy-statement)
 
-* *[Policy on Indigenous Peoples](http://www.adb.org/documents/policy-indigenous-peoples)*  (1998) | [(PDF)](http://www.adb.org/sites/default/files/institutional-document/33441/files/policy-indigenous-peoples.pdf) | [NOTES](# "NOTES: ADB 1998 Indigenous Peoples Policy")
-    - *[Operations Manual Section F3/B 'Indigenous Peoples'](http://www.adb.org/documents/manuals/operations/OMF03-25Sep06.pdf)* (25 September 2006)
-    - *[Operations Evaluation Department Evaluation Study: Indigenous Peoples Safeguards](http://www.oecd.org/dataoecd/43/22/38984072.pdf)* (Feb 2007) | [PDF](http://www.adb.org/sites/default/files/evaluation-document/35441/files/sst-reg-2007-01.pdf)
+The statement followed a substantial process of policy development and engagement. Management approved the update concept in December 2004. A draft was disclosed in October 2007, followed by written consultation and workshops through April 2008. A second draft was consulted on from October to December 2008, before the working paper and Board discussions in early 2009. The published statement records engagement with member governments, civil society, affected people and other interested groups. [SPS, introduction](https://www.adb.org/sites/default/files/institutional-document/32056/safeguard-policy-statement-june2009.pdf)
 
-* *[Involuntary Resettlement Policy](http://www.adb.org/documents/policy-involuntary-resettlement)* (Aug 1995) | [PDF](http://www.adb.org/sites/default/files/institutional-document/32515/files/involuntary-resettlement.pdf) | [NOTES](# "NOTES: ADB 1995 Involuntary Resettlement Policy")
-    - *[Operations Evaluation Department Evaluation Study: Involuntary Resettlement Safeguards](http://www.adb.org/documents/involuntary-resettlement-safeguards)* (Sept 2006) | [PDF](http://www.adb.org/sites/default/files/evaluation-document/35442/files/sst-reg-2006-14.pdf)
--->
+The main achievement was to consolidate three separately developed safeguard policies, clarify the requirements addressed to borrowers and clients, and provide a more coherent basis for ADB's review and supervision. The update also sought to accommodate a changing range of financing arrangements and strengthen the use and capacity of country safeguard systems. Within that framework, safeguards specialists worked on environmental assessment, resettlement and Indigenous Peoples requirements, connecting project preparation and implementation to the Bank's policy obligations.
 
+The distinction between policy design and delivery remains important to the history. The [2014 operational review](https://www.adb.org/documents/safeguards-operational-review-adb-processes-portfolio-country-systems-and-financial-interm) examined country systems and financial intermediaries. The [2020 effectiveness evaluation](https://www.adb.org/documents/effectiveness-2009-safeguard-policy-statement) found uneven results and weaknesses in the approach to country systems, alongside gaps as financing and risk contexts changed. These evaluations help explain the case for revision; they do not establish that a newer policy necessarily produces better outcomes.
 
-In addition to the *Safeguard Policy Statement*, the ADB has published strategic frameworks for realizing socially-beneficial development, e.g. the *[Social Protection Operational Plan 2014−2020](http://www.adb.org/documents/social-protection-operational-plan-2014-2020)*. ADB also undertakes periodic reviews of its progress toward policy implementation.
+### Earlier safeguard policies
 
-<div class="well">
-<p><strong>Non-Policy Safeguard Frameworks</strong></p>
+The SPS built on three institutional safeguard policies:
 
-<ul>
-<li><em><a href="http://www.adb.org/Documents/Policies/Social_Protection/default.asp">Social Protection Strategy</a></em> (Aug 2001)</li>
-</ul>
-<ul>
-<li><a href="http://www.adb.org/Documents/Reports/Social_Protection/IN252-02.pdf">Social Protection Progress Report to the Board of Directors</a></li>
-</ul>
-<ul>
-<li><em><a href="http://www.adb.org/documents/social-protection-strategy">Social Protection Strategy</a></em> (Jan 2001)</li>
-</ul>
-<ul>
-<li><a href="http://www.adb.org/documents/social-protection-operational-plan-2014-2020">Social Protection Operational Plan 2014−2020</a></em> (Dec 2013)</li>
-<li><em><a href="http://www.adb.org/documents/special-evaluation-study-adb-s-social-protection-strategy">Special Evaluation Study on ADB’s Social Protection Strategy</a></em> (7 Nov 2012)</li>
-</ul>
-
-</div>
-
-<!--
-In addition to the *Safeguard Policy Statement*, the ADB has published strategic frameworks for realizing socially-beneficial development, e.g. the *[Social Protection Operational Plan 2014−2020](http://www.adb.org/documents/social-protection-operational-plan-2014-2020)*. ADB also undertakes periodic reviews of its progress toward policy implementation.
-
-* *[Social Protection Strategy](http://www.adb.org/Documents/Policies/Social_Protection/default.asp)* (Aug 2001) | [print version](# "published July 2003") | [NOTES](# "NOTES: ADB 2001 Social Protection Strategy")
-    - [Social Protection Progress Report to the Board of Directors](http://www.adb.org/Documents/Reports/Social_Protection/IN252-02.pdf) (Sept 2002)
-
-* *[Social Protection Strategy](http://www.adb.org/documents/social-protection-strategy)* (Jan 2001)
-    - *[Social Protection Operational Plan 2014−2020](http://www.adb.org/documents/social-protection-operational-plan-2014-2020)* (Dec 2013)
-    - *[Special Evaluation Study on ADB’s Social Protection Strategy](http://www.adb.org/documents/special-evaluation-study-adb-s-social-protection-strategy)* (7 Nov 2012)
--->
-
-<a name="adb-development-policy"></a>
-
----
-
-## **Aspirational / Developmental Policies**
-
-While safeguards policies are intended for risk avoidance, mitigation and management, other forms of social policy govern how the ADB invests in development initiatives. These 'aspirational development policies'<sup>ref.</sup> set out to better articulate ADB's notion of 'social development' and to address how these aims can be realized in practice.
-
-
-<div class="well" id="development-policies">
-
-<p><strong>Development Policies</strong></p>
-
-<ul>
-<li><em><a href="http://www.adb.org/documents/strategy-2020-working-asia-and-pacific-free-poverty">Strategy 2020: Working for an Asia and Pacific Free of Poverty</a></em> (Apr 2008) | <a href="http://www.adb.org/sites/default/files/institutional-document/32121/strategy2020-print.pdf">print</a> | <a href="http://www.adb.org/sites/default/files/institutional-document/32121/strategy2020-board-doc.pdf">board paper</a> | <a href="http://www.adb.org/sites/default/files/institutional-document/32121/brochure-strategy2020.pdf">brochure</a></li>
-<ul>
-<li><a href="http://www.adb.org/documents/midterm-review-strategy-2020-action-plan">Midterm Review of Strategy 2020 Action Plan</a></li>
-</ul>
-</ul>
-
-<ul>
-<li><a href="http://www.adb.org/site/development-effectiveness/adb-results-framework">ADB Results Framework</a> (2008)</li>
-<ul>
-<li><em><a href="http://www.adb.org/documents/adb-results-framework-2013-2016-quick-guide">ADB Results Framework 2013-2016: Quick Guide</a></em> | <a href="http://www.adb.org/documents/adb-results-framework-2013-2016-quick-guide">PDF</a></li>
-<li><em><a href="http://www.adb.org/documents/supplementary-appendix-b-standard-explanatory-data-definitions">Standard Explanatory Data Definitions</a></em> (2014) | <a href="http://www.adb.org/sites/default/files/institutional-document/33903/rf-sed-definitions.pdf">PDF - 2014 Update</a></li>
-<li><em><a href="http://www.adb.org/documents/review-adb-results-framework">Review of the ADB Results Framework</a></em> (Dec 2012)</li>
-<li><em><a href="http://www.adb.org/documents/adb-results-framework-interim-update-mtr">ADB’s Results Framework: Interim Update to Align with the Midterm Review of Strategy 2020</a></em> (Dec 2014)| <a href="http://www.adb.org/sites/default/files/institutional-document/154037/adb-results-framework-interim-update.pdf">PDF</a></li>
-</ul>
-</ul>
+| Policy | Place in the safeguards lineage | Evaluation |
+| --- | --- | --- |
+| [Involuntary Resettlement Policy, 1995](https://www.adb.org/documents/policy-involuntary-resettlement) | Requirements addressing project-related displacement, compensation and resettlement | [Involuntary Resettlement Safeguards, 2006](https://www.adb.org/documents/involuntary-resettlement-safeguards) |
+| [Policy on Indigenous Peoples, 1998](https://www.adb.org/documents/policy-indigenous-peoples) | A distinct policy for the circumstances, rights and development concerns of Indigenous Peoples | [Indigenous Peoples Safeguards, 2007](https://www.adb.org/sites/default/files/evaluation-document/35441/files/sst-reg-2007-01.pdf) |
+| [Environment Policy, 2002](https://www.adb.org/documents/environment-policy-asian-development-bank) | The environmental policy setting from which the SPS's environmental requirements developed | [Environmental Safeguards, 2006](https://www.adb.org/documents/environmental-safeguards) |
 
-<ul>
-<li><em><a href="">Policy on Gender and Development, 2010</a></em></li>
-<ul>
-<li><em><a href="http://www.adb.org/sites/default/files/institutional-document/31483/om-c2.pdf">2010 Operations Manual Section C2/BP &amp; C2/OP</a></em></li>
-<li><a href="http://www.adb.org/sites/default/files/institutional-document/32035/gender-policy.pdf">2003 typeset version of the 1998 policy</a> | <a href="http://www.adb.org/sites/default/files/institutional-document/32035/gender-policy.pdf">PDF</a> | <a href="#">NOTES</a></li>
-<li><a href="http://www.adb.org/documents/implementation-review-policy-gender-and-development">Implementation Review of the Policy on Gender and Development</a> (Nov 2006)</li>
-<li><a href="http://www.adb.org/documents/series/gender-and-development-plan-action-annual-implementation-progress-reports">Gender and Development Plan of Action Annual Implementation Progress Reports</a> (Nov 2006)</li>
-<li><a href="http://www.adb.org/documents/interim-progress-report-policy-gender-and-development">Interim Progress Report on the Policy on Gender and Development</a> (2002)</li>
-</ul>
-</ul>
+These texts locate the requirements used in earlier operations and the professional fields from which the later framework developed. Read alongside the 2006–2007 evaluations, they also provide evidence about the issues that consolidation was intended to address. The resulting lineage runs from institutional mandate and policy authority, through operational instructions, to the safeguard requirements applied in project work.
 
-<ul>
-<li><em><a href="http://www.adb.org/documents/social-protection-strategy">Social Protection Strategy</a></em><sup><a href="http://www.adb.org/themes/social-development/social-protection">alternative website</a></sup></li>
-<li><em><a href="#">Implementation Review: Second Governance and Anticorruption Action Plan (GACAP II)</a></em> (December 2013)</li>
-</ul>
+### Disclosure and accountability within the policy framework
 
-</div>
+Safeguards sit alongside other institutional requirements. ADB's [Access to Information Policy](https://www.adb.org/documents/access-information-policy) governs its disclosure responsibilities, while the applicable safeguards establish borrower and client duties to inform and engage affected people. Under the ESF, high-risk assessments have minimum disclosure periods of 120 days before Board consideration for sovereign operations and 60 days for nonsovereign operations, subject to the policy's provisions. Institutional disclosure and meaningful engagement serve related purposes and place responsibilities on different actors.
 
+The [2012 Accountability Mechanism Policy](https://www.adb.org/documents/accountability-mechanism-policy-2012) provides for problem solving and independent compliance review. Its compliance function examines ADB's performance against applicable policies and procedures. Project grievance arrangements and the [Management-Led Grievance Redress Service](https://www.adb.org/who-we-are/management-led-grievance-redress-service) have different roles. The [Accountability Mechanism policy review](https://www.adb.org/who-we-are/accountability-mechanism/policy-review) remains underway at the review date; a proposed replacement and its consultation timetable are separate from the policy currently in effect.
 
-*[Strategy 2020](http://www.adb.org/documents/strategy-2020-working-asia-and-pacific-free-poverty)* is among the most recent examples of ADB development policy. *Strategy 2020* reaffirms ADB's vision of an Asia and Pacific free of poverty as well as its mission to help its developing member countries improve their living conditions and quality of life. To achieve these ends, *Strategy 2020* prioritizes three complementary development agendas: inclusive economic growth, environmentally sustainable growth, and regional integration. To better ensure that it is achieving the goals of Strategy 2020, ADB also developed a [results framework](http://www.adb.org/site/development-effectiveness/adb-results-framework) to facilitate progress assessments and evaluation of strategy efficacy.
+<div id="adb-development-policy"></div>
+<div id="development-policies"></div>
 
-Earlier development policies of the Asian Development Bank that remain in effect are the 2003 *Policy on Gender and Development*  and the 2001 *Social Protection Strategy*.
+## Aspirational and developmental policies
 
-The 2003 *[Policy on Gender and Development](http://www.adb.org/documents/policy-gender-and-development)* (GAD) seeks to mainstream awareness of gender issues in order to promote gender equality and women’s empowerment across all ADB operations&mdash;from country partnership strategies to the design and implementation of gender-inclusive projects and programs. The GAD policy is a stand-alone instrument and regarded by ADB as a necessary component for realizing sustained economic growth, faster poverty -reduction, and inclusive development. The GAD policy's relevance and approach were confirmed by the 2002 Interim Progress Report on the Policy on GAD and 2006 GAD Policy Implementation Review. Gender issues are also addressed ADB’s long-term strategic framework&mdash;Strategy 2020&mdash;as one of the five [drivers of change](). The results framework measures the Bank's performance with regard to gender issues relative to quantitative targets, which are [tracked and reported annually]().
+Safeguards have never comprised the full extent of social policy or social development practice at ADB. Other policies and strategies address the benefits the Bank seeks to advance and the social conditions that influence whether development can achieve them. These include gender equality and women's empowerment, social protection, poverty and inequality, participation, and access to services and opportunities.
 
-The 2001 *[Social Protection Strategy](http://www.adb.org/documents/social-protection-strategy)* (SPS) establishes the meaning of 'social protection' within ADB operations as a set of policies and programs designed to reduce poverty and vulnerability by promoting efficient labor markets, diminishing people's exposure to risks, and enhancing their capacity to protect themselves against hazards and interruption/loss of income. Priority interventions under this framework are those supporting social assistance and welfare services, including child protection and micro- and area-based schemes for poverty and vulnerability reduction; social insurance programs to cushion risks associated with unemployment, ill-health, disability, work-related injury and old age; and labor market policies and programs designed to generate employment, improve working conditions.
+The description **aspirational or developmental** is useful for distinguishing these aims from the historical core of safeguards. Their operational expression can nevertheless include required assessments, staffing responsibilities, action plans and results measures. [OM C3](https://www.adb.org/sites/default/files/institutional-document/31483/om-c3.pdf) connects these social dimensions to the Bank's work across the operational cycle.
 
+### Gender and development
 
-<!--
-* *[Strategy 2020: Working for an Asia and Pacific Free of Poverty](http://www.adb.org/documents/strategy-2020-working-asia-and-pacific-free-poverty)* (Apr 2008) | [print](http://www.adb.org/sites/default/files/institutional-document/32121/strategy2020-print.pdf) | [board paper](http://www.adb.org/sites/default/files/institutional-document/32121/strategy2020-board-doc.pdf) | [brochure](http://www.adb.org/sites/default/files/institutional-document/32121/brochure-strategy2020.pdf)
-    - [Midterm Review of Strategy 2020 Action Plan](http://www.adb.org/documents/midterm-review-strategy-2020-action-plan)
-document/32122/prs-2004.pdf)
--->
+The [Policy on Gender and Development](https://www.adb.org/sites/default/files/institutional-document/32035/gender-policy.pdf) was approved in **May 1998**; its familiar typeset publication dates from **June 2003**. It seeks to make gender considerations part of the Bank's wider operations, including country strategies and project design. Later issues of [OM C2](https://www.adb.org/sites/default/files/institutional-document/31483/om-c2.pdf) provide the associated operational instructions. The policy approval, publication and manual issue are distinct points in that history.
 
-<!--
-* *[Poverty Reduction Strategy, 2004](http://www.adb.org/sites/default/files/institutional-document/31483/omc01-14jul04.pdf)*
-    - *[Operations Manual Section F3/OP](http://www.adb.org/Documents/Manuals/Operations/OMF03_13may04.pdf)* (13 May 2004)
-    - *[Operations Manual Section C1/BP Poverty Reduction](http://www.adb.org/documents/manuals/operations/OMC01_14jul04.pdf)* (14 July 2004)
-    - [2004 typeset summary overview | PDF](http://www.adb.org/sites/default/files/institutional-document/32122/prs-2004.pdf)
--->
+The [2002 interim progress report](https://www.adb.org/documents/interim-progress-report-policy-gender-and-development) and [2006 implementation review](https://www.adb.org/documents/implementation-review-policy-gender-and-development) examine how that approach entered the Bank's work. They belong alongside the policy as evidence about implementation, including the responsibilities and capacity needed to carry gender concerns into operations.
 
-<!--
-* [ADB Results Framework](http://www.adb.org/site/development-effectiveness/adb-results-framework) (2008)
-    - *[ADB Results Framework 2013-2016: Quick Guide](http://www.adb.org/documents/adb-results-framework-2013-2016-quick-guide)* | [PDF](http://www.adb.org/documents/adb-results-framework-2013-2016-quick-guide)
-    - [Results Framework Indicator Definitions](http://www.adb.org/documents/supplementary-appendix-a-indicator-definitions) (2014) | [PDF - 2012 Update](http://www.adb.org/sites/default/files/institutional-document/32132/adb20results20framwork20indicators20definition-updated202012.pdf) | [PDF - 2014 Update](http://www.adb.org/sites/default/files/institutional-document/33902/rf-indicator-definitions.pdf)
-    - *[Standard Explanatory Data Definitions](http://www.adb.org/documents/supplementary-appendix-b-standard-explanatory-data-definitions)* (2014) | [PDF - 2014 Update](http://www.adb.org/sites/default/files/institutional-document/33903/rf-sed-definitions.pdf)
-    - *[Review of the ADB Results Framework](http://www.adb.org/documents/review-adb-results-framework)* (Dec 2012)
-    - *[ADB’s Results Framework: Interim Update to Align with the Midterm Review of Strategy 2020](http://www.adb.org/documents/adb-results-framework-interim-update-mtr)* (Dec 2014)| [PDF](http://www.adb.org/sites/default/files/institutional-document/154037/adb-results-framework-interim-update.pdf)
--->
+### Social protection
 
-<!--
-* *[Policy on Gender and Development, 2010]()*
-    - *[2010 Operations Manual Section C2/BP & C2/OP](http://www.adb.org/sites/default/files/institutional-document/31483/om-c2.pdf)*
-    - [2003 typeset version of the 1998 policy](http://www.adb.org/sites/default/files/institutional-document/32035/gender-policy.pdf) | [PDF](http://www.adb.org/sites/default/files/institutional-document/32035/gender-policy.pdf) | [NOTES](#)
-    - [Implementation Review of the Policy on Gender and Development](http://www.adb.org/documents/implementation-review-policy-gender-and-development) (Nov 2006)
-    - [Gender and Development Plan of Action Annual Implementation Progress Reports](http://www.adb.org/documents/series/gender-and-development-plan-action-annual-implementation-progress-reports) (Nov 2006)
-    - [Interim Progress Report on the Policy on Gender and Development](http://www.adb.org/documents/interim-progress-report-policy-gender-and-development) (2002)
--->
+The [2001 Social Protection Strategy](https://www.adb.org/documents/social-protection-strategy) addresses poverty and vulnerability through labor market policies, social insurance, social assistance and related measures. Its concern extends to the institutions and programs through which people manage risk and maintain access to income and services. This is a distinct field from the 2009 Safeguard Policy Statement, even where both concern people's exposure to harm.
 
-<!--
-* *Policy on the Role of Women in Development* (WID) (1985)
--->
-<!--
-* *[Social Protection Strategy](http://www.adb.org/documents/social-protection-strategy)* | [alt](http://www.adb.org/themes/social-development/social-protection)
-* *[Implementation Review: Second Governance and Anticorruption Action Plan (GACAP II)](#)* (December 2013)
--->
+The [2014–2020 Social Protection Operational Plan](https://www.adb.org/documents/social-protection-operational-plan-2014-2020) sets out a subsequent program of work; the [2012 evaluation of the strategy](https://www.adb.org/documents/special-evaluation-study-adb-s-social-protection-strategy) examines its implementation. Their dates and functions distinguish a strategy, an operational plan and an evaluation.
 
----
+### Development strategies and professional roles
 
-<!--
-**Operational Policies (*indicative*):**
+[Strategy 2020](https://www.adb.org/documents/strategy-2020-working-asia-and-pacific-free-poverty) expressed the Bank's development direction through three complementary agendas: inclusive economic growth, environmentally sustainable growth and regional integration. Its results frameworks translated institutional aims into measures of performance, including gender-related targets. The [2013–2016 results framework quick guide](https://www.adb.org/documents/adb-results-framework-2013-2016-quick-guide) retains one edition of that approach.
 
-* 2012: [Accountability Mechanism]()
-* 2011: [Improving Project Outcomes Report]()
-* 2011: [Public Communications Policy]()
-* 2008: [Review of the Independence and Effectiveness of the Operations Evaluation Department]()
-* 2003: [Combating Money Laundering and the Financing of Terrorism]()
+[Strategy 2030](https://www.adb.org/documents/strategy-2030-prosperous-inclusive-resilient-sustainable-asia-pacific) provides the subsequent strategic context, including priorities concerning poverty and inequality, gender equality, climate resilience and institutional capacity. These frameworks show how the Bank's social aims are expressed through investment priorities, operational instructions and results measures, alongside the safeguards that govern adverse impacts.
 
-* *[Public Communications Policy](http://www.adb.org/Documents/Policies/PCP/PCP-R-Paper.pdf)* (March 2005) [NOTES](# "NOTES: ADB 2005 Public Communications Policy")
+These fields were also reflected in the Bank's professional staffing. The [2006 review of the Gender and Development Policy](https://www.adb.org/sites/default/files/institutional-document/32029/gender-and-development.pdf), particularly paragraphs 90–99, describes central policy and technical capacity alongside gender specialists in regional departments and resident missions. It identifies social development and social protection as distinct fields of expertise. The review also records that some gender specialists acquired broader social development and safeguard responsibilities after the 2002 reorganization, an overlap that could dilute their gender work.
 
-* *[Implementation Review: Second Governance and Anticorruption Action Plan (GACAP II)](#)* (December 2013)
--->
+The [2009 SPS](https://www.adb.org/sites/default/files/institutional-document/32056/safeguard-policy-statement-june2009.pdf) identifies its central Environment and Safeguards Division within the Regional and Sustainable Development Department (RSDD). RSDD was renamed the Sustainable Development and Climate Change Department (SDCC) in 2015. The [2020 safeguards evaluation](https://www.adb.org/documents/effectiveness-2009-safeguard-policy-statement) describes central safeguards capacity in SDCC alongside specialists in operational departments and resident missions. These arrangements combined central policy work with support to operations, while wider social development, gender and social protection work continued through their own policy and professional roles. [2015 departmental change](https://www.adb.org/sites/default/files/page/561781/adf-12-internal-reforms.pdf)
 
-<!--
-Additional References:
-http://www.adb.org/site/safeguards/main
--->
+The institutional arrangements have continued to change: the December 2025 issue of [OM F1](https://www.adb.org/sites/default/files/institutional-document/31483/om-f1.pdf) identifies the Office of Safeguards as its responsible unit. Reading the department, role and policy edition together makes it possible to understand both the historical remit of a safeguards specialist and the wider contribution of environmental and social practitioners to the Bank's development work.
 
-
-<!--
-
-[Pacific Approach: 2016 - 2020](https://www.adb.org/sites/default/files/institutional-document/190666/rcspacific-2016-2020.pdf)
-
-[ADB Launches Strategy 2030 to Respond to Changing Needs of Asia and Pacific](https://www.adb.org/news/adb-launches-strategy-2030-respond-changing-needs-asia-and-pacific)
-
-[Strategy 2030: Achieving a Prosperous, Inclusive, Resilient, and Sustainable Asia and the Pacific](https://www.adb.org/documents/strategy-2030-prosperous-inclusive-resilient-sustainable-asia-pacific)
-
-[ADB's Focus on Social Development](https://www.adb.org/about/social-development)
-
-[Our Work in the Pacific](https://www.adb.org/publications/our-work-pacific)
-
-[Country Partnership and Regional Cooperation Strategies Under Preparation](https://www.adb.org/countries/documents/country-strategies-programs-under-preparation)
-
-[U.S. Position on the Asian Development Bank’s Safeguard Policy Statement (SPS) (July 2009)](https://www.treasury.gov/resource-center/international/development-banks/Documents/ADB%20Safeguard.pdf)
-
--->
+[Compare IFC](./social-policy_ifc.md) · [Compare the World Bank](./social-policy_world-bank.md) · [Return to On Policy](./README.md)

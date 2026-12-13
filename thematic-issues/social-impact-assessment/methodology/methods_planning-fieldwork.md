@@ -1,103 +1,37 @@
-# Logistical Planning
+# Planning fieldwork
 
-## Questionnaire Household Surveys
+A fieldwork plan translates the study's evidence needs into a feasible sequence of visits, interviews, observations, quality checks, and follow-up. It should explain who will be reached, how they will be selected, which conditions could exclude them, and how the team will respond. The plan protects both the credibility of the evidence and the time and welfare of participants and staff.
 
-<div class="card" style="max-width: 440px;">
-  <h4 class="card-title">Characterization of Questionnaire Surveys</h4>
+## Plan around the research design
 
-* structured
-* semi-random (tracking households interviewed, if possible)
+Define the populations and units before allocating interview targets. A household questionnaire, a worker interview, a facility observation, and a focus-group discussion answer different questions. Probability survey selections follow their sampling frame; purposive interviews follow an explicit rationale for including relevant experiences.
 
-</div>
+Use the [sampling guide](../baseline-surveys/sampling-and-quantitative-analysis.md) to specify survey precision and selection. Use the [questionnaire and fieldwork guide](../baseline-surveys/questionnaire-and-fieldwork.md) to develop modules, respondent eligibility, translation, and pilot procedures. Record which measures must remain comparable across sites and rounds, and which local questions can adapt.
 
-### Estimating Potential Number of Questions Per Surveyor
+## Estimate capacity from a pilot
 
-Baseline questionnaire surveys will last approximately one hour. The survey team anticipates that on average respondents will answer one question every minute. This results in approximately 60 questions per hour&mdash;although it is possible for a skilled enumerator and rapid respondent to make it through one question every 10 seconds, reaching up to 360 questions per hour.
+Measure the time needed for introductions, consent, respondent selection, each module, travel, breaks, upload, and correction. Test the difficult routes and language arrangements, as well as the easiest interviews. Account for market days, agricultural work, school schedules, religious events, tides, and seasonal access where relevant.
 
-Enumerators will ask as many questions as possible within that hour according to a structured interview schedule organized in priority 'modules'. In situations where enumerators are able to work through a multitude of questions, they will be asked to work through (and select) different modules in order of priority.
+For illustration, four enumerators completing four interviews on each of 15 interviewing days would produce 240 completed interviews. Those values are planning assumptions. Revisit days, failed contacts, training, supervision, and transit can reduce the number of productive days or completions. Compare several scenarios and allocate a contingency rather than promising the arithmetic maximum.
 
-Order of priority for structured surveys is as follows:
+Interview capacity does not establish a confidence level or margin of error. Nor does interviewing many people in group sessions turn those participants into a probability sample. The historical [Maluku field-planning material](./methods_identifying-target-baseline-data_case-study-mtb.md) records a particular proposed itinerary; its staffing and throughput assumptions require fresh assessment before reuse.
 
-- identity distribution
-- livelihoods
-- living conditions
-- health / security conditions
-- access to basic services
-- territorial ties / population mobility
-- household composition
-- asset ownership
+## Assign responsibilities and rehearse
 
-[[See Case Study - Maluku Islands]](./methods_identifying-target-baseline-data_case-study-mtb.md)
+Give responsibility for sample control, logistics, safeguarding, supervision, and data review to named roles. Facilitating a discussion and recording it are separate tasks. Plan interpreters and relevant language skills, and review how staff relationships with participants might influence responses.
 
-### Estimating Potential Number of Surveys Per Surveyor
+Rehearse identification of selected units, consent explanations, neutral probing, sensitive questions, and interruption or withdrawal. Pilot the instruments and the complete delivery process, including offline collection, charging, synchronization, and correction of flagged records. The [DIME handbook, chapter 4](https://worldbank.github.io/dime-data-handbook/acquisition.html), distinguishes content and data pilots and recommends preparing quality checks before collection starts.
 
-The ESMS baseline schedule anticipates that one field enumerator can conduct 6 one-hour surveys in one day, and to keep this pace for a maximum of three days between rests.  Combining days of rest with transportation between and around study sites to maximize productive time, each period of ESMS field survey can only be reasonably planned for periods of up to four weeks in duration.
+Meet community representatives to explain the study and arrange access, while providing ways for people to participate without gatekeepers choosing every respondent. Offer appropriate times and accessible venues. Plan confidential interviews where group discussion would expose a participant's circumstances or create pressure to agree. Explain the actual limits of confidentiality in a group.
 
-Dedicating two enumerators per team full-time to this task would allow for up to a maximum of 468 one-on-one interviews to be gathered during fieldwork. Sampling 468 people provides only ca. 60% confidence values for a populations of 105,341 [MTB total population according to BPS 2010 data] at a 0.018% degree of accuracy. This means that questionnaire surveys cannot be relied on alone to describe village socio-economic conditions with a high degree of certainty that the results reflect normal distributions (e.g., incidents of disease within a village).
+## Track implementation and quality
 
+Maintain a controlled tracking record for every selected survey unit: attempts, eligibility, completion, refusal, temporary absence, and unresolved outcome. Follow the agreed revisit procedure. Any replacement rule belongs in the design and audit trail; fieldworkers should not improvise substitutions to meet a daily target.
 
-##  Focus Group Discussions / Participatory Rapid Appraisal
+Review daily progress against the intended sample and coverage. Combine automated checks with supervised observation and targeted or randomly selected back-checks. Resolve problems promptly, document changes, and avoid feedback that rewards speed or preferred answers. The World Bank's [data quality assurance guidance](https://dimewiki.worldbank.org/Data_Quality_Assurance_Plan) treats instrument design, field management, and frequent checks as connected responsibilities.
 
-<div class="card" style="max-width: 440px;">
-  <h4 class="card-title">Characterization of FGD / PRA</h4>
+## Close the fieldwork cycle
 
-* semi-structured
-* targeted population groups
+Reserve time for team debriefs, participant questions, outstanding data requests, and verification of unresolved observations. Return an accessible account of findings through an agreed channel, while protecting confidential contributions. Record incidents, inaccessible locations, language gaps, and departures from the plan so that the analysis can describe what was actually achieved.
 
-</div>
-
--
-
-As indicated above, representative village profiles cannot be rapidly generated based entirely on structured, one-on-one questionnaire surveys.  For this reason, the ESMS supplementary social baseline field team will utilize focus group discussions (FGDs) and participatory rapid appraisal (PRA) as alternative forms of data collection.
-
-
-FGD sessions will last approximately 2 hours. The ESMS team anticipates that on average respondents will answer 1 question every 3 minutes (20 questions/hour; 40 total), though it is possible to realize a response rate around 1 question every 2 minutes (30 questions/hour; 60 total). The ESMS team would be expected to be able to conduct between 3 and 4 FGD/PRA sessions on any given day.  Over the duration of a one-month study, the range of expected FGD/PRA studies is between 57 and 76 individual sessions.  Limiting the number of respondents for each session to a maximum of 16 people, the top potential number of respondents to be interviewed via FGD/PRA sessions is 1,216 people in total.
-
-The order of topical priority for focus group discussions will follow a similar overall progression as that of the questionnaire survey questions. For each participating village community a standard set of topics will be raised in gender disaggregated FGD/PRA with community members covering key areas of Project interest, and likely impact, including (a) socio-economic livelihoods (b) cultural heritage and the role of tradition/ dispute resolution in the village (c) health and other services; and (d) community security.  
-
-In addition to the standard set of topics, FGD facilitators will have discretion in selecting among one or more site specific themes to explore according to  particular conditions and circumstances of interest to FDD participants. Example topics include:
-
-  * marine / coastal focused livelihoods
-  * government services and access
-  * livelihood opportunities and development constraints
-  * gender, family and health
-
-The ESMS supplementary baseline survey will utilize FGDs to gather data and insights from targeted stakeholder groups, including women, the disabled and vulnerable as well as youth groups and the elderly. FGD facilitators will create an environment in which stakeholders feel comfortable to share their views openly—providing a safe space and a chance for everyone speak freely.
-
-
-
-### Field Study Implementation - Logistical Planning
-
-#### Provisional Itinerary of Activities On Site - Prescriptive Considerations for Project Planning
-
-Field study implementation will following a prescribed agenda of activities that can be roughly understood as follows:
-
-1. Day 1: Arrival, Introductions and Initial Investigations
-
-* The ESMS team arrives in the study village and meets with the local Village Head (*Kepala Desa*) and other local notables to introduce the team members and to review the purpose and scope of survey activities.  Team members sub-divide themselves into data collection groups, with some individuals designated to facilitate FGDs/PRAs, some to serve as FGD data recorders, and some designated with responsibility for conducing questionnaire surveys. ESMS team co-leads work with field team members to ensure that data collection is being carried out appropriately. ESMS team co-leads also work independently with local stakeholder to address specific data-collection objectives, defined per *kecamatan*.
-
-1. Days 2,3 & 4 [according to sample requirements]
-
-* Household questionnaires and FGD/PRA session continue, addressing thematic issues of interest (including FGD session with vulnerable groups / special interest stakeholder groups)
-* On the final day of studies, the ESMS team prepares for departure.  In some cases, the field team may not be able to stay overnight in a target study village; in such cases the team will prepare daily transportation between the field site and the site of local accommodations.
-
-
-#### Factoring for time and transportation
-
-In the following provisional field schedule, consideration has been given to contingency planning and the likelihood of delays and the need for scheduling revisions.
-
-**ANNEX 4**
-{INSERT [ANNEX 4: Definition of Field Schedules: Transit Time Calculations]}
-
-#### Preliminary Schedules
-
-Consultancy proposes that supplementary baseline field studies occur in two parts. Splitting the survey into two parts accounts for the expanded  scope of the study and accommodates different logistical challenges that correspond with seasonal change--particularly challenges associated with sea travel. A phased approach also allows for follow-up on data requests made to specific government partners.
-
-The first round of fieldwork will occur in March 2015 and will focus on village communities on the island of Yamdena that are accessible by road. The second round of fieldwork will occur in June 2015 and will focus on villages on Selaru Island as well as communities in the north of Yamdena Island and on Larat Island. **ANNEX 5** provides an overview of study groupings according to fieldwork component; it further shows how study sites will be distributed across ESMS study teams. **ANNEX 6** provides a detailed (daily) schedule for ESMS team site visits.
-
-
-**ANNEX 5**
-%%{[INSERT ANNEX 5: Study Implementation Groupings]}%%
-
-**ANNEX 6**
-%%{[INSERT ANNEX 6: Field Schedules]}%%
+The fieldwork record should support the final coverage statement and explain remaining uncertainty. Preserve its link to the [processing workflow](./methods_data-processing.md) and the [methods references](./references.md).

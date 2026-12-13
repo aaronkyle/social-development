@@ -1,93 +1,49 @@
-# Identification of Target Baseline Data
+# Identifying target baseline data
 
-### Identification of Target Baseline Data: Responding to [Anticipated] Positive Impacts
+Select baseline data by working backward from a project decision. Identify the change that may occur, the people exposed to it, the resources or relationships involved, and the evidence needed to choose and assess a response. This keeps the survey focused while making the reason for each question reviewable.
 
-As a major source of regional economic investment, local stakeholders expect the communities near to the client to garner significant positive change from the Project. Some common expectations of a regional extractive industries investment project are:
+The original Maluku discussion considered employment, local procurement, public services, migration, prices and resource access around a proposed regional investment. These remain useful lines of inquiry. Establish their relevance through the project's activities and local consultation before treating them as expected outcomes.
 
-   * public sector revenues from taxes and royalties
-   * improved local training and skills development opportunities
-   * increased local skills base
-   * increased local labor pool
-   * employment creation for skilled, semi-skilled and unskilled workers
-   * improved local wage and income levels (including opportunities for local
-sourcing and higher prices obtainable for local products)
-   * new business development opportunities
-   * expanded livelihood opportunities
-   * improved housing, water and sanitation
-   * improved communications infrastructure
-   * improved access to, and expansion of, public infrastructure, services and utilities
-   * coordination and alignment of the project to existing national and provincial level health programs, (e.g., TB, HIV/AIDS), and future development plans
+## Describe the pathway before choosing an indicator
 
-Although not all local expectations will be merited by the actual project plans and commitments, the client will invest in economic and social development initiatives in local communities as part of both contractual agreements with the Government of Indonesia as well as in line with a project commitment to sustainable development.  Client regional and local investment is expected to contribute to increased links between local, regional, national, and even international economies. Community members throughout the region, and especially those communities near to the project LSB, are likely to realize increased accessibility and availability of goods and services and deepening economic integration.  Local government authorities are likely to realize increased political power as well as increased responsibility for providing and maintaining adequate social services (health, education, waste management, electricity, water supplies, telecommunications, road systems, etc.).
+A useful pathway links an activity to an exposure and a consequence: construction restricts a landing place; fishers travel farther or lose fishing time; costs, earnings or food availability change. Measure the links needed to assess that mechanism, including season and feasible alternatives. Household income alone would leave much of the pathway unexplained.
 
-To adequately monitor how the project is benefiting local community stakeholders and achieving its self-defined sustainable investment targets, the project will collect data for cross-section of indicators of potential direct and indirect impacts.  To effectively measure project performance, these indicators will need to be monitored and evaluated over time.
+Consider opportunities with the same discipline. Recruitment may increase earnings for selected workers, while access to training, care responsibilities, contract duration and recruitment practices determine who benefits. Distinguish a company commitment, a community expectation, a delivered output and an observed outcome.
 
+IFC Performance Standard 1 links assessment to recent baseline evidence and calls for attention to people facing disproportionate impacts. Its management provisions connect actions with outcomes, indicators, responsibilities and time periods. These are useful anchors for an indicator register. [IFC, 2012, PS1 paragraphs 7, 12 and 16](https://www.ifc.org/content/dam/ifc/doc/2010/2012-ifc-performance-standards-en.pdf#page=5)
 
-### Identification of Target Baseline Data: Responding to [Potential] Negative Impacts
+## Specify measures and denominators
 
-Potential impacts associated with the client will most likely be indirect--resulting especially from potential in-migration of 'opportunity seekers' into local communities near to the LSB base.
+For each indicator, record the purpose, population, observation unit, numerator and denominator, reference period, source, disaggregation, calculation and management response. Define which observations count as missing and who is responsible for resolving them.
 
-Potential impacts to local infrastructure, services and utilities deriving from project-induced in-migration include:
+| Decision | Candidate baseline measures | Supporting evidence |
+| --- | --- | --- |
+| Protect access to productive resources | Users, activity, season, effort, net returns and dependence on the affected access point | Use records, routes, tenure and seasonal mapping |
+| Design local recruitment and training | Skills, availability, barriers to participation and existing earnings | Individual interviews, employer demand and training provision |
+| Plan service capacity | Population served, operating capacity, reliability, cost and travel time | Facility records, household use and verified routes |
+| Assess housing and price pressures | Tenure, rent, household spending, crowding and a consistent local price basket | Rental-market inquiry, repeated prices and settlement change |
+| Monitor livelihood restoration | Real welfare, productive opportunities, access and assistance received | Original affected cohort, payment records and follow-up interviews |
 
-   * increased use of existing roads and transportation systems
-   * increased pressure on education and health services and infrastructure
-   * increased pressure on waste management systems
-   * increased demand for electricity, water supplies, and sanitation
-   * increased demand on communications networks
-   * increased demand for housing
-   * increased use of/demand for community, religious, and recreational facilities
-   * unplanned and uncontrolled development of squatter settlements
+These are proposed specifications to adapt. Define “local” for recruitment, distinguish workers from jobs or workdays, and separate sales from net earnings. Record a facility's capacity and operating status alongside its presence. Specify whether a land denominator covers ownership, actual use or affected area.
 
-Consequent negative (indirect) impacts of the client to local economies, livelihood strategies of affected communities, and health contexts might thus be:
+## Measure distribution and changing membership
 
-   * increased poverty deriving from increased cost of living (inflation in costs of land, food, fuel and housing)
-   * increased indebtedness
-   * increased economic vulnerability for marginal groups (women, elderly, disabled, etc.)
-   * increased dependence on cash-based economy to meet needs
-   * reduced influence of traditional beliefs and knowledge
-   * loss of cultural heritage
-   * economic displacement derived from increased competition for economic resources and employment (e.g., loss of productive land to urban settlement, increased demand for housing and higher property prices)
-   * deterioration of local subsistence production systems (e.g., ecosystem services)
-   * changes in nutritional status
-   * proliferation of communicable diseases (including sexually transmitted infections, respiratory infections, waterborne diseases)
-   * inadequate public hygiene facilities
-   * increased incidence of accidents and fatalities, such as may be associated with project traffic or other hazards (e.g., spills and releases)
-   * increased air and marine traffic
-   * increased exposure to potentially hazardous materials (road dust; air pollution related to industrial activity, vehicles, cooking, heating, or other forms of combustion/ incineration; landfill refuse or incineration ash; effects of other project-related solvents, paints, oils)
-   * insufficient number of health centers, staff and medical supplies (e.g., inadequate staffing levels and competencies, or technical capabilities of health care facilities)
-  * loss of indigenous medicines and unique cultural health practices
-  * reduced public safety during construction
-  * increased violence and security concerns related to psychosocial impacts (manifested via substance misuse and abuse of drugs, alcohol, smoking; depression and changes to social cohesion, etc.)
+Identify exposure groups before collection: tenants, owners, workers, resource users, hosts and incoming households may experience the same change differently. Examine barriers and dependence within those groups. Gender, age, disability or identity can inform disaggregation without becoming a complete explanation of vulnerability.
 
-Example indicators that the project is inducing negative impacts on local communities:
+Migration can increase demand, labor supply and trade at the same time. Analyze population change alongside service capacity, prices, access and livelihood opportunities. The [migration monitoring discussion](../../migration/monitoring-and-evaluation.md) connects these measures to management responses. Avoid using a person's origin as a substitute for evidence about behavior or risk.
 
-   * increased food scarcity
-   * diminishing affordability of housing and/or construction materials
-   * increasing indebtedness
-   * increasing disease epidemics
-   * increasing occurrence and practice of social vices
-   * increasing domestic violence and rape
-   * intra- and inter- group jealousy
-   * rising crime and violence
-   * heightening or changing ethnic tensions
-   * breakdown of law and order
-   * increasing probability of public security force intervention
-   * increasing prevalence of sex workers
-   * changing prevalence of entrepreneurs (new businesses)
-   * increasing prevalence of predatory / informal money lenders
-   * price inflation
+Use a coherent welfare measure alongside access and security measures. Increased cash expenditure can reflect higher prices, household expansion or recovery spending. Track composition, season and a documented price basis before interpreting it as improved living standards.
 
+## Align with national instruments
 
-### Identification of Target Baseline Data: Accounting and Evaluating for Project-Induced Change
+Compare the proposed measure with the relevant national questionnaire and published table. Match the household definition, eligible respondent, reference period, unit, response categories, geography and survey edition. Record the relationship as exact, compatible after a stated conversion, partial or unsuitable for comparison.
 
-It is also important to bear in mind that the ramifications of project-induced impacts to local communities are rarely clear in advance. It is therefore important to measure socio-economic changes that may have either 'positive' and 'negative' ramifications for project-affected people and communities.  For example, consider the potential for the following changes to have both positive and negative ramifications for different stakeholder groups and population sub-sets:
+The [Indonesia](../baseline-surveys/baseline-survey-indonesia.md) and [Nepal](../baseline-surveys/baseline-survey-nepal.md) guides develop these crosswalks. National definitions support comparability; additional questions about customary access, seasonal use or project assistance preserve the local relationships needed for assessment. A district estimate supplies context rather than an individual eligibility finding.
 
-   * monetization of remote rural economies, improving purchasing power and increasing trade
-   * changing local and regional business development opportunities
-   * opportunities to build community organizational structures
-   * increased individual, household, and community empowerment stemming from increased income and wealth
-   * increased attention and input by government authorities, NGOs, etc.
-   * increased local tax revenue levels
-   * changing role of traditional medical providers
+## Plan the interpretation and response
 
-A comprehensive and robust baseline survey framework must therefore take into account the need to monitor a variety of socio-economic contexts in order to anticipate and evaluate the potential for unintended direct and indirect impacts.
+Draft the output table before finalizing the questionnaire. Check that the frame and sample support the intended geographic and subgroup comparisons. The UN survey guidelines connect objectives, questionnaire design and tabulation planning in sections 2.2.2–2.2.3. [UN, 2008, pp. 17–20](https://unstats.un.org/unsd/publication/seriesf/seriesf_98e.pdf#page=29)
+
+Assign follow-up frequency and review triggers according to the pathway. An interruption to drinking water calls for rapid operational monitoring; livelihood recovery may need repeated seasonal observation. Before-and-after change describes what happened. Attribution requires a justified comparison design and evidence about competing explanations.
+
+Continue with [baseline collection](./methods_baseline-data-collection.md), [survey design](./methods_survey-design.md), the [detailed baseline series](../baseline-surveys/README.md) and [methods references](./references.md).

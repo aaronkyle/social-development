@@ -1,3 +1,27 @@
+# Nepal: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Nepal’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover indigenous peoples, involuntary resettlement, environment.
+
+## Country context
+
+The country research connects the legal framework with evidence from project resettlement plans, household surveys, budgets and livelihood commitments. The [Upper Trishuli-1 analysis](https://applied-anthro.com/case-studies/nepal/upper-trishuli-resettlement.html), for example, distinguishes recorded acquisition and planned additional assistance. Comparisons across road and hydropower plans also show why affected-population definitions and the scope of each budget must be checked before comparing totals.
+
+A disclosed plan or budget records a commitment; evidence of payment, delivery and livelihood outcomes is needed to assess implementation. This provides a practical link between the legal comparison and questions of institutional capacity, accountability and remedy.
+
+The historical comparisons predate the [Environment Protection Act, 2019 (2076)](https://climate.mohp.gov.np/images/Environment-Protection-Act-2019-English.pdf). Its enacted text addresses environmental protection, climate change and compensation for pollution damage. Continuing analysis needs to follow later amendments and implementing rules while retaining the editions used in earlier project and country studies.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/NPL/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Nepal: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -55,5 +79,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Indigenous Peoples matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/NEP_IP_Equivalence%20assessment%20matrix_draft%20as%20of%20Dec2016.pdf`
 - Involuntary Resettlement matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/Equivalence%20Assessment_IR%20Nepal%20HH%20comments%20track%20changes%20INCORPORATED_8Feb2016_web%20version.pdf`
 - Environment matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/NEP_Env_Equivalence%20Assessment%20matrix_draft%20as%20of%20Dec2015.pdf`
+
+</details>
 
 </details>

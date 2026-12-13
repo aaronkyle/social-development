@@ -1,3 +1,6 @@
+***
+---
+
 # Indonesian Laws Relevant to Public Consultation and Disclosure
 
 **National Laws**
@@ -10,24 +13,24 @@
 * Regulation of the Minister of Forestry of the Republic of Indonesia No. P. 33/Menhut-II/2010 re: Procedures for Release of Convertible Production Forest
 * [Regulation of the Minister of Marine Affairs and Fisheries No. Per.08/Men/2009 re: Community Participation and Empowerment in the Management of Coastal Areas and Small Islands](./IDN-analysis/consultation_participation/IDN_PERMEN-KP-8-M-2009_community-participation-coastal-areas_consultation_disclosure.md)
 * [Regulation of the State Minister of Environment of Republic of Indonesia No. 16 of 2012 re: Guidelines for Composing Environmental Documents](./IDN-analysis/consultation_participation/IDN_PERMEN-LH-16-2012_guidelines-environmental-documents_consultation_disclosure.md)
-* [Regulation of the State Minister of Environment No. 17 of 2012 re: Guideline for Community Involvement in Environmental Impact Statement and Environment Licensing Process](./IDN-analysis/consultation_participation/IDN_PERMEN-LH-17-2012_community-involvement-environmental-licensing_consutlation_disclosure.md)
+* [Regulation of the State Minister of Environment No. 17 of 2012 re: Guideline for Community Involvement in Environmental Impact Statement and Environment Licensing Process](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/IDN_country-law_public-consultation.html)
 * MENLH-03-2012-Biodiversity Park: Presidential Regulation (Perpres) No. 09 of 2013 re: Implementation Management of Upstream Oil and Gas
 * Presidential Regulation No. 71/2012 re: Land Procurement Procedures for Development and the Public Interest
-* [Presidential Decree No. 78/2007 re: Ratification Convention for the Safeguarding of the Intangible Cultural Heritage (Convention for the Protection of Intangible Cultural Heritage)](./IDN-analysis/consultation_participation/IDN_PERPRES-78-2007_ratification-convention-intangible-heritage_consultation_disclosure.md)
-* [Government Regulation in Lieu of Law of the Republic of Indonesia No. 1/2004 re: Amendment to Law No. 41/1999 on Forestry](./IDN-analysis/consultation_participation/IDN_PP-01-2004_amendment-forestry-law_consultation_disclosure.md)
-* [Government Regulation (PP) No. 27 of 2012 re: Environmental Permit](./IDN-analysis/consultation_participation/IDN_PP-27-2012_environmental-permit_consultation_disclosure.md)
+* [Presidential Decree No. 78/2007 re: Ratification Convention for the Safeguarding of the Intangible Cultural Heritage (Convention for the Protection of Intangible Cultural Heritage)](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/IDN_country-law_public-consultation.html)
+* [Government Regulation in Lieu of Law of the Republic of Indonesia No. 1/2004 re: Amendment to Law No. 41/1999 on Forestry](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/IDN_country-law_public-consultation.html)
+* [Government Regulation (PP) No. 27 of 2012 re: Environmental Permit](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/IDN_country-law_public-consultation.html)
 * Government Regulation (PP) No. 60 of 2012 re: Amendment to Government Regulation No. 10 of 2010 on Procedure of Altering the Appropriation and Function of Forest Areas
-* [Government Regulation (PP) No. 10 of 2010 re: Procedure of Altering the Appropriation and Function of Forest Areas](./IDN-analysis/consultation_participation/IDN_PP-10-2010_appropriation-of-forest-areas_consultation_disclosure.md)
+* [Government Regulation (PP) No. 10 of 2010 re: Procedure of Altering the Appropriation and Function of Forest Areas](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/IDN_country-law_public-consultation.html)
 * [Government Regulation (PP) No. 24 of 2010 re: Forest Area Utilization](./IDN-analysis/consultation_participation/IDN_PP-24-2010_forest-area-utilization_consultation_disclosure.md)
 * Government Regulation (PP) No. 60 of 2009 re: Amendment to Government Regulation No. 45 of 2004 on Forest Protection
-* [Government Regulation (PP) No. 45 of 2004 re: Forest Protection](./IDN-analysis/consultation_participation/IDN_PP-45-2004_forest-protection_consultation_disclosure.md)
-* [Government Regulation (PP) No. 03 of 2008 re: Amendment to Government Regulation No. 06 of 2007 on Forest Management and Forest Management Planning, and Forest Utilization](./IDN-analysis/consultation_participation/IDN_PP-03-2008_amendment-forest-area-utilization_consultation_disclosure.md)
+* [Government Regulation (PP) No. 45 of 2004 re: Forest Protection](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/IDN_country-law_public-consultation.html)
+* [Government Regulation (PP) No. 03 of 2008 re: Amendment to Government Regulation No. 06 of 2007 on Forest Management and Forest Management Planning, and Forest Utilization](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/IDN_country-law_public-consultation.html)
 * [Government Regulation (PP) No. 06 of 2007 re: Forest Management and Forest Management Planning, and Forest   Utilization](./IDN-analysis/consultation_participation/IDN_PP-06-2007_forest-area-utilization_consultation_disclosure.md)
 * Government Regulation (PP) No. 07 of 1999 re: Conservation of flora and fauna
 * [Government Regulation (PP) No. 27 of 1999 re: Environmental Impact Assessment](./IDN-analysis/consultation_participation/IDN_PP-27-1999_environmental-impact-assessment_consultation_disclosure.md)
 * Working Procedure Manual (PTK) No.027/PTK/XII/2007
 * Working Procedure Manual 017/PTK/III/2005 re: Guidelines for Providing Emergency Information, Community Development Program Guidelines, and Guidelines for Public Relations for Production Sharing Contracts in the Upstream Oil and Gas Environment [Bandan Pelaksana Kegiatan Usaha Hulu Minyak Dan Gas Buni;  BPMIGAS]
-* [Government Regulation (PP) 16_2004 re: Land Use Management](./IDN-analysis/consultation_participation/IDN_PP-16-2004_land-use-management_consultation_disclosure.md)
+* [Government Regulation (PP) 16_2004 re: Land Use Management](https://applied-anthro.com/social-policy/country-safeguard-systems/IDN/IDN_country-law_public-consultation.html)
 * [Decree (KepKa) of the Head of BAPEDAL  No. 8 of 2000  re: Public Participation in and the Disclosure of Information on the AMDAL Process](./IDN-analysis/consultation_participation/IDN_KEPKA-BAPEDAL-08-2000_participation-and-disclosure-in-AMDAL.md)
 * [Decree of the Chairperson of the Environmental Impact Management Agency, KEP 299/11 of 1996 re: Technical Guidelines on Social Aspects Assessment in Preparing Environmental Impact Analyses](./IDN-analysis/consultation_participation/IDN_KEPKA-BAPEDAL-299-11-1996_guidelines-social-assessment-in-EIA_consultation_disclosure.md)
 * [Decree of the Regent of Western Southeast Maluku Regency No. 520-366/2007 re: Price Standardization of Lands and Crops of Society Impacted by Development in the Government of Western Southeast Maluku Regency](./IDN-analysis/consultation_participation/IDN_Keputusan-Bupati-MTB-520-366-2007_price-standarization-lands-crops_consultation_disclosure.md)
@@ -66,7 +69,6 @@
 * Government Regulation (PP) No. 35 of 2004 re: Upstream Oil and Gas Business Activities
 * Government Regulation (PP) No. 42 of 2002 re: The Implementing Body for Upstream Crude Oil and Natural Gas Business Activities
 
-<!-- adding these in; need also to transfer content -->
 
 * Law (UU) No. 11 of 1967 re: Basic Provisions of Mining
 * Law No. (UU) 4 of 2009 re: Coal and Mineral Mining
@@ -101,7 +103,6 @@ Article 11 requires each State Party to the Convention to compile an inventory o
 Article 13 states that the Committee shall publish and keep up to date a list of property for which international assistance for State Parties has been granted.
 
 Article 27 requires State Parties to keep their publics informed of the threats faced by its cultural and natural heritage.
-
 
 
 ### Regulation of the Minister of the Interior of the Republic of Indonesia No. 72/2012 re: Operating Costs and the Cost of Supporting Implementation of Land Acquisition for Public Interest Development
@@ -239,8 +240,6 @@ c. Sertifikasi.
 ### Regulation of the Minister of Forestry of Republic of Indonesia No. P.18/Menhut-II/2011 Ttg: Guidelines for Borrow and Use of Forest Area
 
 
-
-
 ### Regulation of the Minister of Forestry of the Republic of Indonesia No. 4/Menhut-ll/2011 re: Forest Reclamation Guidelines
 
 SUMMARY
@@ -288,7 +287,6 @@ Articles 74-75 require the implementation of observation with an MRV system to m
 Article 76 requires the license holder to submit periodical reports of forest reclamation implementation to the Directorate General of Management Guidance for River Flow Area and Social Forestry, with copies to the Directorate General for Forest Planology [sic] of Ministry of Forestry; Directorate General of Mineral, Coal, and Geothermal, the Ministry of Energy and Mineral Resources; the Provincial Technical Office that handles forestry; and the District/City Technical Office that handles forestry.
 
 Articles 77-78 stipulate that the Forest Reclamation Report will consist of a Quarterly Report and an Annual Report, which aside from data on report format will contain SPAS data, photos of reclamation activities implementation, and a map with coordinates of reclamation acreage (scale 1:10,000). The license holder must also provide condition pictures/images of forest area borrow-use acreage from “the 0 year” up to the transfer/return of it.
-
 
 
 ### Regulation of the Minister of Forestry of the Republic of Indonesia No. P. 33/Menhut-II/2010 re: Procedures for Release of Forest Production Convertible
@@ -393,8 +391,6 @@ Article 12 stipulates that the government and regional governments shall hold gu
 	f. considering and following up the advice, suggestions, or objections from the community  in  the framework of the  management of coastal areas and small islands.
 
 Article 13 requires the government and regional governments to monitor and evaluate community participation and empowerment in the PWP-3-K. This monitoring will include planning and implementation activities, and achievement of results. This monitoring and evaluation will be taken into consideration in future participation and community empowerment.
-
-
 
 
 ### Regulation of the State Minister of Environment of Republic of Indonesia No. 16 of 2012 re: Guidelines for Composing Environmental Documents
@@ -564,9 +560,6 @@ Environmental Monitoring Controller
 Environmental Monitoring Result Reporting
 
 Finally, the document shall contain information on the number and types of PPLH licenses required; a commitment statement of RKL-RPL implementation; a bibliography; and appendixes deemed necessary and relevant.
-
-
-
 
 
 ### Regulation of the State Minister of Environment No. 17 of 2012 re: Guideline for Community Involvement in Environmental Impact Statement and Environment Licensing Process
@@ -792,7 +785,6 @@ Articles 44, 45 and 46 require the public announcement of the proposed environme
 ### Government Regulation (PP) No. 60 of 2012 re: Amendment to Government Regulation No. 10 of 2010 on Procedure of Altering the Appropriation and Function of Forest Areas
 
 
-
 ### Government Regulation (PP) No. 10 of 2010 re: Procedure of Altering the Appropriation and Function of Forest Areas
 
 SUMMARY
@@ -824,7 +816,6 @@ Article 48 defines a change in the appropriation of forest areas that has a sign
 DISCLOSURE
 
 No requirements identified.
-
 
 
 ### Government Regulation (PP) No. 24 of 2010 re: Forest Area Utilization
@@ -877,8 +868,6 @@ No English version found.
 DISCLOSURE
 
 No English version found.
-
-
 
 
 ### Government Regulation (PP) No. 45 of 2004 re: Forest Protection
@@ -976,7 +965,6 @@ DISCLOSURE
 No requirements for public disclosure identified.
 
 
-
 ### Government Regulation (PP) No. 06 of 2007 re: Forest Management and Forest Management Planning, and Forest Utilization
 
 SUMMARY
@@ -1067,7 +1055,7 @@ Article 133 states that the administrative sanction in the form of revocation of
 holders of IUPHHK inside natural forest in production forest if they violate the provisions of Article 73 paragraph 1 letter a or b;
 holders of IUPHHK of ecosystem restoration inside natural forest in production forest if they violate the provisions of Article 73 paragraph 5 letters a or b;
 holders of IUPHHK in HTI inside timber estate in production forest if they violate the provisions of Article 75 paragraph 1 letter a or b; and
-holders of IUPHHBK if they violate the provision of Article 76 letter a or b.  
+holders of IUPHHBK if they violate the provision of Article 76 letter a or b.
 
 Article 134 states that the license holders identified above will be given three written warnings in a period of 30 days for each warning before their licenses are revoked, in order to allow them to meet their obligations.
 
@@ -1131,10 +1119,7 @@ Article 33 requires all businesses/activities to be announced to the community b
 Article 35 requires all documents of environmental impact analysis, community suggestions, opinions and responses, conclusions from the commissions of assessment, and the decisions of environmental worthiness of the proposed business and/or activities to be transparent and available to the public. These documents must also be handed over by the responsible government agencies to a documentation and/or archive institution.
 
 
-
-
 ### Working Procedure Manual (PTK) No.027/PTK/XII/2007
-
 
 
 ### Working Procedure Manual 017/PTK/III/2005 re: Guidelines for Providing Emergency Information, Community Development Program Guidelines, and Guidelines for Public Relations for Production Sharing Contracts in the Upstream Oil and Gas Environment [Bandan Pelaksana Kegiatan Usaha Hulu Minyak Dan Gas Buni;  BPMIGAS]
@@ -1219,8 +1204,6 @@ Partnership, meaning the effort to achieve common goals with the rights and obli
 Delivery and release of land titles to the State or other parties through compensation in accordance with the prevailing laws.
 
 
-
-
 ### Decree (KepKa) of the Head of BAPEDAL  No. 8 of 2000  re: Public Participation in and the Disclosure of Information on the AMDAL Process
 
 SK-Bapedal-08-2000-IDN.pdf
@@ -1243,10 +1226,6 @@ The various steps in public involvement in AMDAL, namely:
      -  Stakeholders with interests in this proposed activity region, express their aspirations, needs, and community values in a public meeting, and also can give their suggestions for addressing impacts.
 • Representation in the AMDAL Commission
 • Access to Information.
-
-
-
-
 
 
 ### Decree of the Chairperson of the Environmental Impact Management Agency, KEP 299/11 of 1996 re: Technical Guidelines on Social Aspects Assessment in Preparing Environmental Impact Analyses
@@ -1309,7 +1288,7 @@ d) availability of work form, time and budget. [Original meaning uncertain, but 
 
 Appendix 3.A.1.2 lists as possible data collection methods (a) field observation/surveillance; (b) secondary data collection; (c) interviews using questionnaires; (d) in-depth interviews with public figures or people with understanding of the local society’s condition; and (e) focus-group discussions performed with small homogenous groups (5-7 persons) to collect their opinions, views and aspirations.
 
-Appendix 3.B requires the description of planned efforts/activities to contain data and information on (1) Policy and method of land procurements; (2) Intake of workforce, particularly from the local public; and (3) A development plan for public and social facilities.  
+Appendix 3.B requires the description of planned efforts/activities to contain data and information on (1) Policy and method of land procurements; (2) Intake of workforce, particularly from the local public; and (3) A development plan for public and social facilities.
 
 Appendix 3.C states that the environmental status should represent the condition of the social environment of the study area, particularly the social aspects identified in the Terms of Reference as being significantly impacted by the planned efforts/activities. The presented data on social aspects should be limited to relevant issues and closely related to the estimation and evaluation of impacts.
 
@@ -1329,7 +1308,6 @@ Appendix 4 states that in formulating the Environmental Management Plan (RKL) fo
 5) Compensation for the affected public, which is a form of environmental management, should consider mutual advantage.
 
 Appendix 5 states that in formulating the Environmental Monitoring Plan (RPL), and specifically in designing the monitoring of social aspects, the developing party should utilize information about the environmental quality obtained from the impacted society. The inclusion of such data should be accompanied by descriptions of the sample taking techniques applied, the number of samples taken and the location from where samples were taken. The environmental monitoring may also be performed by government institutions or the concerned public, provided there is an agreement with the developing party for such monitoring.
-
 
 
 ### Decree of the Regent of Western Southeast Maluku Regency No. 520-366/2007 re: Price Standardization of Lands and Crops of Society Impacted by Development in the Government of Western Southeast Maluku Regency
@@ -1353,7 +1331,6 @@ No requirements for public consultation identified.
 DISCLOSURE
 
 No requirements for public disclosure identified.
-
 
 
 ### Law (UU) No. 2 of 2012 re: Land Procurement for Development in the Public Interest
@@ -1410,7 +1387,6 @@ Article 56 requires any person to comply with the provisions of Acquisition of L
 Article 57 states that the public may participate in the performance of Acquisition of Land in the Public Interest, in the form of (1) providing inputs regarding the land acquisition (either orally or in writing); and (2) supporting the performance of land acquisition.
 
 
-
 ### Law (UU) No. 11 of 2010 re: Cultural Heritage
 
 SUMMARY
@@ -1457,12 +1433,9 @@ Sustainability
 DISCLOSURE
 
 
-
-
-
 ### Law (UU) No. 32 of 2009 re: Environmental Protection and Management
 
-Law 32/2009 defines requirements for environmental protection and management, which are intended to improve access to information and community participation in environmental protection and management. The law requires companies to disclose publicly environmental and social documents, including planning documents and the results of monitoring activities. Article 22 specifically requires that business activities that involve significant environmental impacts must be accompanied by environmental impact studies.
+Law 32/2009 defines requirements for environmental protection and management, which are intended to improve access to information and community participation in environmental protection and management. The law requires companies to disclose publically environmental and social documents, including planning documents and the results of monitoring activities. Article 22 specifically requires that businesses activities that involve significant environmental impacts must be accompanied by environmental impact studies.
 
 In Law (UU) №. 32, Article 22 stipulates that businesses or activities with significant environmental impacts must be accompanied by environmental-impact studies. Article 23 defines among significant impacts 1) change the terrain, 2) exploitation of natural resources, both renewable and non-renewable and 3) processes and activities which impacts the sustainability of natural and/or cultural reserves.
 
@@ -1679,9 +1652,6 @@ Article 14 entitles every investor to legal certainty and protection of its righ
 Article 26 stipulates that One-Stop Integrated Services are meant to assist investors in obtaining information about investments, provided by an authorized institution or agency in the investment sector delegated by an entity authorized to make licensing or non-licensing at the central, provincial or regency/city levels.
 
 
-
-
-
 ### Law (UU) No. 26 of 2007 re: Spatial Planning
 
 No English version found, left unedited.
@@ -1696,8 +1666,6 @@ In Law (UU) №. 26, regarding Spatial Planning, Article 5 Section 2 states that
 DISCLOSURE
 
 This Act specifically mandates the need for the establishment and utilization of green open space, the proportion of its range specified for at least 30 (thirty) percent of the total area of the city, filled with plants, either grow naturally or are deliberately planted.
-
-
 
 
 ### Law  (UU) No. 27 of 2007 re: Management of Coastal Zones and Small Islands
@@ -1715,7 +1683,6 @@ Stipulates that governments should encourage the activities of the community thr
 DISCLOSURE
 
 Local governments are obliged to disseminate the concept of RSWP-3-K, RZWP-3-K, Mining Area Allocation Plan-3-K, and RAPWP-3-K to get input, feedback, and suggestions for improvement.
-
 
 
 ### Law (UU) No. 40 of 2007 re:  Limited Liability Companies
@@ -1819,8 +1786,6 @@ The procedure for the submission of claims.
 The period for submission of claims.
 
 
-
-
 ### Law  (UU) No. 7 of 2004 re: Water Resources
 
 SUMMARY
@@ -1878,7 +1843,6 @@ The environment of the water resources and their surrounding areas;
 The social, economical and cultural activities of the community relating to the water resources.
 
 Article 67 states that the Government, regional government and the manager of the water resources, according to their authority, shall provide information on water resources to all stakeholders in the field of water resources. The implementation of this requires the submission of periodic reports of the results of activities to the Government institution and regional government responsible for the field of water resources from all Government institutions, regional government, legal entities, organizations, agencies and individuals engaged in activities related to water resources. Each of the reporting instances are responsible for the accuracy, truth and timeliness of the submitted information.
-
 
 
 ### Law (UU) No. 20 of 2003 re:  National Education System
@@ -1939,9 +1903,6 @@ DISCLOSURE
 The only identified requirement for public disclosure concerns the transparent and regular reports of evaluation of various educational matters.
 
 Articles 57 and 58 require the continual evaluation of learners’ achievements, institutions and education programs, in both formal and non-formal education at all levels, units and types of education. Independent bodies shall conduct this evaluation regularly in a comprehensive, transparent and systematic manner.
-
-
-
 
 
 ### Law (UU) No. 22 of 2001 re: Petroleum and Natural Gas
@@ -2011,8 +1972,6 @@ The stipulation of policies on petroleum and natural gas-related business activi
 Article 51 states that any entity that violates the restriction of data disclosure defined in Article 20 without right in any form shall be subjected to a one-year imprisonment or a fine of Rp. 10,000,000,000.
 
 
-
-
 ### Law (UU) No. 22 of 1999 re: Regional Administration
 
 UU-22-1999-IDN.pdf
@@ -2028,8 +1987,6 @@ This law is based on five principles: 1) democracy, 2) community participation a
 DISCLOSURE
 
 The Local Development Plan, to be developed based on a  bottom-up approach, by the executive branch, and must be directly disclosed to the legislative, as they are now responsible for its approval
-
-
 
 
 ### Law  (UU) No. 41 of 1999 re: Forestry
@@ -2203,9 +2160,6 @@ DISCLOSURE
 No requirements for public disclosure identified.
 
 
-
-
-
 Location Permit due to Environment Minister Decision
 
 CONSULTATION
@@ -2215,11 +2169,6 @@ No English version found.
 DISCLOSURE
 
 No English version found.
-
-
-
-
-
 
 
 ### Minister of Environment Regulation (LH) No. 08 of 2006 re: Guidelines for the Preparation of the Environmental Impact Assessment (AMDAL)
@@ -2271,9 +2220,6 @@ The Environmental Management Plan (RKL) is a plan devised to handle significant 
 4. Consideration of environmental economics as a basis for providing compensation for resources that cannot be recovered or that have been lost or damaged, both socio-economic and ecological, as a result of the business and/or activity.
 
 The formulation of the RKL is required to define the approach utilized in the environmental management plan. One of the alternative approaches listed is the socio-economic approach, which comprises efforts to overcome significant impact through measures based on social interaction.
-
-
-
 
 
 ### Government Regulation (PP) No. 55 of 2009 re: Second Amendment to Government Regulation No. 35 of 2004 on Upstream Oil and Gas Business Activities
@@ -2344,7 +2290,6 @@ Article 79 requires contractors to prioritize the use of domestic goods, service
 ### Decision Letter of MTB Regent due to Land Allocation for Public Interest
 
 
-
 ### Government Regulation (PP) No. 84 of 2000 re: Guidelines for Organization of Regional Government
 
 SUMMARY
@@ -2358,9 +2303,6 @@ No requirements for public consultation identified.
 DISCLOSURE
 
 No requirements for public disclosure identified.
-
-
-
 
 
 ## Regional Law
@@ -2385,9 +2327,6 @@ DISCLOSURE
 
 No requirements identified.
 
-
-
-<!-- lots of organization still to do... -->
 
 ## Sector-specific Law
 

@@ -3,8 +3,41 @@ title: social development
 date: 2005-10-11
 category: terminology
 slug: social-development
-summary: transformative processes of social change, usually intended to benefit human well-being
+summary: "Social development concerns changes in social conditions, relationships and institutions that affect people’s well-being, capabilities and participation"
 ---
+
+# Social development
+
+## Definition
+
+Social development concerns changes in social conditions, relationships and institutions that affect people’s well-being, capabilities and participation; here it also describes the policies and practices through which development actors seek to shape those changes and assess their consequences.
+
+## Sources
+
+“[Social Development Theory](http://www.instructionaldesign.org/theories/social-development.html).” n.d. *InstructionalDesign.org*. Article about Lev Vygotsky’s theory; the original reference named Vygotsky but did not establish that he authored the webpage.
+
+Jacobs, Garry, and Harlan Cleveland. 1999. “[Social Development Theory](http://www.icpd.org/development_theory/SocialDevTheory.htm).” International Center for Peace and Development, November 1.
+
+<span id="citation-3"></span>United Nations. 1995. *[Report of the World Summit for Social Development](http://daccess-dds-ny.un.org/doc/UNDOC/GEN/N95/116/51/PDF/N9511651.pdf?OpenElement)*. UN document A/CONF.166/9. Includes the Copenhagen Declaration and Programme of Action.
+
+<span></span>University College London. n.d. “[Inside Social Development Practice MSc](https://www.ucl.ac.uk/bartlett/development/study/masters/inside-social-development-practice-msc).” *The Bartlett Development Planning Unit*.
+
+<span></span>University College London. n.d. “[Social Development Practice MSc](https://www.ucl.ac.uk/prospective-students/graduate/taught/degrees/social-development-practice-msc).”
+
+<span id="citation-1"></span>Wikipedia contributors. n.d. “[Social Development Theory](http://en.wikipedia.org/wiki/Social_development_theory).” *Wikipedia*.
+
+<span id="citation-4"></span>World Bank. 2014. “[Social Development](http://www.worldbank.org/en/topic/socialdevelopment/overview#1).” Updated October 7. Accessed February 3, 2015.
+
+World Bank. n.d. “<span title="Source reference no longer available">Social Development</span>.” *World Bank Website: Topics > Social Development*.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/social-development.html#sources).
+
+## Related terms
+
+[meta-phenomenon](./meta-phenomenon.md) · [international financial institutions](./international-financial-institutions.md) · [social development practitioner](./social-development-practitioner.md)
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 ---
@@ -49,3 +82,5 @@ As a [field of practice](), social development involves the application of acade
 [^2]: c.f.: Psychology Developmental [e.g. Hay, Dale and Elizabeth A. Lemerise and Amy Halberstadt (eds.) *[Social Development](http://onlinelibrary.wiley.com/journal/10.1111/(ISSN)1467-9507)*. John Wiley & Sons Ltd. Online ISSN: 1467-9507]
 [^3]: United Nations. 1995. *[Report of the World Summit for Social Development](http://daccess-dds-ny.un.org/doc/UNDOC/GEN/N95/116/51/PDF/N9511651.pdf?OpenElement)* Doc ID# A/CONF.166/9 [Note: This document also includes the Copenhagen Declaration and Programme of Action.]
 [^4]: World Bank. "[Social Development](http://www.worldbank.org/en/topic/socialdevelopment/overview#1)" Last accessed: 2015-Feb-03 Last Updated: 2014-Oct-07.
+
+</details>

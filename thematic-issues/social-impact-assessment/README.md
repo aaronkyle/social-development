@@ -1,164 +1,70 @@
-# social impact assessment
+# Social impact assessment
 
-<br/>
+Social impact assessment connects an understanding of people's lives to decisions about a proposed intervention and its implementation. It examines changes in livelihoods, health, access, relationships, institutions and valued places; it also asks who bears those changes and what can be done about them. A report is one product of this work. The continuing task is to influence design, prevent harm and verify results.
 
-## Discussion Context
+Vanclay and colleagues (2015) provide a project-focused foundation. The Poverty Reduction Strategy Sourcebook adds a complementary perspective: welfare is multidimensional, distribution matters, participation needs a route into decisions, and institutional capacity affects whether a proposed response will work. Its national strategy setting requires adaptation to project practice; it is not a substitute for applicable standards.
 
-An early step is to ascertain the nature and form of potential social and economic changes that might result from project implementation&mdash;in terms of both positive and negative potential impacts&mdash;by taking account of the pre-project situation through '[baseline](#)' studies.
+## Scope the decision and the causal pathway
 
-## Historical Context
+Begin with decisions that remain open: location, technology, access arrangements, labor recruitment, construction timing, land requirements and service provision. Define the alternatives, including the relevant situation without the intervention. Record what is already committed and what evidence could still change it. An assessment undertaken after major choices have closed should make that limitation explicit.
 
-Social Impact Assessment (SIA) emerged in the 1970s alongside Environmental Impact Assessment (EIA) as a response to growing concerns over large-scale development projects' effects on communities. Initially formalized in the U.S. through the **National Environmental Policy Act (NEPA) of 1969**, SIA has since evolved into a global practice, particularly within international development frameworks.
+Trace the pathway from an activity to a change in people's conditions. Land access restrictions may affect cultivation, grazing, trading networks, water collection and cultural practice through different mechanisms. A spatial boundary based only on the project footprint can miss downstream users, transport corridors, labor destinations and service catchments. A single “community” category can conceal people with different rights, resources and exposure.
 
-## **SIA and Social Development**
+| Illustrative pathway | Evidence needed | Decision it can inform |
+| --- | --- | --- |
+| A worksite blocks a market route | Seasonal travel routes, journey times, traders' accounts, access needs | Route redesign, safe access, timing and transitional support |
+| Construction recruitment changes housing demand | Rental conditions, host and newcomer incomes, service capacity, recruitment practices | Worker accommodation, transport and coordination with local services |
+| Land restrictions reduce access to common resources | Resource users, customary arrangements, seasonal use, alternatives and replacement feasibility | Avoidance, access arrangements and livelihood measures |
 
-SIA is a systematic process used to evaluate the social consequences of planned projects, policies, or interventions. In the context of social development, it focuses on aspects such as:
+These examples are analytical prompts, not observed findings. For each pathway, examine duration, reversibility, cumulative pressures and uncertainty. Distinguish project contribution from wider changes rather than attributing every adverse trend to the project or excluding every trend with another cause.
 
-* **Livelihoods and economic impacts**
-* **Cultural heritage and indigenous rights**
-* **Health and well-being**
-* **Resettlement and displacement**
-* **Community engagement and governance**
+## Build a baseline that can answer the question
 
-The goal is to ensure equitable development, minimize negative consequences, and enhance social benefits.
+The [baseline survey series](./baseline-surveys/README.md) explains how to align evidence, populations and methods. Household surveys can estimate a distribution only for the population and sampling design they actually cover. Administrative records can miss informal work, mobile populations and unregistered users. Interviews, observation and participatory mapping help explain mechanisms and identify omissions; they do not automatically produce representative prevalence estimates.
 
-## **IFC Performance Standards and Good International Practice (GIP)**
+Sourcebook chapters 1–2 distinguish welfare measurement from the distribution of welfare. For project assessment, this means investigating losses of noncash resources, time and security alongside income. A household mean can hide differences in who controls compensation, performs unpaid work or loses access. Poverty status, vulnerability to future shocks and eligibility for a project entitlement are different questions.
 
-The **International Finance Corporation (IFC) Performance Standards** (PS) provide a widely recognized framework for managing environmental and social risks in private-sector investments. The most relevant standards for SIA include:
+Use the [baseline collection method](./methodology/methods_baseline-data-collection.md), [questionnaire and fieldwork guide](./baseline-surveys/questionnaire-and-fieldwork.md), and [sampling and analysis guide](./baseline-surveys/sampling-and-quantitative-analysis.md). The [Maluku](./baseline-surveys/baseline-survey-indonesia.md) and [Nepal](./baseline-surveys/baseline-survey-nepal.md) discussions illustrate design choices. A sample survey does not replace the census and asset inventory needed for resettlement planning.
 
-* **PS 1: Assessment and Management of Environmental and Social Risks and Impacts** – Establishes the need for a robust SIA as part of Environmental and Social Impact Assessment (ESIA).
-* **PS 5: Land Acquisition and Involuntary Resettlement** – Focuses on minimizing displacement and ensuring fair compensation.
-* **PS 7: Indigenous Peoples** – Protects indigenous rights and requires Free, Prior, and Informed Consent (FPIC).
+## Make participation consequential
 
-**Good International Practice (GIP)** includes participatory approaches, gender-sensitive assessments, and adaptive management strategies to ensure that social impacts are addressed effectively.
+[Consultation and disclosure](../public-consultation-and-disclosure/README.md) should establish whose knowledge can change which decision, how that influence is documented, and how the response is communicated. Separate affected people from powerful intermediaries; examine representation, dissent and barriers to participation. An attendance list demonstrates presence, not agreement or consent.
 
----
-## Methods for Social Impact Assessment (SIA)
+Sourcebook chapter 7 connects participation to stages of strategy development. Its useful project-level lesson is to provide an actual route from evidence to action. Mansuri and Rao (2013) caution that externally induced participation operates within power structures and institutions. Neither a participatory method nor a community committee is sufficient evidence that the least influential people have a voice.
 
-SIA employs a combination of qualitative and quantitative methods to assess potential social changes caused by development projects. The methods are structured within key stages: **scoping, baseline assessment, impact prediction, mitigation planning, monitoring, and evaluation**.
+## Turn findings into deliverable responses
 
----
+Apply the mitigation hierarchy to the specific impact. Avoiding a loss through design is different from compensating for it later. Livelihood restoration requires examining access, markets, skills, institutions and timing; an asset payment or training course is not proof of recovery. Benefits should be assessed alongside adverse impacts, with their recipients and conditions made explicit, rather than used to cancel unrelated harms in an aggregate score.
 
-## **1. Scoping and Stakeholder Engagement**
+Sourcebook chapters 6 and 8 explain why budgets and institutions belong within the analysis. For each material commitment, identify the responsible actor, authority, funding, dependencies, delivery sequence and escalation route. A project company may need a municipality to expand a service, but cannot assume that a request creates municipal capacity. See [governance and accountability](https://applied-anthro.com/thematic-issues/governance-and-accountability/index.html).
 
-### **Objective:** Identify key social issues, stakeholders, and potential impacts.
+A management plan should connect the assessment finding to an action, an outcome indicator and a trigger for correction. Use [monitoring and learning](https://applied-anthro.com/thematic-issues/monitoring-and-learning/index.html) to distinguish implementation progress from changes in people's conditions, and both from a causal evaluation.
 
-* **Stakeholder Analysis:** Mapping affected groups and their influence. *(Reed et al., 2009)*
-* **Participatory Rural Appraisal (PRA):** Engaging communities through tools like focus groups and participatory mapping. *(Chambers, 1994)*
-* **Key Informant Interviews (KII):** Discussions with community leaders, government officials, and experts.
+## Establish the applicable requirements
 
-**Reference:** IFC’s *Stakeholder Engagement: A Good Practice Handbook for Companies Doing Business in Emerging Markets (2007)*.
+IFC PS1 addresses assessment and management through a process proportionate to risks and impacts. PS5 addresses land acquisition and involuntary resettlement, including physical and economic displacement; its objectives extend beyond a general promise of fair compensation. PS7 specifies circumstances in which free, prior and informed consent is required. It does not make a general consultation meeting equivalent to FPIC.
 
----
-
-## **2. Baseline Social Assessment**
-
-### **Objective:** Establish social and economic conditions before project implementation.
-
-### **Methods:**
-
-####
-
-* **Household Surveys:** Collect demographic, income, health, and social service data. *(Bamberger et al., 2012)*
-* **Census and Secondary Data Analysis:** Use government and institutional databases.
-* **Social Network Analysis:** Assess community relationships and power structures. *(Scott, 2017)*
-* **Ethnographic Studies:** Participant observation and interviews for deep cultural insights. *(Bernard, 2017)*
-
-**Reference:** Vanclay et al. (2015) *Social Impact Assessment: Guidance for Assessing and Managing the Social Impacts of Projects*.
-
----
-
-## **3. Impact Prediction and Analysis**
-
-### **Objective:** Identify potential project-related social changes.
-
-### **Methods:**
-
-####
-
-* **Scenario Analysis:** Develop potential future situations based on different project outcomes.
-* **Social Risk Assessment:** Identify risks using qualitative and quantitative risk matrices. *(Esteves et al., 2012)*
-* **Gender and Vulnerability Analysis:** Assess disproportionate impacts on marginalized groups. *(World Bank, 2010)*
-* **Cost-Benefit Analysis (CBA):** Weigh social costs against expected benefits. *(Boardman et al., 2017)*
-
-**Reference:** IFC’s *Good Practice Note on Managing Contractors’ Environmental and Social Performance (2017)*.
-
----
-
-## **4. Mitigation and Enhancement Strategies**
-
-### **Objective:** Develop measures to minimize negative impacts and enhance positive ones.
-
-### **Methods:**
-
-####
-
-* **Social Management Plans (SMPs):** Develop frameworks for mitigation and monitoring.
-* **Grievance Redress Mechanisms (GRM):** Establish formal processes for community concerns. *(UNDP, 2018)*
-* **Livelihood Restoration Programs:** Alternative employment and skill-building for displaced people. *(IFC, 2012 - PS5 Guidance Note)*
-* **Free, Prior, and Informed Consent (FPIC):** Ensure indigenous communities' rights are respected. *(United Nations Declaration on the Rights of Indigenous Peoples, 2007)*
-
-**Reference:** World Bank’s *Resettlement Sourcebook (2004)*.
-
----
-
-## **5. Monitoring and Evaluation (M&E)**
-
-### **Objective:** Track social impacts over time and adjust interventions as needed.
-
-### **Methods:**
-
-####
-
-* **Indicators and Metrics:** Use predefined social performance indicators (e.g., livelihood stability, social cohesion). *(IFC, 2012 - PS1 Guidance Note)*
-* **Participatory Monitoring:** Community-led tracking of social changes. *(Danielsen et al., 2009)*
-* **Longitudinal Studies:** Repeated surveys and assessments over time. *(Rietbergen-McCracken & Narayan, 1998)*
-* **Social Audits:** Independent verification of social performance. *(World Bank, 2018)*
-
-**Reference:** Vanclay et al. (2015) *Social Impact Assessment: Guidance for Assessing and Managing the Social Impacts of Projects*.
-
----
-
-### **Implementation Guides & Tools**
-
-####
-
-* **IFC Performance Standards (2012) & Guidance Notes**
-* **Vanclay et al. (2015): Social Impact Assessment: Guidance for Assessing and Managing the Social Impacts of Projects**
-* **World Bank’s Environmental and Social Framework (2017)**
-* **International Association for Impact Assessment (IAIA) - Best Practices in SIA**
-* **OECD Guidelines on Social Impact Assessment**
+Which instrument applies depends on the operation, financing commitments and law. Use the [methods and field implementation index](./methodology/README.md), [IFI approaches discussion](./methodology/social-risk-mitigation-ifi.md), [resettlement section](../involuntary-resettlement/README.md) and [FPIC discussion](../fpic/FPIC_definitions.md) for the corresponding specialist analysis. Good practice guidance informs professional judgment; it should not be presented as an unqualified legal obligation.
 
 
+## Sources
 
----
+Coudouel, Aline, Jesko S. Hentschel, and Quentin T. Wodon. 2002. “[Poverty Measurement and Analysis](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf#page=41).” In *A Sourcebook for Poverty Reduction Strategies*, edited by Jeni Klugman, vol. 1, chap. 1. Washington, DC: World Bank.
 
-## **Relevant Literature**
+Fozzard, Adrian, Malcolm Holmes, Jeni Klugman, and Kate Withers. 2002. “[Public Spending](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf#page=201).” In *A Sourcebook for Poverty Reduction Strategies*, edited by Jeni Klugman, vol. 1, chap. 6. Washington, DC: World Bank.
 
+Girishankar, Navin, Linn Hammergren, Malcolm Holmes, Stephen Knack, Brian Levy, Jennie Litvack, Nicholas Manning, Richard Messick, Jeffrey Rinne, and Helen Sutch. 2002. “[Governance](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf#page=283).” In *A Sourcebook for Poverty Reduction Strategies*, edited by Jeni Klugman, vol. 1, chap. 8. Washington, DC: World Bank.
 
-1. **Vanclay, F. (2003).** *International Principles for Social Impact Assessment.* Impact Assessment and Project Appraisal, 21(1), 5–12.
-1. **Esteves, A. M., Franks, D., & Vanclay, F. (2012).** *Social impact assessment: the state of the art.* Impact Assessment and Project Appraisal, 30(1), 34–42.
-1. **Becker, H. A., & Vanclay, F. (2003).** *The International Handbook of Social Impact Assessment.* Edward Elgar.
-1. **International Finance Corporation (2012).** *IFC Performance Standards on Environmental and Social Sustainability.* IFC.
-1. **Rabel J., & Barrow C. (2000).** *Social Impact Assessment: An Introduction.* Hodder Arnold.
-1. **World Bank (2017).** *Environmental and Social Framework.* World Bank Group.
-1. Bamberger, Michael, Vijayendra Rao, and Michael Woolcock. 2012. *Using Mixed Methods in Monitoring and Evaluation: Experiences from International Development.* Washington, DC: World Bank.
-1. Bernard, H. Russell. 2017. *Research Methods in Anthropology: Qualitative and Quantitative Approaches.* 6th ed. Lanham, MD: Rowman & Littlefield.
-1. Boardman, Anthony E., David H. Greenberg, Aidan R. Vining, and David L. Weimer. 2017. *Cost-Benefit Analysis: Concepts and Practice.* 5th ed. Cambridge: Cambridge University Press.
-1. Chambers, Robert. 1994. *Participatory Rural Appraisal (PRA): Challenges, Potentials, and Paradigm.* World Development 22(10): 1437–54.
-1. Danielsen, Finn, Neil D. Burgess, Per M. Jensen, and Kathrin Pirhofer-Walzl. 2009. *Environmental Monitoring: The Scale and Speed of Implementation Varies According to the Degree of People's Involvement.* Journal of Applied Ecology 47(6): 1166–68.
-1. Esteves, Ana Maria, Daniel Franks, and Frank Vanclay. 2012. *Social Impact Assessment: The State of the Art.* Impact Assessment and Project Appraisal 30(1): 34–42.
-1. International Finance Corporation (IFC). 2007. *Stakeholder Engagement: A Good Practice Handbook for Companies Doing Business in Emerging Markets.* Washington, DC: International Finance Corporation.
-———. 2012. *Performance Standards on Environmental and Social Sustainability.* Washington, DC: International Finance Corporation.
-———. 2017. *Good Practice Note on Managing Contractors’ Environmental and Social Performance.* Washington, DC: International Finance Corporation.
-1. Reed, Mark S., Anna C. Evely, Georgina M. Cundill, Ioan Fazey, James Glass, Angela Laing, Julia Newig, Maria Parrish, Chris Prell, and Louisa Raymond. 2009. *What Is Social Learning?* Ecology and Society 15(4): r1.
-1. Rietbergen-McCracken, Jennifer, and Deepa Narayan. 1998. *Participation and Social Assessment: Tools and Techniques.* Washington, DC: World Bank.
-1. Scott, John. 2017. *Social Network Analysis.* 4th ed. Thousand Oaks, CA: SAGE Publications.
-1. United Nations Development Programme (UNDP). 2018. *Guidelines on Grievance Mechanisms for Development Projects.* New York: UNDP.
-1. United Nations. 2007. *United Nations Declaration on the Rights of Indigenous Peoples.* New York: United Nations.1. 
-Vanclay, Frank. 2003. *International Principles for Social Impact Assessment.* Impact Assessment and Project Appraisal 21(1): 5–12.
-1. Vanclay, Frank, Ana Maria Esteves, Ilse Aucamp, and Daniel M. Franks. 2015. *Social Impact Assessment: Guidance for Assessing and Managing the Social Impacts of Projects.* Fargo, ND: International Association for Impact Assessment (IAIA).
-1. World Bank. 2004. *Involuntary Resettlement Sourcebook: Planning and Implementation in Development Projects.* Washington, DC: World Bank.
-1. ———. 2010. *Gender and Development: An Evaluation of World Bank Support, 2002-08.* Washington, DC: World Bank.
-1. ———. 2017. *Environmental and Social Framework.* Washington, DC: World Bank.
-1. ———. 2018. *Social Accountability and Citizen Engagement: A Practical Guide.* Washington, DC: World Bank.
+International Finance Corporation. 2007. [*Stakeholder Engagement: A Good Practice Handbook for Companies Doing Business in Emerging Markets*](https://www.ifc.org/content/dam/ifc/doc/mgrt/ifc-stakeholderengagement1.pdf). Washington, DC: International Finance Corporation.
+
+International Finance Corporation. 2012. [*Performance Standards on Environmental and Social Sustainability*](https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards). Washington, DC: International Finance Corporation.
+
+Mansuri, Ghazala, and Vijayendra Rao. 2013. [*Localizing Development: Does Participation Work?*](https://documents1.worldbank.org/curated/en/461701468150309553/pdf/NonAsciiFileName0.pdf). Washington, DC: World Bank.
+
+Prennushi, Giovanna, Gloria Rubio, and Kalanidhi Subbarao. 2002. “[Monitoring and Evaluation](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf#page=119).” In *A Sourcebook for Poverty Reduction Strategies*, edited by Jeni Klugman, vol. 1, chap. 3. Washington, DC: World Bank.
+
+Tikare, Seema, Deborah Youssef, Paula Donnelly-Roark, and Parmesh Shah. 2002. “[Participation](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf#page=249).” In *A Sourcebook for Poverty Reduction Strategies*, edited by Jeni Klugman, vol. 1, chap. 7. Washington, DC: World Bank.
+
+Vanclay, Frank, Ana Maria Esteves, Ilse Aucamp, and Daniel M. Franks. 2015. [*Social Impact Assessment: Guidance for Assessing and Managing the Social Impacts of Projects*](https://iaia.org/wp-content/uploads/2025/03/Social-Impact-Assessment-Guidance-for-Assessing-and-Managing-the-Social-Impacts-of-Projects.pdf). Fargo, ND: International Association for Impact Assessment.
+
+Wodon, Quentin, and Shlomo Yitzhaki. 2002. “[Inequality and Social Welfare](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf#page=89).” In *A Sourcebook for Poverty Reduction Strategies*, edited by Jeni Klugman, vol. 1, chap. 2. Washington, DC: World Bank.

@@ -1,3 +1,25 @@
+# Bangladesh: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Bangladesh’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover indigenous peoples, involuntary resettlement, environment.
+
+## Country context
+
+The earlier land-acquisition research examined the 1982 Acquisition and Requisition of Immovable Property Ordinance and the roles of land-administration authorities in acquisition, valuation and compensation. Its observations about title, common resources and implementation belong to that historical legal setting.
+
+The [Acquisition and Requisition of Immovable Property Act, 2017](https://bdlaws.minlaw.gov.bd/act-1220.html) is part of the later framework that an updated comparison must examine. Historical project entitlements, the statutory provisions applying to a new acquisition and any additional lender commitments need to remain distinguishable. The country references provide a basis for checking eligibility, valuation, consultation and access to remedy as the analysis develops.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/BGD/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Bangladesh: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -42,5 +64,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Indigenous Peoples matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/BAN_IP_Equivalence%20Assessment%20matrix_draft%20as%20of%20Jan2017.pdf`
 - Involuntary Resettlement matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/IR%20Equivalence%20Bangladesh%20HH%20comments%20INCORPORATED_as%20of%208Feb2016_web%20version.pdf`
 - Environment matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/BAN_Env_Equivalence%20Assessment%20matrix_draft%20as%20of%20Apr2015.pdf`
+
+</details>
 
 </details>

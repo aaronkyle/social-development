@@ -4,9 +4,24 @@ date: 2006-10-28 13:04
 category: terminology
 tags: World Bank,
 slug: critical-natural-habitat
-summary: ""
+summary: "Critical natural habitat is a category used in the cited World Bank safeguard framework for natural areas warranting particular conservation protection, including specified protected, proposed protected and other recognized conservation areas"
 status: draft
 ---
+
+# Critical natural habitat
+
+## Definition
+
+Critical natural habitat is a category used in the cited World Bank safeguard framework for natural areas warranting particular conservation protection, including specified protected, proposed protected and other recognized conservation areas; its designation and project implications must be read against the relevant policy edition.
+
+## Sources
+
+World Bank. 2001. “<span title="Source reference no longer available">Annex A: Definitions</span>.” *Operational Policy 4.04: Natural Habitats*. Washington, DC: World Bank.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/natural-habitat_critical.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 Critical natural habitats are:
 
@@ -21,3 +36,5 @@ Certain natural habitats are defined as being 'critical' if they are: (i) existi
 ### References
 
 World Bank. 2001. *[Operational Policy 4.04, Annex A: Definitions, 2001](http://go.worldbank.org/326G2UUHO0)*
+
+</details>

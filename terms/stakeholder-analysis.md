@@ -4,9 +4,29 @@ date: 2005-12-06
 category: terminology
 tags: development, stakeholder analysis
 slug: stakeholder-analysis
-summary: a technique to identify and assess the importance and interests of key people, groups, or institutions usually in relation to specific policies, programmes or communities
+summary: "Stakeholder analysis identifies people, groups and institutions connected with a decision and examines their interests, influence, relationships and exposure to effects. It informs engagement and distributional analysis, with attention to people whose interests may be overlooked by a project-centered assessment of influence alone."
 ---
 
+# Stakeholder analysis
+
+## Definition
+
+Stakeholder analysis identifies people, groups and institutions connected with a decision and examines their interests, influence, relationships and exposure to effects. It informs engagement and distributional analysis, with attention to people whose interests may be overlooked by a project-centered assessment of influence alone.
+
+*Adapted definition; the cited source retains its own wording and scope.*
+
+## Sources
+
+Nyhan Jones, Veronica, Jelena Lukic, Arjun Bhalla, and Dafna Tapiero. n.d. “<a href="https://web.archive.org/web/20150323043510/http://commdev.org/userfiles/SRMining%20Veronica%20Nyhan%20Jones,%20Jelena%20Lukic,%20Arjun%20Bhalla,%20Dafna%20Tapiero%20-%20July%2015.pdf">Measuring Returns on Community Investments in Mining</a>.” IFC. Internet Archive snapshot, March 23, 2015; retrieved November 15, 2026.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/stakeholder-analysis.html#sources).
+
+## Related terms
+
+[consultation](./consultation.md) · [engagement](./engagement.md) · [stakeholders](./stakeholders.md) · [informed consultation and participation](./informed-consultation-and-participation.md) · [free prior and informed consent](./fpic.md) · [good faith negotiations](./good-faith-negotiations.md)
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!---
 ---
@@ -99,3 +119,5 @@ http://commdev.org/userfiles/SRMining%20Veronica%20Nyhan%20Jones,%20Jelena%20Luk
 http://ctb.ku.edu/en/table-of-contents/participation/encouraging-involvement/identify-stakeholders/main
 * Stakeholder Analysis: Winning Support for Your Projects http://www.mindtools.com/pages/article/newPPM_07.htm
 -->
+
+</details>

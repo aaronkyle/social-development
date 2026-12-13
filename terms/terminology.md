@@ -1,186 +1,502 @@
-<table class="table table-striped">
-<tbody>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./action-plan.md">action plan</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a document defining actions for ensuring compliance with applicable laws, regulations, and policy mandates</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./adverse-possession.md">adverse possession</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a method of acquiring title to real property by possession for a statutory period under certain conditions</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./affected-communities.md">affected communities</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: communities that are subject to risks or impacts from project operations</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./artifact.md">artifact</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a portable object that is created by past human activity</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./biodiversity.md">biodiversity</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: variety of life in all its forms, including genetic, species and ecosystem diversity</td>
-</tr>
-  <tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./community-history.md">community history</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: detailed account of the community’s past, detailing how things have changed, with a particular focus on relationships with external actors and the trends these relations have followed, as well as internal dynamics within the community
-<!--
-<i class="icon-tags muted"></i>
-engagement <i class="icon-tags muted"></i>
-impact assessment
--->
-</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./census.md">census</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the official process of counting a population of a given jurisdiction</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./civil-society.md">civil society</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a network of actors, associations, agencies and institutions operating between the state and the market</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./compensation_in-kind.md">compensation in kind</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: compensation for losses that cannot be easily valued or compensated for in monetary terms</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./consultation.md">consultation</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a process of two-way communication between project developers and stakeholders in which views, preferences, and information are exchanged in a culturally appropriate manner, within locally-appropriate time frames, and using locally-understood languages and communication formats</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./country-safeguard-systems.md">Country Safeguard Systems (CSS)</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: national, subnational, or sectoral implementing institutions and relevant laws, regulations, rules, and procedures that pertain to the policy areas of environmental and social safeguards</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./cultural-heritage.md">cultural heritage</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: any non-renewable resource possessing cultural, scientific, spiritual or religious value</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./development.md">development</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the act or process of growing (or causing something to grow), or become larger, more advanced, or more complex over a period of time</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./development-paradigm.md">development paradigm</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: actions, activities, and programmes based on, and extending from, salient theories and beliefs about what constitutes 'development'</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./grievance.md">grievance</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a concern or complaint raised by an individual or a group within communities affected by company operations</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./international-financial-institutions.md">international financial institution</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: financial institutions that have been established (or chartered) by more than one country</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./involuntary-resettlement.md">involuntary resettlement</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: physical and/or economic displacement resulting from project-related land acquisition where affected individuals or communities do not have the right to contest their loss of land use and access</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./meta-phenomenon.md">meta-phenomenon</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a high-level categorisation and grouping of facts, acts, ideas or locution realized as phenomena</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./performance-standards.md">Performance Standards</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: policy guidelines for how to identify, avoid, mitigate, and manage environmental and social risks and impacts; initially, only IFC had Performance Standards</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./replacement-cost.md">replacement cost</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: market value of assets plus transaction costs</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./replacement-cost_public-structures.md">replacement cost of public structures</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the cost of purchasing or building a new structure, with an area and quality similar to or better than those of the affected structure, or of repairing a partially affected structure, including labor and contractors’ fees and transaction costs such as registration and transfer taxes</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./replacement-cost_urban-land.md">replacement cost of urban land</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the market value of land of equivalent area and use, with similar or improved infrastructure and services preferably located in the vicinity of the affected land, plus transaction costs such as registration and transfer taxes</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./resettlement.md">resettlement</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the transportation of a people to a new area for settlement</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./retrenchment.md">retrenchment</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the elimination of a significant number of employee positions or the dismissal or layoff of a significant number of employees by an employer</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./safeguard-policy.md">safeguard policy</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: policies intended to prevent and mitigate undue harm to people and their environment in the development process</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./social-analysis.md">social analysis</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the practice of analyzing a situation or social issue, problem or trend through objective, systematic exploration—often with the aim of prompting change</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./social-development.md">social development</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: transformative processes of social change, usually intended to benefit human well-being</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./social-development-practitioner.md">social development practitioner</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a category of professionals (primarily comprised of social scientists) working (i.e., practising) in the field of international social development</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./social-indicator.md">social indicator</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a value measured when conducting systematic evaluation or when defining performance targets and auditing criteria</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./social-policy.md">social policy</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: 1) regulatory measures (guidelines, principles, legislation and activities) intended to ensure or effect the well-being of a society and its constituent members; 2) an interdisciplinary field of study and (applied) practice that is concerned with societies' responses to social need</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./stakeholder-analysis.md">stakeholder analysis</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a technique to identify and assess the importance and interests of key people, groups, or institutions usually in relation to specific policies, programmes or communities</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./stakeholders.md">stakeholders</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: all individuals and/or groups who can reasonably be expected to be affected by, or can affect project operations</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./survey.md">survey</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: a sampling, or partial collection, of facts, figures, or opinions</td>
-</tr>
-<tr class="even">
-<td align="left" style="vertical-align:top"><strong><a href="./temporality.md">temporality</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the state of existing within or having some relationship with time</td>
-</tr>
-<tr class="odd">
-<td align="left" style="vertical-align:top"><strong><a href="./triangulation.md">triangulation</a></strong></td>
-<td align="left"><i class="icon-bookmark"></i></td>
-<td align="left">: the technique of integrating multiple lines of investigation and analysis of a topic of inquiry to ensure the integrity of data sources, to enhance the insights of analytical inquiry, as well as to enhance confidence in the ensuing findings</td>
-</tr>
-</tbody>
+# Terminology
 
-</table>
+These are the definitions used in my discussions of social development. Adapted and reconciled meanings remain distinct from institutional quotations; the linked sources retain their editions and scope. The earlier wording and discussion are preserved on updated existing pages.
+
+| Term | Definition in brief |
+| --- | --- |
+| [accessibility](./accessibility.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [acculturation](./acculturation.md) | Acculturation is change in cultural practices, ideas or institutions through sustained contact between cultural groups. It can involve selective adoption or the development of new forms and does not necessarily mean abandoning a distinct identity. |
+| [action plan](./action-plan.md) | An action plan translates identified obligations or problems into specific measures, responsibilities, resources and deadlines, with a way to check completion and results. Its required content depends on the issue and the applicable policy or agreement. |
+| [active projects](./active-projects.md) | Active projects are approved ADB projects for which at least one financing source has become effective and implementation is ready to begin or is under way. |
+| [activities (project results)](./project-activities.md) | Project activities are the tasks undertaken using project inputs to produce intended outputs. In a design and monitoring framework, key activities and milestones make implementation progress trackable. |
+| [Adaptation (cultural heritage)](./cultural-heritage-adaptation.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [adaptive management](./adaptive-management.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [adequate housing](./adequate-housing.md) | safe, habitable and affordable shelter with secure tenure and access to livelihoods and essential services; assessed in its local social and environmental context |
+| [adverse possession](./adverse-possession.md) | a method of acquiring title to real property by possession for a statutory period under certain conditions |
+| [Aesthetic value](./aesthetic-value.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [affected communities](./affected-communities.md) | Affected communities are groups of people whose lives, livelihoods, environments or cultural relationships experience, or may experience, effects from a project. The assessment should identify different patterns of exposure and interests within and between communities, rather than assume that geographic proximity alone determines who is affected. |
+| [air pollution](./air-pollution.md) | Air pollution is the introduction or presence of substances in the atmosphere at levels that can harm people or the environment. Assessment identifies the pollutants, sources, exposure pathways and receiving conditions; greenhouse-gas accounting and local air-quality assessment address related but different effects. |
+| [Alternatives Analysis](./alternatives-analysis.md) | Alternatives analysis compares feasible ways to meet an identified objective, including choices about location, design, technology, scale or operation and the consequences of proceeding differently or not proceeding. It should inform decisions early enough to influence them and make the reasons for choosing an option explicit. |
+| [Ambient Quality Guidelines](./ambient-quality-guidelines.md) | Ambient quality levels primarily developed through clinical, toxicological, and epidemiological evidence. |
+| [Ambient Quality Standards](./ambient-quality-standards.md) | Ambient quality levels established and published through national legislation and regulatory processes. |
+| [AMDAL (Indonesian environmental assessment process)](./amdal.md) | AMDAL is the Indonesian environmental impact assessment process and associated assessment documentation. The retained 2013 workbook describes an assessment package including terms of reference, ANDAL, environmental management and monitoring plans; this historical description does not establish current Indonesian procedures. |
+| [ANDAL (environmental impact analysis)](./andal.md) | ANDAL is the environmental impact analysis component within the Indonesian AMDAL process described by the retained 2013 workbook. It should be distinguished from the wider assessment and approval process and its management and monitoring documents. |
+| [approved projects](./approved-projects.md) | Approved projects have received authorization from ADB's Board of Directors or the relevant ADB authority; implementation follows the signing and effectiveness of the applicable legal agreements. |
+| [archaeological sites](./archaeological-site.md) | An archaeological site is a place where material traces of past human activity occur in a meaningful spatial or historical context |
+| [Architectural sculpture](./architectural-sculpture.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Architecture and town planning](./architecture-and-town-planning.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [artifact](./artifact.md) | An artifact is an object made or modified through human activity that provides evidence of past life and practices. Its heritage significance depends on its associations and context as well as the object itself, so discovery and removal require appropriate recording and care. |
+| [assimilation](./assimilation.md) | Assimilation is a process through which a social or cultural group becomes less distinguishable from another by adopting its language, practices or institutions. It differs from integration, which need not require the loss of cultural distinctiveness. |
+| [Assimilative Capacity](./assimilative-capacity.md) | Assimilative capacity is an environment’s ability to absorb an additional pollutant load without crossing thresholds of unacceptable harm to people or ecosystems |
+| [assisted migration](./assisted-migration.md) | Assisted migration is movement supported by a government or an international organization through arrangements that help people migrate. The nature of the assistance and the voluntariness of the movement should be stated. |
+| [assisted voluntary return](./assisted-voluntary-return.md) | Assisted voluntary return is support for migrants who choose to return to their country of origin, including administrative, logistical, financial or reintegration assistance. The existence of an assistance program alone does not establish that an individual return decision is voluntary. |
+| [associated facilities](./associated-facilities.md) | Associated facilities are separately funded facilities or activities that are functionally connected to a project and necessary to its viability or operation |
+| [audit and performance evaluation report](./audit-and-performance-evaluation-report.md) | An audit and performance evaluation report presents reviews of project performance or procurement to support accountability, transparency, and the use of lessons from implementation. |
+| [audited project financial statements](./audited-project-financial-statements.md) | Audited project financial statements present the annual financial accounts of a project together with an independent audit; ADB's glossary describes their disclosure for sovereign operations. |
+| [Bank](./bank.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [baseline](./baseline.md) | A baseline is the documented condition or indicator value used as a reference for assessing subsequent change. Its date, population, coverage and method must be stated; baseline conditions are observed evidence rather than an assumption that every project starts from zero. |
+| [beneficiaries](./beneficiaries.md) | Beneficiaries are the people, groups or organizations an intervention is intended to benefit, or that actually receive its benefits. Assessment distinguishes intended from actual beneficiaries, examines how benefits are distributed and also identifies people who bear costs or adverse impacts. |
+| [biodiversity](./biodiversity.md) | Biodiversity is the variety and variability of living organisms and the ecological systems of which they are part; it includes diversity within species, between species and among ecosystems. In this application, the concept also connects ecological diversity with the resources, livelihoods and cultural relationships that people sustain through living systems. |
+| [Biodiversity Action Plan](./biodiversity-action-plan.md) | Process which assess how the proposed activities affect biodiversity and renewable natural resources, determine how biodiversity and renewable natural resources can be managed as part of the client's activities and how adverse impacts can be mitigated and… |
+| [biodiversity offsets](./biodiversity-offsets.md) | Biodiversity offsets are measurable conservation outcomes intended to compensate for significant residual adverse biodiversity impacts after appropriate avoidance, minimization and restoration. Their acceptability, equivalence and required gains depend on the applicable standard; an offset does not remove the duty to examine whether an impact can be avoided. |
+| [Bonded Labor](./bonded-labor.md) | Practice that forced labor is extracted by creating debt or other obligations not based on a valid and mutually beneficial economic purpose that must be worked off on terms that effectively prevent the worker's exit from the work. |
+| [Borrower](./borrower.md) | A borrower is the person, organization or state receiving finance under a lending arrangement. An institution’s environmental and social framework may extend particular borrower responsibilities to implementing entities; the applicable agreement and policy determine those responsibilities. |
+| [borrower environmental and social framework](./borrower-environmental-and-social-framework.md) | A borrower’s policy, legal, and institutional framework for assessing and managing environmental and social risks and impacts. |
+| [brain drain](./brain-drain.md) | Brain drain is the loss of trained or skilled people through emigration, reducing the skills available in the place of origin. Assessment should identify the sector and population concerned rather than infer a net development effect from departures alone. |
+| [brain gain](./brain-gain.md) | Brain gain is an increase in available skills through the arrival of trained or experienced people. Its relationship to development depends on how their skills can be used and on the effects in places of both origin and destination. |
+| [Broad Community Support](./broad-community-support.md) | A collection of expressions by the affected communities, through individuals and their recognized representatives, in support of the project. |
+| [built heritage](./cultural-heritage_built.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Burial sites](./burial-sites.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [cancellation notice](./cancellation-notice.md) | A cancellation notice records that a project or program has been cancelled. |
+| [capacity building](./capacity-building.md) | Capacity building strengthens the knowledge, skills, resources and institutional arrangements that people or organizations need to perform their responsibilities. Training is one component; assessment also considers whether authority, systems and support allow that capacity to be used and sustained. |
+| [capacity development technical assistance](./capacity-development-technical-assistance.md) | Capacity development technical assistance supports stronger institutions and organizations and helps with the implementation, operation, and management of ADB-financed projects. |
+| [Categorization](./categorization.md) | System used to reflect the magnitude of the impacts understood as a result of the client's Social and Environmental Assessment and to specify IFC's institutional requirements to disclose to the public project specific information prior to presenting… |
+| [Cave or wall painting](./cave-or-wall-painting.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Cave sculpture](./cave-sculpture.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [census](./census.md) | A census is a systematic enumeration of all members of a defined population, together with specified information about them; in project assessment, the population, coverage date and information collected must be stated so the count can support planning and subsequent review. |
+| [chance find procedure](./chance-find-procedure.md) | A chance-find procedure is an agreed process for protecting and managing previously unidentified cultural heritage encountered during project activities |
+| [change in project scope](./change-in-project-scope.md) | A change in project scope or implementation arrangements alters a project's purpose, components, costs, benefits, procurement, or arrangements for carrying out the agreed activities. |
+| [change management](./change-management.md) | Change management is the deliberate organization of a transition in practices or institutions, including a shared purpose, participation, implementation and reinforcement. In this application it concerns how people and organizations adopt and sustain changes needed for development results. |
+| [Child Labor](./child-labor.md) | Child labor is work that children are prohibited from doing because of their age, its hazardous nature, or its interference with education, health or development. Assessment distinguishes permitted age-appropriate work from prohibited employment and checks the applicable law and institutional standard, including relevant supply-chain requirements. |
+| [circular migration](./circular-migration.md) | Circular migration is repeated movement between places of origin and destination, involving periods of residence or work in each. Analysis should state the geographic and time boundaries; the IOM 2011 entry describes movement between countries. |
+| [civil society](./civil-society.md) | Civil society comprises associations, networks and collective activities through which people pursue shared interests and public concerns beyond government and commercial exchange. Organizations differ in membership, independence and representation; participation by one organization does not establish that it represents everyone affected. |
+| [Claimants](./claimants.md) | Those who, prior to the cut-off date, do not have formal legal rights to land but who have a claim to such land and assets. |
+| [Cleaner Production](./cleaner-production.md) | 1) The concept of integrating pollution reduction into the production process and the design of a product. |
+| [Coastal wetlands](./coastal-wetlands.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Coastal zone](./coastal-zone.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [cofinancing](./cofinancing.md) | Cofinancing combines ADB support with finance from other sources; it may involve loans, grants, or other assistance and arrangements for sharing funding, risk, or administration. |
+| [collective attachment](./collective-attachment.md) | Collective attachment is a group’s enduring relationship with traditionally owned, occupied or used lands, territories and resources, including places with cultural or spiritual significance. Evidence concerns collective ties over time; the applicable policy determines how displacement, interrupted access or other circumstances affect its recognition. |
+| [Collective Bargaining](./collective-bargaining.md) | Discussions and negotiations between employers and representatives of workers' organizations for the purpose of determining working conditions and terms of employment by joint agreement. |
+| [combined resettlement and indigenous peoples plan](./combined-resettlement-and-indigenous-peoples-plan.md) | A combined resettlement and indigenous peoples plan addresses a project's involuntary resettlement impacts and issues affecting indigenous peoples in one planning document. |
+| [combined resettlement and indigenous peoples planning framework](./combined-resettlement-and-indigenous-peoples-planning-framework.md) | A combined resettlement and indigenous peoples planning framework sets out how a project will address both involuntary resettlement and impacts on indigenous peoples as detailed activities are developed. |
+| [Common approach](./common-approach.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Communicable Disease](./communicable-disease.md) | Illnesses that are attributable to specific infectious agents or their toxic products that arise through transmission of these agents or their products from an infected person, animal, or inanimate reservoir to a susceptible host. |
+| [Community Development Plan](./community-development-plan.md) | Plan that details actions to minimize, and mitigate, and compensate for adverse social and economic impacts, and to identify opportunities and actions to enhance positive impacts of the project on the community. |
+| [community history](./community-history.md) | A community history is an account of a community’s past and changes over time, assembled from documentary evidence, material traces and people’s accounts |
+| [community investment](./community-investment.md) | Community investment is a project’s allocation of resources to activities intended to support community development and relationships. It should be assessed for community outcomes and distribution as well as business objectives, and distinguished from measures required to address project harms. |
+| [community liaison officer](./community-liaison-officer.md) | A community liaison officer is a designated person who maintains communication between a project and affected communities, helps understand concerns and supports a response through the responsible project staff. The role requires access to communities and accountable routes for following up issues. |
+| [community liaison program](./community-liaison-program.md) | A community liaison program organizes the staff, relationships and activities used to maintain two-way communication between a project and communities. It should connect local knowledge and concerns with project decisions, responsibilities and follow-up. |
+| [community representatives](./community-representatives.md) | People or organizations that represent a community, including customary leaders, local officials, and civil society representatives. |
+| [Compensation Framework](./compensation-framework.md) | Establishes the procedures for determining and awarding compensation. |
+| [compensation in kind](./compensation_in-kind.md) | compensation for losses that cannot be easily valued or compensated for in monetary terms |
+| [complaint](./complaint.md) | A complaint is an expression of dissatisfaction or concern about an activity, decision or treatment. A complaint-handling process should receive and assess it without requiring the person raising it to prove serious harm before it can be considered. |
+| [Compliance Advisor Ombudsman (CAO)](./compliance-advisor-ombudsman-cao.md) | An independent office that reports directly to the President of the World Bank Group regarding IFC and MIGA projects. |
+| [Compliance audits](./compliance-audit.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [concept clearance](./concept-clearance.md) | Concept clearance is an early project review that considers likely development effects and the value ADB's participation could add. |
+| [conflict resolution and management](./conflict-resolution-and-management.md) | Conflict resolution and management comprise approaches for understanding disagreements, addressing their causes and limiting harmful consequences |
+| [Consent of Affected Indigenous Peoples Communities](./consent-of-affected-indigenous-peoples-communities.md) | a collective expression by the affected Indigenous Peoples communities, through individuals and/or their recognized representatives, of broad community support for the project activities. |
+| [Conservation (cultural heritage)](./cultural-heritage-conservation.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Consultant](./consultant.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [consultants' report](./consultants-report.md) | In ADB's glossary, a consultants' report is a study or report prepared by consultants concerning the activities or outputs of a technical-assistance project. |
+| [consultation](./consultation.md) | Consultation is an ongoing exchange in which people receive relevant information, express views and concerns, and have opportunities for those views to inform decisions; its timing, accessibility and responsiveness determine whether it enables meaningful engagement. |
+| [Consulting services](./consulting-services.md) | Consulting services are professional or advisory services used to supply expertise, analysis, design or other specialized assistance. Their scope, deliverables and responsibilities should be specified in the assignment and distinguished from the client’s own decision-making and implementation duties. |
+| [Coral reefs](./coral-reefs.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Core functions](./core-functions.md) | Core functions are the production or service processes essential to an activity’s continued operation. In environmental and social analysis, identifying these functions helps distinguish integral operations from supporting activities; the applicable standard determines the consequences for workers and contracted services. |
+| [Core Labor Standards](./core-labor-standards.md) | The fundamental principles and rights at work developed by the International Labour Organization, including: freedom of association and the right to collective bargaining; the elimination of forced and compulsory labor; the abolition of child labor; and… |
+| [Corrective Action](./corrective-action.md) | Measures to mitigate areas of concern in order to bring client into compliance with Performance Standards. |
+| [Cost Effective](./cost-effective.md) | The effectiveness of reducing emissions relative to the additional cost required to do so. |
+| [country of destination](./country-of-destination.md) | A country of destination is the country to which a person migrates or a migration flow is directed. It differs from a transit country and need not be the person’s final destination over an entire life course. |
+| [country of origin](./country-of-origin.md) | A country of origin is the country from which a person or migration flow originates for the movement being studied. Records should distinguish this from nationality, place of birth and the most recent country of residence where those differ. |
+| [country of transit](./country-of-transit.md) | A country of transit is a country through which people pass while moving toward another destination. The designation describes a stage of movement and does not establish a person’s legal status or intended length of stay. |
+| [Country Safeguard Systems](./country-safeguard-systems.md) | national, subnational, or sectoral implementing institutions and relevant laws, regulations, rules, and procedures that pertain to the policy areas of environmental and social safeguards |
+| [critical assumption (results chain)](./critical-assumption.md) | A critical assumption is a condition outside the project’s direct control that is necessary for a causal link in the results chain to hold. It should be supported by evidence and monitored; an uncertain condition that threatens achievement may need to be recorded and managed as a risk. |
+| [critical cultural heritage](./cultural-heritage_critical.md) | Critical cultural heritage is heritage whose exceptional importance or protected status triggers heightened safeguards under the applicable institutional standard. Recognition may concern the continuing cultural use of affected communities as well as formal designation; the criteria and permitted interventions must be checked against the relevant policy edition. |
+| [critical habitat](./critical-habitat.md) | Critical habitat is an area of particularly high biodiversity importance because of the species, ecological communities or essential ecological functions it supports |
+| [critical natural habitat](./natural-habitat_critical.md) | Critical natural habitat is a category used in the cited World Bank safeguard framework for natural areas warranting particular conservation protection, including specified protected, proposed protected and other recognized conservation areas |
+| [Critically Endangered Species](./critically-endangered-species.md) | Species that are under threat of extinction. |
+| [cultural heritage](./cultural-heritage.md) | Cultural heritage comprises places, objects, landscapes, practices, knowledge and other resources that people recognize as expressions of inherited and evolving cultural meanings, histories, identities or beliefs; it includes tangible and intangible forms. In social policy assessment, its significance is understood with the people who value it and in the context of the applicable policy, rather than through physical age or legal protection alone. |
+| [cultural landscapes](./cultural-landscape.md) | A cultural landscape is an area whose features and meanings express relationships between people and their environment over time |
+| [Cultural significance](./cultural-significance.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [cumulative impact](./cumulative-impact.md) | A cumulative impact is the combined effect of a project’s impacts and those of other relevant past, present or reasonably foreseeable activities |
+| [cumulative impact assessment](./cumulative-impact-assessment.md) | Cumulative impact assessment examines a project’s contribution to combined impacts alongside other relevant activities and developments |
+| [customary use](./customary-use.md) | patterns of long-standing community land and resource use |
+| [cut-off date](./cut-off-date.md) | A cut-off date is the reference date used to establish eligibility for specified resettlement entitlements and to distinguish subsequent arrivals or additions to assets. It must be established and communicated under the applicable policy, with adequate identification of affected people; the date alone does not resolve disputed rights, missed enumeration or lawful entitlements. |
+| [daily activity chart](./daily-activity-chart.md) | A daily activity chart represents how people allocate time across activities during a day. Comparing groups and periods helps reveal workloads, care responsibilities and changes associated with a project. |
+| [Dam](./dam.md) | A dam is a structure that impounds water or other material, including storage facilities for water, tailings, slimes or ash. Assessment considers the structure, its associated facilities, operational risks and downstream consequences; the applicable standard determines the dam-safety requirements. |
+| [data protection](./data-protection.md) | Data protection is the set of institutional, technical and physical safeguards governing the collection, storage, use and disclosure of personal information. In this application it supports privacy and responsible handling of identifiable research and administrative records. |
+| [demography](./demography.md) | Demography is the study of human populations, including their size, distribution, composition and change. It informs assessment of who lives in an area and how births, deaths and movement affect the population over time. |
+| [design and monitoring framework](./design-monitoring-framework.md) | A design and monitoring framework sets out a project’s intended results, the causal links between inputs, activities, outputs and outcome, the indicators and targets used to assess progress, the data sources, and the critical assumptions and risks. In ADB’s 2020 sovereign-operations guidance, the wider impact is an alignment goal outside the project results chain. |
+| [development](./development.md) | Development is change in the conditions and opportunities through which people sustain and shape their lives. This application examines capabilities, distribution, institutions and environmental consequences as well as economic production, and makes the intended outcomes and affected people explicit. |
+| [Development Benefits and Opportunities](./development-benefits-and-opportunities.md) | Benefits and/or opportunities commensurate with the degree of project impacts, with the aim of improving the affected communities standard of living and livelihoods in a culturally appropriate manner, and to foster the long-term sustainability of the… |
+| [development paradigm](./development-paradigm.md) | A development paradigm is a connected set of assumptions, values and explanations about what development means, how change occurs and which outcomes and actions should be pursued |
+| [diaspora](./diaspora.md) | A diaspora comprises people and networks living outside a country of origin who maintain connections with it. The term can include subsequent generations and different citizenship or residence situations; membership should be defined for the particular analysis. |
+| [direct engagement](./direct-engagement.md) | Direct engagement is communication in which project representatives interact personally with stakeholders, such as through meetings, interviews, visits or calls. Its effectiveness depends on accessibility, representation, the opportunity for exchange and a response to concerns. |
+| [direct impact](./direct-impact.md) | A direct impact is an effect caused by an activity through an immediate causal connection, usually at or close to the activity in place and time. Classification should explain the pathway concerned and follow the assessment framework being used. |
+| [direct indicator](./direct-indicator.md) | A direct indicator measures the result or characteristic of interest itself. Its suitability depends on whether the measure is clearly defined, obtainable and valid for the question being asked. |
+| [disadvantaged or vulnerable people](./disadvantaged-or-vulnerable-people.md) | Disadvantaged or vulnerable people are individuals or groups whose circumstances make them more likely to experience severe adverse project impacts, face barriers to participation, or have less access to benefits and remedies |
+| [disclosure](./disclosure.md) | Disclosure is the provision of relevant information to affected people, other stakeholders, or the public; in environmental and social practice, it enables people to understand proposed activities, risks, impacts and decisions, and to participate on an informed basis. It includes proactive publication and responses to requests, with timing, accessibility, language and any limits on disclosure governed by the applicable policy. |
+| [Discrimination in Employment](./discrimination-in-employment.md) | Any distinction, exclusion or preference with respect to recruitment, hiring, working conditions or terms of employment made on the basis of personal characteristics unrelated to inherent job requirements that nullifies or impairs equality of opportunity… |
+| [displaced persons](./displacement_displaced-persons.md) | Displaced persons are people who experience physical displacement, economic displacement, or both because of project-related land acquisition or restrictions on access or use |
+| [displacement (migration)](./migration-displacement.md) | Displacement is movement away from a home or usual residence under compulsion or threats to safety or living conditions. In migration analysis it includes movements associated with conflict and disasters; development-finance safeguards also address economic displacement that does not involve a residential move. |
+| [drivers of change](./drivers-of-change.md) | In ADB's Strategy 2020 terminology, drivers of change are cross-cutting operational priorities concerning private-sector development, governance, gender equity, knowledge, and partnerships. |
+| [durable solution (displacement)](./durable-solution.md) | A durable solution is an arrangement that resolves a situation of displacement on a lasting basis and enables people to rebuild their lives. The retained IOM refugee-context entry identifies voluntary repatriation, local integration and resettlement; assessing durability requires more than counting completed moves. |
+| [economic displacement](./displacement_economic.md) | Economic displacement is the loss of land, assets, access to resources or other livelihood opportunities that reduces people’s income or means of living |
+| [Economic value (cultural heritage)](./cultural-heritage-economic-value.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [ecosystem services](./ecosystem-services.md) | Ecosystem services are the material and nonmaterial benefits people obtain from ecosystems and the ecological processes that sustain them |
+| [Effluent](./effluent.md) | Wastewater - treated or untreated- that flows out of a treatment plant, sewer, or industrial outfall; generally refers to wastes discharged into surface waters. |
+| [emergency event](./emergency-event.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Emergency Response Plans](./emergency-response-plans.md) | Plan to address contingencies associated with process upset and accidental circumstances. |
+| [Emergency situations](./emergency-situations.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [emigration](./emigration.md) | Emigration is departure from a country to establish residence in another, viewed from the country being left. The same movement is immigration when viewed from the receiving country. |
+| [empowerment](./empowerment.md) | Empowerment is the process through which people increase their ability to make informed choices and exercise influence over the decisions, resources and institutions affecting their lives. Assessment considers both individual capabilities and the relationships and structural barriers that enable or constrain action. |
+| [Endangered Species](./endangered-species.md) | Species that are under threat of extinction. |
+| [engagement](./engagement.md) | Engagement is an ongoing process of interaction through which a project and its stakeholders exchange information, understand concerns and develop opportunities to influence decisions and implementation. It includes different forms of communication and participation, with attention to access, representation and a response to what people raise. |
+| [Engineering and industrial sites](./engineering-and-industrial-sites.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [environmental and social audit](./environmental-and-social-audit.md) | An environmental and social audit examines existing activities and conditions to identify areas of concern and the actions needed to address them; its findings can establish corrective measures, responsibilities, costs and implementation schedules. |
+| [Environmental and Social Commitment Plan (ESCP)](./environmental-and-social-commitment-plan.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Environmental and Social Framework (ESF)](./environmental-and-social-framework.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [environmental and social impact assessment](./environmental-and-social-assessment.md) | Environmental and social assessment is a process for identifying and evaluating the risks and impacts of a proposed activity, considering alternatives, and planning measures to avoid, minimize or manage adverse effects throughout its life cycle |
+| [environmental and social management framework](./environmental-and-social-management-framework.md) | An environmental and social management framework establishes the principles, procedures, responsibilities and resources for assessing and managing impacts when specific project activities or locations are not yet fully defined |
+| [environmental and social management plan](./environmental-and-social-management-plan.md) | An environmental and social management plan specifies measures for addressing assessed environmental and social risks and impacts, together with implementation responsibilities, resources, timing and monitoring. It turns assessment findings into actions and should be updated when circumstances or evidence change. |
+| [environmental and social management system](./environmental-and-social-management-system.md) | An environmental and social management system is an organized set of policies, responsibilities, procedures and resources for identifying, assessing, managing and monitoring environmental and social risks and impacts on an ongoing basis; its scope may concern a project, an enterprise or a financial intermediary’s portfolio. |
+| [environmental and social monitoring report](./environmental-and-social-monitoring-report.md) | An environmental and social monitoring report records the status of environmental or social issues and the implementation of mitigation measures during a project. |
+| [Environmental and Social Review Procedure](./environmental-and-social-review-procedure.md) | IFC's internal procedure for the application of the Performance standards through its different types of investments and operations. |
+| [environmental impact assessment](./environmental-impact-assessment.md) | Environmental impact assessment identifies and evaluates a proposed activity’s potential environmental effects, compares alternatives and develops measures for mitigation, management and monitoring. Its treatment of social effects and its relationship to the wider decision process depend on the framework and edition being applied. |
+| [environmental management plan](./environmental-management-plan.md) | An environmental management plan records the measures, responsibilities, resources and monitoring arrangements for addressing a project’s environmental effects during implementation and operation. It may be one component of broader environmental and social management and does not replace the assessment that supports its measures. |
+| [environmental migration](./environmental-migration.md) | Environmental migration is movement in which sudden or progressive environmental changes adversely affecting lives or living conditions are a principal reason for leaving home. Movement may be internal or international, temporary or permanent, and involve different degrees of choice and compulsion. |
+| [environmental performance monitoring](./environmental-performance-monitoring.md) | Environmental performance monitoring measures environmental changes and checks whether management and mitigation measures work during implementation. It should connect indicators, data collection and responsibilities with a process for responding to results. |
+| [Environmental, Health, and Safety Guidelines (EHSGs)](./environmental-health-and-safety-guidelines.md) | Environmental, Health, and Safety Guidelines are World Bank Group technical references describing general and industry-specific good practice and performance measures. Their application requires attention to the project’s conditions and the governing standard; a guideline is distinct from national law or a project-specific commitment. |
+| [Equal Opportunity](./equal-opportunity.md) | The principle of basing all employment decisions, such as hiring and promotion, on the ability of a person to perform the job in question, without regard to personal characteristics that are unrelated to the inherent job requirements. |
+| [equity investment](./equity-investment.md) | An equity investment acquires an ownership interest in a company, directly or through participation in a private equity fund. |
+| [Exclusion List](./exclusion-list.md) | Types of activities that IFC does not finance. |
+| [executing agency](./executing-agency.md) | An executing agency is a governmental or nongovernmental organization working with ADB to implement a project or program. |
+| [extension of approval validity](./extension-of-approval-validity.md) | An extension of approval validity records an agreed increase in the period for which ADB's project approval remains valid. |
+| [external experts](./external-experts.md) | experts not involved in day-to-day project implementation or supervision. |
+| [facility administration manual](./facility-administration-manual.md) | A facility administration manual guides the monitoring and performance evaluation of a multitranche financing facility. |
+| [faster approach to small nonsovereign transactions](./faster-approach-to-small-nonsovereign-transactions.md) | ADB's Faster Approach to Small Nonsovereign Transactions (FAST) is a streamlined approval process for small nonsovereign transactions; the corresponding report presents a proposed transaction's objectives and financing terms. |
+| [FI subprojects](./fi-subprojects.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [financial exposure](./financial-exposure.md) | In ADB's glossary, financial exposure is the outstanding loan balance, the value of an obligation covered by an ADB guarantee, or the market or fair value of an equity investment, depending on the instrument. |
+| [Financial Feasibility](./financial-feasibility.md) | Financial feasibility concerns whether a proposed measure can be implemented without making the activity financially nonviable |
+| [financial valuation of community investment](./financial-valuation-of-community-investment.md) | Financial valuation of community investment estimates how community programs affect a business’s costs, revenues and exposure to risks under stated scenarios. It can inform corporate choices but does not measure the full social value of an investment or determine what communities are owed. |
+| [financing agreement](./financing-agreement.md) | A financing agreement records the terms, conditions, and covenants governing finance provided by ADB to a borrower or recipient. |
+| [financing commitment](./financing-commitment.md) | In ADB's project glossary, a financing commitment is approved financing for which the borrower, recipient, or investee has signed the relevant investment agreement. |
+| [financing modality](./financing-modality.md) | A financing modality is the form of financial support used for an operation, such as a loan, grant, equity investment, cofinancing arrangement, guarantee, or technical assistance. |
+| [focus group discussion](./focus-group-discussion.md) | A focus group discussion is a facilitated conversation with a selected group about a defined topic, using interaction among participants to explore experiences, perceptions and differences. It provides qualitative evidence rather than a statistically representative estimate of the population. |
+| [forced eviction](./forced-eviction.md) | Forced eviction is the removal of people against their will from homes, land or occupied structures without access to appropriate legal and other protections |
+| [Forced Labor](./forced-labor.md) | Forced labor is work or service exacted under a threat of penalty that the person has not offered voluntarily. Assessment considers recruitment, debt, document retention, freedom to leave and other forms of coercion, and applies the relevant law and institutional standard to the particular employment arrangement. |
+| [free prior and informed consent](./fpic.md) | Free, prior and informed consent is a process through which affected Indigenous Peoples reach a collective decision about proposed activities on the basis of timely, accessible information and culturally appropriate deliberation, without coercion. The applicable framework determines when consent is required and how it is established; consultation alone does not demonstrate consent. |
+| [Free, Prior and Informed Consultation](./free-prior-and-informed-consultation.md) | Free, prior and informed consultation is an exchange undertaken without coercion, early enough to influence decisions and on the basis of accessible, relevant information. It is distinct from free, prior and informed consent, which concerns a collective decision under the applicable consent requirements. |
+| [Freedom of Association](./freedom-of-association.md) | The right for workers and employers to join organizations without prior authorization. |
+| [Full-scale audit](./full-scale-audit.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [gender](./gender.md) | Gender concerns socially organized roles, expectations, relationships and distributions of power that shape people’s opportunities, responsibilities and experiences. These arrangements vary within societies and change over time; analysis examines their effects on participation, exposure to harm, access to resources and benefits. |
+| [gender action plan](./gender-action-plan.md) | A gender action plan specifies measures, resources, targets, and indicators intended to address gender concerns and secure women's participation in and benefits from a project. |
+| [gender equity](./gender-equity.md) | In ADB's project glossary, gender-equity interventions address disparities between women and men and support women's empowerment through project design and implementation. |
+| [gender mainstreaming](./gender-mainstreaming.md) | Gender mainstreaming examines how planned legislation, policies, programs, or activities affect women and men so that gender considerations inform decisions across areas and levels of action. |
+| [Genetic Diversity](./genetic-diversity.md) | Frequency and diversity of different genes and/or genomes. |
+| [geographic information system](./geographic-information-system.md) | A geographic information system organizes, manages and analyzes information linked to locations. In assessment it supports comparison of baseline conditions, impacts and alternatives, while the quality and compatibility of the underlying data remain essential. |
+| [Global Impacts](./global-impacts.md) | Environmental impacts that may not be significant specific to the project, but when taken together with impacts created by other human activities, can become nationally, regionally or globally significant. |
+| [good faith negotiations](./good-faith-negotiations.md) | Good-faith negotiations are discussions in which parties make a serious, informed effort to reach an agreement, using mutually acceptable procedures and sufficient time for deliberation. They require attention to representation and power differences; participation in negotiation does not by itself demonstrate agreement or consent. |
+| [good international industry practice](./good-international-industry-practice.md) | Good international industry practice is the skill, diligence, prudence and foresight reasonably expected of experienced professionals undertaking comparable work in comparable circumstances |
+| [grant](./grant.md) | A grant is financing that does not require repayment; ADB's project glossary describes grants supporting sustainable social or economic development in its developing member countries. |
+| [grant assistance report](./grant-assistance-report.md) | A grant assistance report explains an approved grant project's background, design, expected results, and conditions, including the rationale for using a grant rather than a loan. |
+| [grant implementation manual](./grant-implementation-manual.md) | A grant implementation manual sets out the administrative and management arrangements for implementing a grant-financed project. |
+| [Greenhouse Gases (GHGs)](./greenhouse-gases-ghgs.md) | Greenhouse gases are atmospheric gases that absorb and emit infrared radiation and contribute to the greenhouse effect. Project accounting identifies the gases and emission sources covered by the applicable method, rather than treating a historical policy’s list of gases as a complete inventory for every purpose. |
+| [grievance](./grievance.md) | A grievance is a concern or claim that an action, omission or treatment has caused, or may cause, harm or unfairness. It should be assessed through an accessible process without assuming that only severe or already proven harms qualify for a response. |
+| [Grievance Mechanism](./grievance-mechanism.md) | A grievance mechanism is an accessible process for receiving, assessing and responding to concerns about an activity and following through on agreed remedies. It should have clear responsibilities, timely communication and protection against retaliation, and should not prevent access to other legitimate remedies. |
+| [grievance officer](./grievance-officer.md) | A grievance officer is a designated person responsible for receiving, coordinating or following up grievances under an established mechanism. The role should have clear authority, confidentiality arrangements and routes to the people able to investigate and provide remedy. |
+| [grievance unit](./grievance-unit.md) | A grievance unit is the team assigned to coordinate assessment and response to grievances, including referrals, fact finding, communication and the tracking of decisions and remedies. Its responsibilities should be clear to complainants and the operational staff concerned. |
+| [guarantee](./guarantee.md) | In ADB's project glossary, a guarantee is an arrangement through which ADB assumes specified commercial or political risks. |
+| [guiding coalition](./guiding-coalition.md) | A guiding coalition is a group with sufficient commitment, influence and complementary capacity to lead an organizational change. Its role is to develop direction, build support and help remove barriers across the organization. |
+| [habitat](./habitat.md) | A habitat is an area that supports organisms and their interactions with one another and with the physical environment. Assessment considers its ecological functions, condition and value to people; natural, modified and critical habitat classifications have specific meanings under the applicable standard. |
+| [harvesting of living natural resources](./harvesting-of-living-natural-resources.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Hazard Analysis](./hazard-analysis.md) | Hazard analysis identifies and examines dangerous materials, conditions or processes and the ways they could cause harm |
+| [hazard or risk assessment](./hazard-or-risk-assessment.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Hazardous Waste](./hazardous-waste.md) | Hazardous waste is discarded material whose properties or classification require special controls because it can harm people or the environment. Relevant properties include toxicity, corrosivity, reactivity and ignitability, but classification and management must follow the applicable legal and technical requirements. |
+| [highly complex and sensitive projects](./highly-complex-and-sensitive-projects.md) | highly risky or contentious projects—especially those involving serious and multidimensional and generally interrelated potential social and/or environmental impacts. |
+| [historic district](./historic-district.md) | A historic district is a connected group of historic structures and associated landscape features whose shared history, character or cultural significance constitutes a heritage resource larger than any one structure |
+| [Historic parks and gardens](./historic-parks-and-gardens.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Historic settlements and town centers](./historic-settlements-and-town-centers.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [historic structure](./historic-structure.md) | A historic structure is a built feature whose age, associations or other cultural characteristics give it heritage significance |
+| [Historic value](./historic-value.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [historic-site](./historic-site.md) | aboveground architectural features (e.g., house, temple, market place, church) that have reached a designated age or have other characteristics that make them ‘historic’ and therefore worthy of consideration as a heritage resource |
+| [historical pollution](./historical-pollution.md) | Historical pollution is contamination left by past activities that continues to affect environmental conditions or expose people to harm. Assessment identifies its extent, sources and remediation responsibilities; institutional definitions may narrow the term to contamination for which responsibility has not been assigned. |
+| [host communities](./host-communities.md) | Host communities are communities in areas receiving people who relocate or are displaced. Assessment considers the effects of arrival on services, resources, livelihoods and relationships, and the needs and opportunities of both existing residents and newcomers. |
+| [Human Resources Policy](./human-resources-policy.md) | Statement of the client's practices regarding management of its employees. |
+| [human rights](./human-rights.md) | Human rights are rights and freedoms grounded in human dignity and held by people as human beings. Assessment identifies the rights and duty bearers relevant to an activity and examines how decisions affect people’s ability to enjoy those rights. |
+| [human security](./human-security.md) | Human security concerns people’s safety, dignity and ability to sustain their lives, including their economic and social well-being. It directs attention to threats experienced by individuals and communities as well as to the institutions responsible for protection. |
+| [immigration](./immigration.md) | Immigration is movement into a country to establish residence there, viewed from the country receiving the person. The reference period and definition of residence should be specified when it is measured. |
+| [impact (environmental and social)](./impact.md) | An impact is a change in people’s lives or environmental conditions caused or contributed to by an activity or intervention. It may be beneficial or adverse, intended or unintended, and occur through direct, indirect or cumulative pathways; this broad assessment usage differs from impact as a level in a project-results framework. |
+| [impact (project results)](./project-impact.md) | In project-results terminology, impact concerns the wider, longer-term development changes with which an intervention is associated or aligned. Its treatment differs between frameworks: ADB’s 2020 DMF places impact outside the project results chain, while the retained project glossary describes benefits assessed after completion. This usage is distinct from environmental and social impact, which includes adverse as well as beneficial effects. |
+| [Indentured Labor](./indentured-labor.md) | Practice through which forced labor is extracted by granting compensation in other forms than money, such as food or housing, as a result of which the worker's exit from the work is effectively prevented. |
+| [Independent Certification](./independent-certification.md) | Tool for clients to demonstrate that they are meeting higher standards. |
+| [Indigenous or vernacular architecture](./indigenous-or-vernacular-architecture.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [indigenous peoples](./indigenous-peoples.md) | Indigenous Peoples are distinct social and cultural peoples whose collective identities and relationships with lands, territories, resources and institutions require recognition in development decisions. Identification is contextual and informed by self-identification and the applicable framework’s criteria; national terminology or a single administrative label is not sufficient on its own. |
+| [Indigenous Peoples Development Plan](./indigenous-peoples-development-plan.md) | An Indigenous Peoples development plan documents how a project will address its effects on affected Indigenous Peoples and support culturally appropriate participation and benefits |
+| [Indigenous Peoples organization](./indigenous-peoples-organization.md) | An Indigenous Peoples organization is an organization through which Indigenous Peoples collectively pursue or represent their interests. Its representative authority must be understood with the people concerned rather than inferred from a project’s selection of a single organization. |
+| [indigenous peoples planning document](./indigenous-peoples-planning-document.md) | An indigenous peoples planning document records assessments and measures intended to meet the applicable indigenous peoples requirements for an ADB-financed project. |
+| [indirect engagement](./indirect-engagement.md) | Indirect engagement uses communication channels without a direct personal exchange, such as written information, broadcasts or public information repositories. It can broaden access but should be complemented by practical ways for people to ask questions and influence decisions. |
+| [indirect impact](./indirect-impact.md) | An indirect impact is a reasonably foreseeable effect caused through an intervening pathway or occurring later or farther away than the immediate activity. Assessment should describe the causal relationship and state how induced effects are classified, because institutional glossaries use different boundaries. |
+| [induced impact](./induced-impact.md) | An indirect impact arising from activities or developments encouraged by a project, beyond its physical footprint. |
+| [informed consultation and participation](./informed-consultation-and-participation.md) | Informed consultation and participation is an iterative exchange in which affected people receive relevant information, discuss risks and options in depth and can influence project design and decisions. The project should document how contributions are considered; this process does not by itself establish consent. |
+| [Informed Participation](./informed-participation.md) | Informed participation involves organized and iterative consultation, leading to the client's incorporating into their decision-making process the views of the affected communities on matters that affect them directly, such as proposed mitigation measures,… |
+| [initial poverty and social analysis](./initial-poverty-and-social-analysis.md) | An initial poverty and social analysis (IPSA) is an early assessment of poverty and social conditions among people who may benefit from or be adversely affected by a proposed project. |
+| [inputs (project results)](./project-inputs.md) | Project inputs are the resources used to carry out activities and deliver outputs, including finance and, where specified, staff, equipment, facilities or other contributions. The framework should identify the resources and providers relevant to implementation. |
+| [institutional analysis](./institutional-analysis.md) | Institutional analysis examines the formal rules, informal practices and organizations that shape how people act and relate to one another |
+| [intangible cultural heritage](./cultural-heritage_intangible.md) | Intangible cultural heritage comprises practices, representations, expressions, knowledge and skills that communities or groups recognize as part of their heritage |
+| [integration (migration)](./migrant-integration.md) | Migrant integration is a process of participation and adaptation involving both migrants and the societies in which they live. It concerns access to social and economic life and relationships with institutions and residents, without necessarily requiring permanent settlement or cultural assimilation. |
+| [internal migration](./internal-migration.md) | Internal migration is movement between places within the same country that changes a person’s residence, temporarily or permanently. Data should state the geographic units and residence period used to distinguish migration from routine travel. |
+| [international financial institutions](./international-financial-institutions.md) | International financial institutions are institutions established by participating states to provide finance, financial cooperation or related development support across national boundaries |
+| [international law](./international-law.md) | International law comprises rules and obligations governing relations among states and other recognized international actors; in this application, claims of legal obligation are distinguished from policy commitments, interpretive decisions and nonbinding guidance, with the relevant source and actor identified. |
+| [international migration](./international-migration.md) | International migration is movement across a national border to establish residence in another country, temporarily or permanently. Analysis should specify the residence and time criteria used and distinguish movement from a count of people present at one date. |
+| [International Waterway](./international-waterway.md) | (a) any river, canal, lake, or similar body of water that forms a boundary between, or any river or body surface water that flows through, two or more states, whether IFC members or not; (b) any tributary or other body of surface water that is a component… |
+| [Invasive Alien Species](./invasive-alien-species.md) | An invasive alien species is a species introduced outside its natural range whose establishment or spread threatens biodiversity or ecological functions. Assessment considers introduction pathways, local conditions and consequences; being non-native alone does not establish invasiveness. |
+| [Investment Project Financing (IPF)](./investment-project-financing.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [involuntary resettlement](./involuntary-resettlement.md) | Involuntary resettlement comprises physical displacement, economic displacement, or both arising from project-related land acquisition or restrictions on use when affected people cannot refuse the acquisition or restriction |
+| [IUCN Red List](./iucn-red-list.md) | List of species that are designated by the World Conservation Union (IUCN) to be critically endangered or endangered. |
+| [key informant interview](./key-informant-interview.md) | A key informant interview is a focused conversation with a person selected for relevant knowledge or experience of a topic, institution or community. It helps explain context and perspectives, but the informant’s position and the need to compare other evidence must remain visible. |
+| [Labor Assessment](./labor-assessment.md) | A labor assessment examines employment arrangements, working conditions and the capacity to meet relevant labor requirements. It identifies risks to different groups of workers and gaps in policies, practices and management, and informs corrective measures and monitoring. |
+| [labor migration](./labor-migration.md) | Labor migration is movement within a country or across a national border for employment. Its effects concern recruitment, working conditions, household livelihoods and conditions in places of origin and destination, as well as the movement itself. |
+| [land acquisition](./land-acquisition.md) | Land acquisition is the process of obtaining land or rights over its use for an activity, through purchase, lease, expropriation or other arrangements. Assessment examines both formal and customary interests and resulting physical or economic displacement; compensation and assistance follow the applicable requirements rather than an automatic market-price rule. |
+| [land tenure](./land-tenure.md) | Land tenure is the set of formal and customary arrangements governing rights to access, use, control and transfer land and related resources, together with the responsibilities and constraints attached to those rights |
+| [land transaction (type-1)](./land-transactions_type1.md) | Land rights for a private sector project acquired through expropriation or other compulsory procedures. |
+| [land transaction (type-2)](./land-transactions_type2.md) | Land rights for a private sector project acquired through negotiated settlements with property owners or those with legal rights to land, including customary or traditional rights recognized or recognizable under the laws of the country, if expropriation… |
+| [Legal Agreement](./legal-agreement.md) | A legal agreement is a binding arrangement recording parties’ rights and obligations. In development finance it may define financing and environmental or social commitments, but the parties, instruments and enforceable duties must be identified for the particular operation. |
+| [Legal Owners](./legal-owners.md) | Those who, prior to the cut-off date, have formal legal rights to land (including customary and traditional rights recognized under the laws of the country. |
+| [legally-protected areas](./legally-protected-areas.md) | areas legally designated for the protection or conservation of biodiversity |
+| [Liability audits](./liability-audit.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Like-for-like or better](./like-for-like-or-better.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Limited compliance audit](./limited-compliance-audit.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Livelihood](./livelihood.md) | A livelihood comprises the capabilities, assets, activities and relationships through which people sustain their lives. It can combine paid work, production, natural-resource use, exchange and social support; assessment considers access, reliability and cultural context as well as monetary income. |
+| [loan](./loan.md) | A loan is financing that must be repaid, ordinarily with interest; ADB's glossary describes lending to developing member countries or private companies to support social or economic development. |
+| [loan cancellation](./loan-cancellation.md) | In ADB's project glossary, loan cancellation reduces part or all of the recorded principal amount of a loan. |
+| [loan closing date](./loan-closing-date.md) | In ADB lending, the closing date is the date on which ADB may end a borrower's right to withdraw funds from a loan account; expenditures after that date are ineligible under the glossary's description. |
+| [loan effective date](./loan-effective-date.md) | A loan effective date is the date determined by ADB from which disbursements may be made from the loan account. |
+| [loan prepayment](./loan-prepayment.md) | Loan prepayment is repayment of part or all of a loan before its scheduled due date. |
+| [loan repayment](./loan-repayment.md) | Loan repayment is the return to a lender of money previously borrowed. |
+| [Local Community](./local-community.md) | Community within the project's area of influence. |
+| [local organizational capacity](./local-organizational-capacity.md) | Local organizational capacity is the ability of people and their organizations to coordinate action, mobilize resources, address shared problems and represent collective interests |
+| [Maintenance (cultural heritage)](./cultural-heritage-maintenance.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Management Program](./management-program.md) | A combination of operational policies, procedures and practices that provide a program of mitigation and performance improvement measures and actions that address the social and environmental risks and impacts identified in the Assessment and resulting… |
+| [management review meeting](./management-review-meeting.md) | A management review meeting is ADB Management's initial review of a proposed project. |
+| [Mangroves](./mangroves.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Meaningful consultation](./meaningful-consultation.md) | Meaningful consultation is a timely, informed and accessible exchange that gives affected people a practical opportunity to shape decisions and receive a considered response. It requires appropriate information, inclusive and culturally suitable methods, freedom from coercion and continued engagement as issues evolve. |
+| [meta-phenomenon](./meta-phenomenon.md) | A meta-phenomenon is a higher-level analytical grouping used to describe related processes, ideas or events as a broader phenomenon |
+| [migrant](./migrant.md) | A migrant is a person who moves away from their usual place of residence to another location, within a country or across a border. This application states the geographic, residence and time criteria for each dataset and does not use the label to determine refugee status or other legal entitlements. |
+| [migrant smuggling](./migrant-smuggling.md) | Migrant smuggling is facilitating a person’s unlawful entry into a state where they are neither a national nor a permanent resident, for financial or other material benefit. It is distinct from trafficking for exploitation, although the circumstances of a journey can involve both. |
+| [Migrant workers](./migrant-workers.md) | Migrant workers are people who move from their usual place of residence for paid work, within a country or across a national border. Labor standards may use a broader internal-migration scope than treaty definitions limited to work in a state of which the worker is not a national; the definition used must be stated. |
+| [migration](./migration.md) | Migration is movement involving a change in a person’s usual place of residence, within a country or across an international border. For analysis, the geographic units, duration, reasons for movement and treatment of temporary or repeated moves must be stated. |
+| [migration flow](./migration-flow.md) | A migration flow is a count of movements or people moving into or out of a defined place during a specified period. Records should state the counting unit, period and coverage, including whether the data measure observed movement or authorization to move. |
+| [migration governance](./migration-governance.md) | Migration governance comprises the institutions, legal frameworks, practices and relationships through which migration is regulated and migrants are protected. It includes the allocation of responsibilities and accountability, beyond the administration of border movements alone. |
+| [migration management](./migration-management.md) | Migration management is the planned organization of policies, administrative functions and services addressing migration and the protection of people who move. The retained IOM entry emphasizes national cross-border functions; this application also examines management of project-related and internal mobility with the scope stated. |
+| [migration stock](./migration-stock.md) | A migration stock is a count of migrants present in a defined place at a particular date. Its meaning depends on how migrants are identified, such as by birthplace, citizenship or residence history; it differs from a flow measured over a period. |
+| [Mitigation hierarchy](./mitigation-hierarchy.md) | The mitigation hierarchy is an ordered approach that gives priority to avoiding adverse impacts, then minimizing them, restoring or rehabilitating affected conditions, and addressing residual impacts through compensation or offsets where appropriate and permitted. Later steps do not remove the obligation to consider earlier ones. |
+| [mixed migration flows](./mixed-migration-flows.md) | Mixed migration flows are movements involving people with different reasons for moving, circumstances and protection needs. A mixed flow may include refugees, asylum seekers and other migrants; a shared route does not imply a shared legal status. |
+| [Modified Habitats](./modified-habitats.md) | Modified habitats are areas in which human activity has substantially altered ecological functions or species composition, often including non-native species |
+| [Monitoring Reports](./monitoring-reports.md) | Periodic reporting of the social and environmental performance pursuant to the project's management program, including the Action Plan and any other key social and environmental criteria. |
+| [Monumental architecture](./monumental-architecture.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Monumental painting](./monumental-painting.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Monumental sculpture](./monumental-sculpture.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Movable cultural heritage](./movable-cultural-heritage.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Muddy and sandy bottoms](./muddy-and-sandy-bottoms.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [multitranche financing facility](./multitranche-financing-facility.md) | A multitranche financing facility (MFF) provides financing through successive tranches, allowing support to respond to project readiness and a client's longer-term investment needs. |
+| [National law](./national-law.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Natural features with cultural significance](./natural-features-with-cultural-significance.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [natural habitat](./natural-habitat.md) | Natural habitat is an area supporting largely native biological communities whose primary ecological functions and species composition have not been essentially altered by human activity |
+| [Net gains](./net-gains.md) | Net gains are conservation improvements that exceed the biodiversity losses remaining after relevant mitigation measures, assessed against an explicit baseline and method. The applicable standard determines which values, locations, time periods and evidence count toward demonstrating a gain. |
+| [net migration](./net-migration.md) | Net migration is the difference between arrivals and departures for a defined area during the same period. It describes the balance of movement and does not show the total volume of movement or the characteristics of those arriving and leaving. |
+| [No net loss](./no-net-loss.md) | No net loss is an outcome in which biodiversity losses are balanced by gains attributable to mitigation and, where permitted, offsets. It requires a stated baseline, scope and measurement method; balancing a single count does not establish equivalence across different ecological values. |
+| [No-Go Circumstances](./no-go-circumstances.md) | Circumstances which would be considered as not meeting the requirements of Performance Standard 6 and therefore unlikely to be eligible for financing by IFC or others. |
+| [Non-employee Workers](./non-employee-workers.md) | Non-employee workers are directly contracted by the client or through contractors or other intermediaries, and perform work directly related to core functions essential to the client's products or services for a substantial duration. |
+| [non-government organization (NGO)](./non-governmental-organization.md) | A non-governmental organization is an organized body operating independently of government to pursue social, environmental, humanitarian or other shared purposes; independence concerns its governance and role and does not necessarily mean an absence of public funding. |
+| [nondiscrimination](./non-discrimination.md) | Nondiscrimination is equal treatment and protection without unjustified adverse distinctions based on people’s characteristics or status. Assessment also examines barriers and differential effects, since identical treatment may not provide equal access or opportunity. |
+| [nonsovereign projects](./nonsovereign-projects.md) | In ADB's glossary, nonsovereign projects involve investments in companies, including privately held and state-sponsored enterprises. |
+| [Occupational Health and Safety](./occupational-health-and-safety.md) | Refers to the range of endeavors aimed at protecting workers from injury or illness associated with exposure to hazards encountered in the workplace or while working. |
+| [outcome (project results)](./project-outcome.md) | A project outcome is the change expected from people or organizations using the project’s outputs. It describes the intended benefits or performance change, distinguished from delivered products and services and from the wider long-term goals with which the project aligns. |
+| [outputs (project results)](./project-outputs.md) | Project outputs are the products and services delivered through project activities using project inputs. Their delivery can contribute to an outcome, but does not by itself establish that the intended benefits or longer-term effects have occurred. |
+| [participation](./participation.md) | Participation is people’s involvement in, and influence over, decisions, activities and resources that affect them. Its strength depends on when people can take part, what influence they have, how different groups are represented and whether decision makers respond to their contributions. |
+| [Participatory Monitoring](./participatory-monitoring.md) | Involvement of affected communities and other stakeholders in monitoring and verifying information to ensure that mitigation measures are appropriate. |
+| [participatory monitoring and evaluation](./participatory-monitoring-and-evaluation.md) | Participatory monitoring and evaluation involves affected people and other stakeholders in deciding what should be assessed, gathering and interpreting evidence, and using findings to improve an activity |
+| [participatory trend analysis](./participatory-trend-analysis.md) | Participatory trend analysis uses people’s accounts and visual tools to explore change over time in their community. Seasonal calendars and daily activity charts help examine recurring variation; the observations require interpretation and comparison rather than being treated automatically as representative time-series data. |
+| [performance indicator](./performance-indicator.md) | A performance indicator is a specified measure used to assess a result or change, with a clear unit, coverage and method. Baselines, targets, data sources and reporting arrangements make it possible to interpret progress rather than merely report a number. |
+| [performance standards](./performance-standards.md) | Performance standards are requirements used to define expected environmental and social conduct and outcomes for an activity or client; in this application, the institution, applicable edition, responsible party and financing context are specified before treating a standard as an obligation. |
+| [periodic financing request report](./periodic-financing-request-report.md) | A periodic financing request report summarizes a request for financing a tranche under an ADB multitranche financing facility. |
+| [Persistent Organic Pollutants](./persistent-organic-pollutants.md) | Chemicals that have five characteristics of environmental and public health concern: they are toxic, long-lived, mobile, accumulate in fatty tissue and magnify in the food chain. |
+| [physical displacement](./displacement_physical.md) | Physical displacement is loss of a home or shelter, or the need to relocate, resulting from project-related acquisition or restrictions on land use. It may occur together with economic displacement, but relocation alone does not describe all livelihood losses or resettlement responsibilities. |
+| [policy and advisory technical assistance](./policy-and-advisory-technical-assistance.md) | Policy and advisory technical assistance supports public-sector studies addressing sectoral policies and specific policy issues. |
+| [Pollution](./pollution.md) | Pollution comprises releases or disturbances that can adversely affect people or the environment, including hazardous and non-hazardous substances and forms of energy or nuisance such as heat, noise, vibration, radiation, odors and intrusive light |
+| [Pollution flows](./pollution-flows.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Pollution management](./pollution-management.md) | Pollution management comprises the measures and arrangements used to prevent or reduce releases, control exposure and address existing contamination. It combines source prevention, operational controls, monitoring and corrective action in relation to the receiving environment and applicable requirements. |
+| [Pollution stocks](./pollution-stocks.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [poverty and social impact analysis](./poverty-and-social-impact-analysis.md) | Poverty and social impact analysis examines how a policy or reform may distribute effects among different groups, particularly people experiencing poverty or vulnerability |
+| [Pre-historic sites](./pre-historic-sites.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Preservation (cultural heritage)](./cultural-heritage-preservation.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [primary data](./primary-data.md) | Primary data are collected directly for the assessment or project conducting the analysis. The collection process, timing, responsibilities and resources should be documented so that their relevance, quality and limitations can be evaluated. |
+| [Primary production of living natural resources](./primary-production-of-living-natural-resources.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Primary suppliers](./primary-suppliers.md) | Primary suppliers are suppliers whose continuing provision of goods or materials is essential to the project’s core functions. The applicable standard defines the relevant supply-chain boundary and the labor or environmental risks the project must assess and address. |
+| [procurement](./procurement.md) | Procurement is the process of obtaining the goods, works, and services required to carry out a project or program. |
+| [Procurement documents](./procurement-documents.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [procurement plan](./procurement-plan.md) | A procurement plan sets out what goods, works, and services a project will procure and the schedule for contracting them under the applicable procurement arrangements. |
+| [program safeguard systems assessment](./program-safeguard-systems-assessment.md) | In ADB's results-based lending terminology, a program safeguard systems assessment examines a program's environmental, resettlement, and indigenous peoples impacts and risks. |
+| [project](./project.md) | A defined set of activities, facilities, and implementation arrangements undertaken to achieve a development or investment objective. |
+| [project approval](./project-approval.md) | Project approval is the decision by ADB's Board of Directors or another authorized ADB authority to authorize a proposed project. |
+| [project area of influence](./project-area-of-influence.md) | A project’s area of influence encompasses the places and relationships through which its activities, ancillary facilities and induced developments may affect people or the environment |
+| [project completion report](./project-completion-report.md) | A project completion report evaluates the design, implementation, and performance of a completed project, program, or technical-assistance activity and records its assessment and lessons. |
+| [project concept paper](./project-concept-paper.md) | A project concept paper describes a proposed project and provides general information for its early consideration. |
+| [Project cycle](./project-cycle.md) | The project cycle is the sequence of preparation, assessment, approval, implementation, completion and evaluation through which an intervention is developed and managed. Institutions divide and name these stages differently, and learning or redesign can require revisiting earlier decisions. |
+| [project data sheet](./project-data-sheet.md) | A project data sheet (PDS) summarizes an ADB project or program and links to documents produced during its cycle; the information develops as preparation and implementation proceed. |
+| [project design advance](./project-design-advance.md) | A project design advance supports detailed design and preparatory work, including feasibility and due diligence studies, safeguards, procurement preparation, and transaction or legal advice. |
+| [project fact finding](./project-fact-finding.md) | Project fact finding examines a proposed project's technical, financial, economic, environmental, marketing, management, and social aspects. |
+| [project finance](./project-finance.md) | Project finance is financing for which repayment and security depend primarily on a defined project’s revenues and assets |
+| [project implementation](./project-implementation.md) | In ADB's project glossary, project implementation is the period between a loan or grant becoming effective and its closing date. |
+| [project preparatory technical assistance](./project-preparatory-technical-assistance.md) | In the observed ADB glossary, project preparatory technical assistance helps prepare private-sector projects for possible financing by ADB or other sources. |
+| [project progress report](./project-progress-report.md) | A project progress report updates the status of implementation, including remedial actions, executing-agency documentation, and conditions relevant to tranche releases. |
+| [project rating](./project-rating.md) | A project rating summarizes implementation performance; the observed ADB glossary describes assessments of technical progress, contract awards, disbursement, financial management, and safeguards. |
+| [project review mission](./project-review-mission.md) | A project review mission is a monitoring visit by the responsible ADB project officer or other ADB staff to review a project's implementation. |
+| [project status](./project-status.md) | Project status identifies the stage of an ADB operation, such as proposed, approved, active, closed, or cancelled. |
+| [Project Worker](./project-worker.md) | A project worker is a person performing work connected with a project in an employment or other work arrangement covered by the applicable standard. Direct, contracted, community and primary-supply workers may have different requirements, so the category and responsible entity should be identified. |
+| [project/program administration manual](./project-administration-manual.md) | A project or program administration manual (PAM) sets out the essential administrative and management requirements for implementing an ADB project or program. |
+| [proposed projects](./proposed-projects.md) | Proposed projects are operations undergoing assessment and due diligence before submission to ADB's Board of Directors or another authorized ADB authority for approval. |
+| [proxy indicator](./proxy-indicator.md) | A proxy indicator is an indirect measure used to approximate a result or characteristic that cannot be measured directly in the circumstances. Its relationship to the subject of interest must be justified and its limitations made explicit. |
+| [public consultation and disclosure plan](./public-consultation-and-disclosure-plan.md) | A public consultation and disclosure plan sets out which stakeholders will receive information and be consulted, how and when engagement will occur, and the resources, responsibilities and records needed to carry it out. Its measures should provide timely information and meaningful opportunities to raise concerns and influence decisions. |
+| [push and pull factors (migration)](./migration-push-pull-factors.md) | Push and pull factors are conditions described as encouraging departure from one place or attracting people to another. They provide a way to organize possible influences on movement, but do not by themselves establish individual motives, causal weight or freedom of choice. |
+| [qualitative data](./qualitative-data.md) | Qualitative data describe experiences, meanings, characteristics or processes, commonly through words, observations or other nonnumeric records. Categories can be counted, but interpretation still depends on how the evidence was produced and the context it describes. |
+| [quantitative data](./quantitative-data.md) | Quantitative data express measured or counted characteristics numerically. Their interpretation depends on the definition of the variable, unit, coverage and collection method; a number alone does not establish accuracy or causal meaning. |
+| [quarterly status of completion report](./quarterly-status-of-completion-report.md) | A quarterly status of completion report summarizes the achievement of program targets. |
+| [Reconstruction (cultural heritage)](./cultural-heritage-reconstruction.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Regional Assessment](./regional-assessment.md) | Regional assessment examines the combined implications of policies, plans, programs or projects within a defined region, compares alternatives and considers institutional capacity and cumulative effects; the cited instruments differ in whether their stated scope is environmental or includes social considerations. |
+| [Regional ESIA](./regional-esia.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [regional technical assistance](./regional-technical-assistance.md) | Regional technical assistance supports project preparation, policy advice, or capacity development spanning more than one country; the observed glossary also treats research and development as regional activity. |
+| [reintegration (return migration)](./migrant-reintegration.md) | Reintegration is the process through which returning migrants re-establish participation, relationships and a viable means of living in their place of return. Economic, social and cultural dimensions are related and should be assessed separately rather than inferred from physical arrival. |
+| [relocation assistance](./relocation-assistance.md) | Relocation assistance is practical, financial or other support that enables displaced people to move and establish themselves in a suitable new location. Its scope can include moving arrangements, transitional support and access to services; it is distinct from compensation for assets and longer-term livelihood restoration. |
+| [remittances](./remittances.md) | Remittances are money transferred by migrants to people or households in their place of origin. Data should state whether the measure covers personal transfers, earnings or other financial flows; remittances differ from the transfer of skills and ideas. |
+| [Renewable Energy](./renewable-energy.md) | Energy sources derived from solar power, hydro, wind, certain types of geothermal, and biomass. |
+| [replacement cost](./replacement-cost.md) | Replacement cost is the amount needed to replace a lost asset with an equivalent asset or appropriate alternative, together with necessary transaction costs and without deducting depreciation |
+| [replacement cost of agricultural lands](./replacement-cost_agricultural-land.md) | The market value of land of equal productive use or potential located in the vicinity of the affected land, plus the cost of preparation to levels similar to or better than those of the affected land, and transaction costs such as registration and transfer… |
+| [replacement cost of household structures](./replacement-cost_household-structures.md) | The cost of purchasing or building a new structure, with an area and quality similar to or better than those of the affected structure, or of repairing a partially affected structure, including labor and contractors’ fees and transaction costs such as… |
+| [replacement cost of public structures](./replacement-cost_public-structures.md) | the cost of purchasing or building a new structure, with an area and quality similar to or better than those of the affected structure, or of repairing a partially affected structure, including labor and contractors’ fees and transaction costs such as registration and transfer taxes |
+| [replacement cost of urban land](./replacement-cost_urban-land.md) | the market value of land of equivalent area and use, with similar or improved infrastructure and services preferably located in the vicinity of the affected land, plus transaction costs such as registration and transfer taxes |
+| [report and recommendation of the president](./report-and-recommendation-of-the-president.md) | A report and recommendation of the president (RRP) presents a proposed ADB project's objectives, terms, and conditions and recommends it for consideration by the Board of Directors. |
+| [research and development technical assistance](./research-and-development-technical-assistance.md) | Research and development technical assistance supports knowledge work addressing development issues of global or Asia-Pacific relevance. |
+| [resettlement](./resettlement.md) | In the development-finance context used here, resettlement addresses displacement arising from land acquisition or restrictions on land use or access; it includes physical relocation where necessary and measures to restore or improve affected people’s housing, livelihoods and living conditions. Involuntary resettlement also covers economic displacement without relocation when affected people cannot refuse the acquisition or restriction. |
+| [resettlement (refugees)](./refugee-resettlement.md) | Refugee resettlement is the transfer of refugees from a country where they have sought protection to another state that agrees to admit them for protection and residence. It differs from development-project resettlement, which addresses physical and economic displacement connected with an investment. |
+| [Resettlement Action Plan](./resettlement-action-plan.md) | A resettlement action plan sets out how identified displacement impacts will be addressed, including affected people, entitlements, livelihood and relocation measures, implementation responsibilities, resources, schedules and monitoring |
+| [Resettlement Framework](./resettlement-framework.md) | A resettlement framework sets out the principles, eligibility rules, procedures, responsibilities and resources for addressing displacement when specific impacts or subprojects are not yet fully known. It guides later assessment and detailed plans, which remain necessary once the affected people and impacts are identified. |
+| [resettlement planning documents](./resettlement-planning-documents.md) | Resettlement planning documents record the assessments and measures intended to meet the applicable involuntary resettlement requirements of an ADB-financed project. |
+| [Restoration (cultural heritage)](./cultural-heritage-restoration.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Restrictions on land use](./restrictions-on-land-use.md) | Restrictions on land use are limits on how people may occupy, access or use land and related resources. Project-related restrictions can cause physical or economic displacement even without a transfer of ownership; assessment identifies whose uses are affected and the applicable safeguards. |
+| [results chain](./results-chain.md) | A results chain describes the causal sequence connecting resources and activities to delivered outputs and their intended outcomes. It makes assumptions about how change occurs explicit; a diagram alone does not establish that the proposed causal links hold. |
+| [results-based lending](./results-based-lending.md) | Results-based lending (RBL) links loan disbursements to the achievement of specified program results. |
+| [retrenchment](./retrenchment.md) | Retrenchment is the reduction of a workforce through dismissals or redundancies for economic or organizational reasons. Assessment examines alternatives, selection procedures, consultation and support for affected workers, applying the relevant labor requirements and planning obligations. |
+| [Retrenchment Plan](./retrenchment-plan.md) | A plan to address the adverse impacts on workers and their community. |
+| [return migration](./return-migration.md) | Return migration is movement back to a country of origin or previous habitual residence after residence elsewhere. It may be voluntary or compelled; the retained IOM entry uses a usual one-year period abroad, which should not be assumed for every dataset or program. |
+| [risk assessment](./risk-assessment.md) | Risk assessment identifies hazards and possible adverse events, examines the likelihood and severity of their consequences and evaluates measures for prevention and response. It should state who or what is exposed, the assumptions and uncertainty, and how the findings inform decisions. |
+| [Rocky coasts](./rocky-coasts.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [sacred sites](./sacred-sites.md) | places recognized by the people or communities concerned as having particular spiritual or religious significance; may include natural features, built structures, and connected landscapes |
+| [safeguard categories](./safeguard-categories.md) | In the ADB Project Glossary's Safeguard Policy Statement context, safeguard categories classify projects by their potential environmental, involuntary resettlement, and indigenous peoples impacts. |
+| [safeguard policy](./safeguard-policy.md) | A safeguard policy establishes how an institution and the activities it supports should identify, avoid, minimize and address adverse environmental and social effects |
+| [safeguards due diligence report](./safeguards-due-diligence-report.md) | A safeguards due diligence report records the review undertaken to assess a project's compliance with the applicable safeguard requirements. |
+| [Scientific or research value](./scientific-or-research-value.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Seagrasses](./seagrasses.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [seasonal calendar](./seasonal-calendar.md) | A seasonal calendar is a participatory representation of how activities, resources, needs or stresses change through the year. Comparing calendars across groups can identify periods when labor demands, migration, illness or other conditions affect vulnerability and the timing of project activities. |
+| [secondary data](./secondary-data.md) | Secondary data are existing data collected by another person or organization and reused for the present analysis. Their original purpose, definitions, coverage, date and quality must be examined before treating them as suitable evidence. |
+| [Sectoral Assessment](./sectoral-assessment.md) | Sectoral assessment examines the implications of policies, plans, programs or a series of projects in a particular sector, considering alternatives, institutional arrangements and cumulative effects |
+| [Sectoral ESIA](./sectoral-esia.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [secure land tenure](./land-tenure_security.md) | Security of tenure means that people can occupy and use their land or housing with protection against arbitrary or forced eviction |
+| [short-term wins](./short-term-wins.md) | Short-term wins are visible, credible achievements deliberately planned during a longer change process. They can provide evidence of progress and strengthen commitment, but should not be treated as proof that the wider change is complete. |
+| [Significance assessment (cultural heritage)](./cultural-heritage-significance-assessment.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Significant Conversion or Degradation of Natural Habitats](./significant-conversion-or-degradation-of-natural-habitats.md) | The elimination or severe diminution of the integrity of a habitat caused by a major, long- term change in land or water use; or modification of a habitat that substantially reduces the habitat's ability to maintain viable population of its native species. |
+| [Site avoidance](./site-avoidance.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Sites of religious or spiritual significance](./sites-of-religious-or-spiritual-significance.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Sites within biologically diverse areas or protected reserves](./archaeological-sites-in-biodiverse-or-protected-areas.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [small-scale technical assistance](./small-scale-technical-assistance.md) | Small-scale technical assistance is an ADB technical-assistance category using streamlined processing for smaller funding amounts; the applicable financial ceiling depends on the relevant rules and date. |
+| [social analysis](./social-analysis.md) | Social analysis is the systematic examination of social conditions, institutions, relationships and processes to understand a situation or proposed intervention |
+| [social analysis - country macro](./social-analysis_country-macro.md) | Country or macro social analysis examines social conditions, institutions and distributional relationships across a country or broader policy setting |
+| [social analysis - instruments](./social-analysis_instruments.md) | Social analysis instruments are organized forms of assessment used to address particular questions at strategic, policy or project level |
+| [social analysis - methods and tools](./social-analysis_methods-and-tools.md) | Social analysis methods and tools are the techniques used to collect, examine and interpret evidence about social conditions and relationships |
+| [social analysis - project](./social-analysis_project.md) | Project social analysis examines the social opportunities, constraints and likely consequences of a proposed project to inform its design and appraisal |
+| [Social and conflict analysis](./social-and-conflict-analysis.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Social and/or Environmental Audits Report](./social-and-or-environmental-audits-report.md) | Report focuses on (i) compliance of existing facilities and operations with relevant laws and regulations, and applicable IFC Performance Standards; and (ii) the nature and extent of significant adverse environmental impacts. |
+| [social assessment](./social-assessment.md) | Social assessment is an analytical and participatory process for understanding how an intervention relates to people, communities and institutions |
+| [social capital](./social-capital.md) | Social capital concerns the relationships, shared expectations and institutional connections through which people can coordinate action and obtain support or resources |
+| [social development](./social-development.md) | Social development concerns changes in social conditions, relationships and institutions that affect people’s well-being, capabilities and participation |
+| [social development - outcomes](./social-development_outcomes.md) | Social development outcomes are the changes in people’s opportunities, relationships and social conditions through which development activities affect well-being |
+| [social development practitioner](./social-development-practitioner.md) | A social development practitioner applies social research, analysis and engagement methods to understand and address the effects of development activities on people and communities |
+| [social diversity](./social-diversity.md) | Social diversity refers to the varied identities, positions and circumstances of people and groups within a society |
+| [social inclusion](./social-inclusion.md) | Social inclusion is the process of reducing barriers that prevent people from participating in social, economic, political and cultural life and benefiting on fair terms. It concerns the conditions of participation and influence, rather than presence in an activity alone. |
+| [social indicator](./social-indicator.md) | A social indicator is a specified measure used to describe a social condition, track change or assess performance |
+| [social integration](./social-integration.md) | Social integration concerns the relationships and arrangements that enable different groups to live and cooperate within a shared society |
+| [social issues](./social-issues.md) | Social issues are conditions, relationships or changes affecting people’s well-being, rights, opportunities or collective life that warrant attention in a decision. Their significance depends on the affected people’s circumstances and perspectives, and on how benefits, costs and influence are distributed. |
+| [social policy](./social-policy.md) | Social policy comprises the principles, rules, institutions and actions through which societies and organizations address social needs, well-being and the distribution of opportunities and resources |
+| [social protection](./social-protection.md) | Social protection comprises policies and programs that reduce poverty and vulnerability by supporting livelihoods, managing exposure to risk and helping people cope with hardship or income loss |
+| [social remittances](./social-remittances.md) | Social remittances are skills, knowledge, practices and ideas transmitted through migrants’ connections with places of origin. This application uses the term for the nonfinancial transfers described as social capital transfer in the retained IOM glossary. |
+| [social risk](./social-risk.md) | Social risk is the possibility of adverse consequences arising through social conditions, relationships or an intervention’s effects on people. Analysis specifies the people exposed, the pathway to harm and their ability to respond, while distinguishing risks to people from risks to project delivery or commercial returns. |
+| [Social value (cultural heritage)](./cultural-heritage-social-value.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [sovereign projects](./sovereign-projects.md) | In ADB's glossary, sovereign projects are operations providing loans, grants, or technical assistance to the governments of ADB's developing member countries. |
+| [Species Diversity](./species-diversity.md) | The frequency and diversity of different species, i.e., a population of organisms which are able to interbreed freely under natural conditions. |
+| [stakeholder analysis](./stakeholder-analysis.md) | Stakeholder analysis identifies people, groups and institutions connected with a decision and examines their interests, influence, relationships and exposure to effects. It informs engagement and distributional analysis, with attention to people whose interests may be overlooked by a project-centered assessment of influence alone. |
+| [stakeholders](./stakeholders.md) | Stakeholders are people, groups or institutions that may be affected by an activity or decision, can influence it, or have a relevant interest in its outcomes; their positions, exposure and opportunities to participate may differ substantially. |
+| [Standard Procurement Documents (SPDs)](./standard-procurement-documents.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [strategic agendas](./strategic-agendas.md) | In ADB's Strategy 2020 terminology, strategic agendas are the linked priorities of inclusive growth, environmentally sustainable growth, and regional cooperation and integration. |
+| [Strategic Assessment](./strategic-assessment.md) | Examines impacts and risks associated with a particular strategy, policy, plan, or program, often involving both the public and private sectors. |
+| [Strategic environmental and social assessment (SESA)](./strategic-environmental-and-social-assessment.md) | Strategic environmental and social assessment integrates environmental and social considerations into the development and evaluation of policies, plans and programs |
+| [Submerged or marine sites](./submerged-or-marine-sites.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [summary poverty reduction and social strategies](./summary-poverty-reduction-and-social-strategies.md) | A summary poverty reduction and social strategies document presents a project's poverty and social analysis and proposed strategies; ADB's glossary describes it as a linked document to the RRP. |
+| [Supply Chain](./supply-chain.md) | Supply Chain refers to both labor and material inputs of a good or service. |
+| [survey](./survey.md) | A survey systematically collects information from a defined population or sample using specified questions or observations. Its interpretation depends on coverage, sampling, measurement and response; it should be distinguished from a complete census and from an informal collection of views. |
+| [sustainability (organizations)](./organizational-sustainability.md) | Organizational sustainability is the capacity to maintain an organization’s mission and useful services over time through adequate resources, capable management, adaptation and supportive relationships. It is one dimension of sustainability and should not be substituted for environmental or social sustainability. |
+| [sustainable development](./sustainable-development.md) | Sustainable development meets present needs while maintaining the environmental, social and economic conditions on which future generations depend. In this application, assessment makes distribution, resource use, institutional capacity and long-term consequences explicit rather than treating continued project operation alone as sustainability. |
+| [Sustainable Resource Management](./sustainable-resource-management.md) | The management of the use, development and protection of resources in a way, or at a rate, which enables people and communities, including Indigenous Peoples to provide for their present social, economic and cultural well-being while also sustaining the… |
+| [syndication / B-loan](./syndication.md) | In ADB's glossary, syndication or a B-loan is a cofinancing arrangement in which several funding sources support one borrower or grant recipient and share financing risk. |
+| [Tangible cultural heritage](./tangible-cultural-heritage.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [target (project results)](./performance-target.md) | A performance target is the specified level or condition an indicator is intended to reach by a stated time. It should be interpreted alongside the baseline, population or coverage, measurement method and assumptions underlying the intended change. |
+| [targeted population](./targeted-population.md) | A targeted population is the group explicitly identified for an intervention or analysis |
+| [technical assistance](./technical-assistance.md) | Technical assistance (TA) supports project preparation, institutional capacity, policy work, research, or studies that help developing member countries pursue sustainable social or economic development. |
+| [technical assistance cofinancing](./technical-assistance-cofinancing.md) | Technical assistance cofinancing is support for technical-assistance activities provided by funding sources other than ADB. |
+| [technical assistance report](./technical-assistance-report.md) | A technical assistance report (TAR) describes an approved technical-assistance project's rationale, expected results, activities, costs, financing, and implementation arrangements. |
+| [Technical Feasibility](./technical-feasibility.md) | Technical feasibility concerns whether proposed measures can be implemented using available skills, equipment and materials under the relevant local conditions |
+| [temporality](./temporality.md) | Temporality concerns the ways events, experiences and social processes are situated and organized in time |
+| [Terms of Employment](./terms-of-employment.md) | Terms of employment are the conditions governing a work relationship, including pay, benefits, working hours, overtime, leave and other entitlements and obligations. They should be communicated clearly and assessed against applicable law, collective agreements and institutional requirements. |
+| [terms of reference](./terms-of-reference.md) | Terms of reference define the purpose, scope, responsibilities, required work and expected deliverables of an assignment or body. In assessment work they should make the questions, methods, expertise and reporting expectations clear enough to guide and review the work. |
+| [theory of change](./theory-of-change.md) | A theory of change explains how and why an intervention is expected to contribute to particular results in its context, including causal pathways, assumptions and supporting evidence. It provides a basis for design, testing and revision as experience develops. |
+| [Trade routes monuments and remains](./trade-routes-monuments-and-remains.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Trafficking in persons](./trafficking-in-persons.md) | Trafficking in persons involves acts such as recruitment, transfer or receipt of people for exploitation through coercion, deception, abuse of vulnerability or other prohibited means. For children, the prohibited means need not be demonstrated. Trafficking can occur within a country and differs from migrant smuggling, whose defining conduct concerns facilitated unlawful cross-border entry for material benefit. |
+| [Transboundary Effects/Impacts](./transboundary-effects-impacts.md) | Impacts that extend to multiple countries, beyond the host country of the project, but are not global in nature. |
+| [transnationalism](./transnationalism.md) | Transnationalism concerns social relationships and practices connecting people and institutions across national borders. Migration analysis examines how those continuing connections shape livelihoods, identities and participation in more than one place. |
+| [trend lines](./trend-lines.md) | Trend lines are visual or narrative representations of how selected conditions or indicators change over time |
+| [triangulation](./triangulation.md) | Triangulation is the deliberate comparison of evidence from different sources, methods or perspectives to strengthen interpretation and examine uncertainty |
+| [UN Agency](./un-agency.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [Universal access](./universal-access.md) | Recorded World Bank source wording; expand the source passage for its full text and locator. |
+| [venn diagram](./venn-diagram.md) | A Venn diagram uses overlapping or related shapes to represent relationships among sets, actors or interests |
+| [voluntary land transactions](./land-transactions_voluntary.md) | market transactions in which the seller is not obliged to sell and the buyer cannot resort to expropriation or other compulsory procedures if negotiations fail. |
+| [vulnerability](./vulnerability.md) | Vulnerability is a context-dependent condition in which people face greater exposure to harm, fewer resources or opportunities to respond, or both. Analysis examines changing circumstances, discrimination and barriers to participation and remedy, and identifies differentiated support without assuming that every member of a named group has the same needs. |
+| [Worker](./worker.md) | Refers to employees of the client, as well as to certain types of non-employee workers. |
+| [Workers' Organizations](./workers-organizations.md) | Workers’ organizations are associations through which workers collectively represent and defend their interests in working conditions and employment. Assessment considers workers’ freedom to organize, choose representatives and act without interference or retaliation, under the applicable labor framework. |
+| [Working Conditions](./working-conditions.md) | Working conditions are the physical and organizational circumstances in which work takes place and the way workers are treated. They include safety, health, facilities, hours and workplace practices, as well as dignity, nondiscrimination and protection from harassment; employment terms provide a related contractual dimension. |
+
+## Earlier entries retained in this collection
+
+- [activity calendar](./activity-calendar.md)
+- [archaeological sites](./archaeological-sites.md)
+- [charrette](./charrette.md)
+- [communication mapping](./communication-mapping.md)
+- [development intervention](./development-intervention.md)
+- [development studies](./development-studies.md)
+- [focus group](./focus-group.md)
+- [hotspot_migration](./hotspot_migration.md)
+- [international jurisprudence](./international-jurisprudence.md)
+- [international law_private](./international-law_private.md)
+- [international law_public](./international-law_public.md)
+- [interview](./interview.md)
+- [law_supranational](./law_supranational.md)
+- [multilateral development bank](./multilateral-development-bank.md)
+- [participant observation](./participant-observation.md)
+- [participatory appraisal](./participatory-appraisal.md)
+- [participatory approaches](./participatory-approaches.md)
+- [participatory resource mapping](./participatory-resource-mapping.md)
+- [problem opportunity threat mapping](./problem-opportunity-threat-mapping.md)
+- [problem ranking](./problem-ranking.md)
+- [project finance advisory services](./project-finance-advisory-services.md)
+- [project related corporate loans](./project-related-corporate-loans.md)
+- [rapid rural appraisal](./rapid-rural-appraisal.md)
+- [regulatory audit](./regulatory-audit.md)
+- [resident feedback panel](./resident-feedback-panel.md)
+- [risk mitigation](./risk-mitigation.md)
+- [search conference](./search-conference.md)
+- [seasonal maps](./seasonal-maps.md)
+- [semantics](./semantics.md)
+- [semiotics](./semiotics.md)
+- [social development theory](./social-development-theory.md)
+- [social performance](./social-performance.md)
+- [syntactics](./syntactics.md)
+- [visioning](./visioning.md)
+- [well being ranking](./well-being-ranking.md)

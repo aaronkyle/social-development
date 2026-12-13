@@ -13,5 +13,3 @@
 * [India: Power Grid Corporation of India Limited Agency-Level Use of Country Safeguard Systems](https://www.adb.org/sites/default/files/institutional-document/231666/powergrid-agency-level-use-css-r3-17.pdf)
 * [Team Spirit leads to Innovation and Innovation leads to Growth](http://powergridindia.com/sites/default/files/POWERGRID_AR_2016_17.pdf)
 * [Report on the Equivalence and Acceptability Assessments for the Power Grid Corporation of India, Ltd.: Consultation Draft](https://www.adb.org/sites/default/files/institutional-document/189673/assessments-powergrid-ind-app-3-draft-20160805.pdf)
-
-

@@ -8,9 +8,9 @@ Theis discussion evaluates key IFC policy provisions on consultation and disclos
 
 IFC’s Policy on Social & Environmental Sustainability highlights the need for Community Engagement and Broad Community Support. Specifically, it states that “IFC is committed to working with the private sector to put into practice processes of community engagement that ensure the free, prior, and informed consultation of the affected communities….leading to broad community support for the project within the affected communities…” Broad community support, in IFC’s definition “is a collection of expressions by the affected communities, through individuals or their recognised representatives, in support of the project.”
 
-To ensure appropriate management of project social and environmental risks, IFC requires disclosure of information that is adequate to ensure that the public and other stakeholders are aware of critical information. IFC also promotes transparency of revenue payments from extractive industry projects to host governments. Accordingly, IFC requires that: (i) for significant new extractive industries projects, clients publicly disclose their material project payments to the host government (such as royalties, taxes, and profit sharing), and the relevant terms of key agreements that are of public concern; and (ii) in addition, such projects should publicly disclose their material payments from those projects to the host government(s). Where the balance of benefits and risks is not acceptable, IFC will not lend its support. The policy also promotes transparency of revenue payments from extractive industry projects to host governments. Specific requirements for extractive industries projects are public disclosure of material project payments to the host government (such as royalties, taxes, and profit sharing) and the relevant terms of key agreements that are of public concern such as host government agreements (HGAs) and intergovernmental agreements (IGAs). Finally, where a project in the extractive industries relies to a considerable extent on third party activities—including government agencies, a principal contractor or supplier with whom the project has a substantial involvement, or an operator of an associated facility—IFC also seeks to ensure project outcomes that are consistent with the Performance Standards. 
+To ensure appropriate management of project social and environmental risks, IFC requires disclosure of information that is adequate to ensure that the public and other stakeholders are aware of critical information. IFC also promotes transparency of revenue payments from extractive industry projects to host governments. Accordingly, IFC requires that: (i) for significant new extractive industries projects, clients publicly disclose their material project payments to the host government (such as royalties, taxes, and profit sharing), and the relevant terms of key agreements that are of public concern; and (ii) in addition, such projects should publicly disclose their material payments from those projects to the host government(s). Where the balance of benefits and risks is not acceptable, IFC will not lend its support. The policy also promotes transparency of revenue payments from extractive industry projects to host governments. Specific requirements for extractive industries projects are public disclosure of material project payments to the host government (such as royalties, taxes, and profit sharing) and the relevant terms of key agreements that are of public concern such as host government agreements (HGAs) and intergovernmental agreements (IGAs). Finally, where a project in the extractive industries relies to a considerable extent on third party activities—including government agencies, a principal contractor or supplier with whom the project has a substantial involvement, or an operator of an associated facility—IFC also seeks to ensure project outcomes that are consistent with the Performance Standards.
 
-### IFC Performance Standards on Social and Environmental Sustainability 
+### IFC Performance Standards on Social and Environmental Sustainability
 
 The IFC Performance Standards on Social and Environmental Sustainability define clients' roles and responsibilities for project management—including requirements for information disclosure.
 
@@ -23,13 +23,10 @@ There are a total of eight Performance Standards, six of which contain specific 
 * PS 7:	Indigenous Peoples
 * PS 8:	Cultural Heritage
 
-<!--
-See Annex 1 for details of consultation and disclosure requirements for each of these six Performance Standards. 
--->
 
 To summarize briefly:
 
-Performance Standard 1 establishes the importance of effective community engagement through disclosure of project-related information and consultation with local communities on matters that directly affect them. Community engagement is defined as “an on-going process involving the client’s disclosure of information… free of external manipulation, interference, or coercion, and intimidation, and conducted on the basis of timely, relevant, understandable and accessible information”. 
+Performance Standard 1 establishes the importance of effective community engagement through disclosure of project-related information and consultation with local communities on matters that directly affect them. Community engagement is defined as “an on-going process involving the client’s disclosure of information… free of external manipulation, interference, or coercion, and intimidation, and conducted on the basis of timely, relevant, understandable and accessible information”.
 
 IFC articulates three general topics within the framework of community engagement: 1) Disclosure, 2) Consultation and 3) Grievance Mechanisms.
 
@@ -61,12 +58,12 @@ Performance Standard 8 states that where a project may affect cultural heritage,
 
 ### IFC Environmental and Social Review Process
 
-As part of IFC commitment to socially and environmentally sustainable development, the Environmental and Social Review Procedures1 (ESRP) [2009, version 4] establish and support evaluation of the sustainability of client projects, as well as their conformance with the Performance Standards and the Extractive Industries Review (EIR). 
+As part of IFC commitment to socially and environmentally sustainable development, the Environmental and Social Review Procedures1 (ESRP) [2009, version 4] establish and support evaluation of the sustainability of client projects, as well as their conformance with the Performance Standards and the Extractive Industries Review (EIR).
 
 Included within the ESRP is IFC’s explanation of the terms “Free Prior and Informed Consultation (FPIC)”2 and “Broad Community Support (BCS)”3 as part of the requirements for community consultation under the Performance Standards and the Extractive Industries Review. The ESRP also details which projects require FPIC and BCS and the methodology used by IFC to determine client fulfilment of these requirements.
 
-### IFC Policy on Disclosure of Information 
+### IFC Policy on Disclosure of Information
 
-The 2006 IFC Policy on Disclosure of Information4 is a 13-page document outlining the scope of materials that IFC makes publicly available—either on a routine basis or upon request. This disclosure policy is intended to reflect IFC’s commitment to transparent business practices in-line with the Policy on Social and Environmental Sustainability and the Performance Standards.
+The 2006 IFC Policy on Disclosure of Information4 is a 13-page document outlining the scope of materials that IFC makes publically available—either on a routine basis or upon request. This disclosure policy is intended to reflect IFC’s commitment to transparent business practices in-line with the Policy on Social and Environmental Sustainability and the Performance Standards.
 
-In accordance with the prescripts of IFC’s Performance Standards, the disclosure policy requires that IFC clients self-disclose information to project-affected parties about all types of adverse environmental and social impacts that could potentially result from the project, as well as the client’s plan to mitigate or eliminate these impacts. 
+In accordance with the prescripts of IFC’s Performance Standards, the disclosure policy requires that IFC clients self-disclose information to project-affected parties about all types of adverse environmental and social impacts that could potentially result from the project, as well as the client’s plan to mitigate or eliminate these impacts.

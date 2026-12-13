@@ -1,3 +1,6 @@
+***
+---
+
 ## National Legal Frameworks Governing Land Acquisition, Resettlement & Economic Displacement
 
 **Binding Legislation:**
@@ -16,11 +19,10 @@
 
 * [National Resettlement and Rehabilitation Policy of 2007](http://dolr.nic.in/dolr/downloads/pdfs/NRRP2007.pdf) (NRRP) | [राष्ट्रीय पुनर्वास और पुनर्स्थापन नीति, 2007](http://dolr.nic.in/dolr/downloads/pdfs/NRRP2007_Hindi.pdf)
 * [Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement (Amendment) Ordinance, 2014](http://dolr.nic.in/dolr/downloads/pdfs/RFCTLARR%20Act%20%28Amendment%29%20Ordinance,%202014.pdf) | LARR (Amendment) Ordinance 2014] | भूमि अर्जन, पुनर्वासन और पुनव्यर्वस्थापन में उचित प्रतिकर और पारदर्शिता अधिकार अधिनियम (संशोधन) अध्यादेश, 2014
-* [Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act (Amendment) Ordinance, 2015](http://dolr.nic.in/dolr/downloads/pdfs/RFCTLARR%20Act%20%28Amendment%29%20Ordinance,%202015.pdf) | भूमि अर्जन, पुनर्वासन और पुनव्यर्वस्थापन में उचित प्रतिकर और पारदर्शिता अधिकार अधिनियम (संशोधन) अध्यादेश, 2015  
+* [Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act (Amendment) Ordinance, 2015](http://dolr.nic.in/dolr/downloads/pdfs/RFCTLARR%20Act%20%28Amendment%29%20Ordinance,%202015.pdf) | भूमि अर्जन, पुनर्वासन और पुनव्यर्वस्थापन में उचित प्रतिकर और पारदर्शिता अधिकार अधिनियम (संशोधन) अध्यादेश, 2015
 * [Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act (Amendment) Second Ordinance, 2015](http://dolr.nic.in/dolr/downloads/pdfs/RFCTLARR%20Act%20%28Amendment%29%20Second%20Ordinance,%202015.pdf) | भूमि अर्जन, पुनर्वासन और पुनव्यर्वस्थापन में उचित प्रतिकर और पारदर्शिता अधिकार अधिनियम (संशोधन) द्वितीय अध्यादेश, 2015
 * [Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement (Amendment) Bill, 2015](http://dolr.nic.in/dolr/downloads/pdfs/RFCTLARR%20Act%20%28Amendment%29%20Bill,%202015%20as%20passed%20in%20Lok%20Sabha%20%28English%29.pdf) | LARR (Amendment) Bill 2015 | [भूमि अर्जन, पुनर्वासन और पुनव्यर्वस्थापन में उचित प्रतिकर और पारदर्शिता अधिकार अधिनियम (संशोधन) विधेयक, 2015](http://dolr.nic.in/hindidolr/dolr/downloads/pdfs/RFCTLARR%20Act%20%28Amendment%29%20Bill,%202015%20as%20passed%20in%20Lok%20Sabha%20%28Hindi%29.pdf)
 * [Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act (Amendment) Second Bill, 2015](http://dolr.nic.in/dolr/downloads/pdfs/RFCTLARR%20Act%20%28Second%20Amendment%29%20Bill,%202015%20as%20introduced%20in%20Lok%20Sabha%20%28English%29.pdf) | [भूमि अर्जन, पुनर्वासन और पुनव्यर्वस्थापन में उचित प्रतिकर और पारदर्शिता अधिकार अधिनियम (संशोधन) द्वितीय विधेयक, 2015](http://dolr.nic.in/hindidolr/dolr/downloads/pdfs/RFCTLARR%20Act%20%28Second%20Amendment%29%20Bill,%202015%20as%20introduced%20in%20Lok%20Sabha%20%28Hindi%29.pdf)
-
 
 
 **Additional Legislation Relevant for Compensation [in cases of economic displacement]:**
@@ -38,7 +40,7 @@ The Land Acquisition Act, 1894, governed the process of land acquisition in Indi
 
 ### National Resettlement and Rehabilitation Policy of 2007 [NRRP 2007]
 
-The National Resettlement and Rehabilitation Policy, 2007, was an early attempt to reform the 1894 Land Acquisition Act. NRRP 2007 is a policy and as such it is not legally binding.  Although a Bill was introduced to Parliament in 2007 to make NRRP into a binding law (Act), this Bill never passed. NRRP is similar in most respect to the subsequent LARR 2013 (discussed below).  
+The National Resettlement and Rehabilitation Policy, 2007, was an early attempt to reform the 1894 Land Acquisition Act. NRRP 2007 is a policy and as such it is not legally binding.  Although a Bill was introduced to Parliament in 2007 to make NRRP into a binding law (Act), this Bill never passed. NRRP is similar in most respect to the subsequent LARR 2013 (discussed below).
 
 ### Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013 [LARR 2013]
 
@@ -55,7 +57,7 @@ The Land Acquisition, Resettlement and Rehabilitation Act, 2013m regulates the p
 <br/>
 On 29 December 2014, the Cabinet approved the DoLR proposal to amend LARR 2013 and to promulgate the Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement (Amendment) Ordinance, 2014. The LARR (Amendment) Ordinance, 2014 was promulgated on 31 December 2014.
 <br/>
-The Cabinet also approved the proposal of the Department to introduce a replacement bill in the Parliament to replace the Ordinance [LARR (Amendment) Bill, 2015].  
+The Cabinet also approved the proposal of the Department to introduce a replacement bill in the Parliament to replace the Ordinance [LARR (Amendment) Bill, 2015].
 </td>
 </tr>
 <tr>

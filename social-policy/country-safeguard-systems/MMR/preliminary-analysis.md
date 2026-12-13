@@ -1,3 +1,19 @@
+# Myanmar: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Myanmar’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover involuntary resettlement, indigenous peoples, environment.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/MMR/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Myanmar: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -46,5 +62,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Myanmar: Involuntary Resettlement Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/myanmar/involuntary-resettlement/myanmar-involuntary-resettlement`
 - Myanmar: Indigenous Peoples Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/myanmar/indigenous-peoples/myanmar-indigenous-peoples-equivalence`
 - Myanmar: Environment Equivalence Assessment: `https://countrysafeguardsystems.net/developing-member-countries/myanmar/environment/myanmar-environment-equivalence-assessment`
+
+</details>
 
 </details>

@@ -3,8 +3,27 @@ title: international financial institution
 date: 2005-10-17 23:21
 category: terminology
 slug: ifi
-summary: financial institutions that have been established (or chartered) by more than one country
+summary: "International financial institutions are institutions established by participating states to provide finance, financial cooperation or related development support across national boundaries"
 ---
+
+# International financial institutions
+
+## Definition
+
+International financial institutions are institutions established by participating states to provide finance, financial cooperation or related development support across national boundaries; their mandates, membership, financing instruments and policy responsibilities vary.
+
+## Sources
+
+<span id="citation-2"></span>Center for Global Development. n.d. “[International Financial Institutions](http://www.cgdev.org/topics/ifi).”
+
+<span id="citation-3"></span>Global Greengrants Fund. n.d. “[International Financial Institutions](http://www.greengrants.org/our-community/thematic-advisory-boards/ifi-advisory-board/).”
+
+<span id="citation-1"></span>Wikipedia contributors. n.d. “[International Financial Institutions](http://en.wikipedia.org/wiki/International_financial_institutions).” *Wikipedia*.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/international-financial-institutions.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 tags: info, faq
@@ -34,3 +53,5 @@ Many IFIs are multilateral development banks (MDBs)[^1], and as such are major s
 [^1]: Wikipedia. ["International Financial Institutions"](http://en.wikipedia.org/wiki/International_financial_institutions)
 [^2]: Center for Global Development. ["International Financial Institutions"](http://www.cgdev.org/topics/ifi)
 [^3]: Global Greengrants Find. ["International Financial Institutions"](http://www.greengrants.org/our-community/thematic-advisory-boards/ifi-advisory-board/)
+
+</details>

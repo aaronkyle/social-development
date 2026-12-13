@@ -1,32 +1,44 @@
-# the importance of proactive planning for measuring project performance
+# Planning for social performance
 
-Unless a project has defined in advance how it wishes to evaluate social performance, little can be done&mdash;at least, not without a ton of added legwork.
+Social performance is easier to manage when project design, budgets, responsibilities and evidence requirements develop together. Early planning gives the assessment team an opportunity to influence location, access, workforce arrangements, land requirements and service provision while alternatives remain feasible.
 
-Pro-active planning begins with project design, when explicit consideration of the project’s physical and social footprint is used to formulate integrated social and economic interventions to account for potential social and economic impacts and local and regional consequences.
+The starting questions are practical: who may experience change, what outcome is sought, which choices affect it, and what would demonstrate that the agreed measures work? Record the assumptions and constraints alongside the proposed response. Revisit them as feasibility studies, consultation and baseline research produce better evidence.
 
-At the outset, a project should ask and answer the following questions:
+## Connect assessment to design decisions
 
-* What are the opportunities to include social considerations in project design and planning?
-* What trade-offs exist between project-defined optimal design and “socially optimal” design?
-* How will the project benefit from proactive management of social considerations?
+Prepare a decision schedule covering site selection, route alignment, land acquisition, contractor mobilisation, recruitment, construction and closure. Identify the social evidence required before each decision and the person authorised to act on it. Prioritise research that could change a consequential choice.
 
-Project social development design and budget decisions are made throughout the project cycle and must change in response to the outcomes of formal [environmental and social impact assessments (ESIA)](#) and resulting management plans. At the time of initial project planning, a project has the option to begin planning for its real or expected benefits in short- and long-term horizons. 
+Compare technically feasible options using their environmental, social and financial implications. Include lifecycle costs, implementation capacity, effects on different groups and uncertainty about mitigation. A lower initial construction cost may involve recurring access, compensation or service costs that deserve explicit consideration in the financial model.
 
+Consultation findings should reach engineering, procurement, health and safety, workforce and financial planning teams. Record whether a suggestion was incorporated and explain the decision to affected stakeholders. IFC's 2007 handbook provides practical guidance on this integration during feasibility and project planning. [*Stakeholder Engagement*, pages 119–125](https://www.ifc.org/content/dam/ifc/doc/mgrt/parttwo-feasibilitystudies.pdf).
 
-## Designing Baseline Studies for Optimal Project Social and Environmental Performance
+Where recruitment may attract population movement, examine logistics bases, hiring arrangements, accommodation and service capacity early. IFC's project-induced in-migration handbook discusses how these decisions influence settlement patterns and management options. [*Projects and People*, 2009, part four](https://www.ifc.org/content/dam/ifc/doc/2010/handbook-addressing-project-induced-in-migration.pdf).
 
-### setting project performance targets
+## Specify the intended result
 
-<!--
-[Here's a record of over 175 tools for social performance evaluation.](http://trasi.foundationcenter.org/browse.php) Some are clearly more relevant than others (and I deleted out already those that were wildly off topic).  
--->
+A short results chain helps articulate how resources and activities are expected to produce outputs and improve outcomes. Identify the assumptions connecting each step, including market demand, access to services and the capacity of implementing partners. Gertler and colleagues describe this approach in [*Impact Evaluation in Practice*, chapter 2](https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice).
 
+For example, a livelihood programme might fund training, deliver courses and support access to employment. Course completion measures delivery. Sustained employment and earnings measure subsequent outcomes. Record the period over which each is expected and the conditions needed for participants to benefit.
 
-### Designing Baseline Field Surveys
+For each priority outcome, specify:
 
-It is critical to design surveys to withstand scrutiny across disciplines.
+- The population and unit of analysis, including any groups requiring separate reporting.
+- The indicator, definition, denominator, reference period and data source.
+- The baseline, applicable benchmark, agreed target and reporting date.
+- The responsible organisation, budget, implementation dependencies and review trigger.
 
-Regrettably, a survey of publicly-available tools for social performance evaluation suggests that there really is no 'standard approach' to social performance evaluation. <!--Nor should there be, really -->
+Keep legal and financing requirements identifiable in the commitment register. Programme targets should be reviewed against those requirements, the evidence and the intended result. Agree how proposed changes to commitments will be assessed, authorised and communicated.
 
+## Design the evidence before implementation
 
-Not finding what I was looking for on the web concerning socio-economic survey design, I started writing about it [here](https://github.com/aaronkyle/social-development/tree/master/context/thematic-issues/social-impact-assessment/baseline-studies).
+Choose an evaluation approach proportionate to the decision. Routine monitoring can establish whether activities occurred, participants received support and outcomes changed. Estimating the project's causal contribution requires an explicit comparison strategy and defensible assumptions; a change between baseline and follow-up can also reflect other influences. [Gertler and colleagues, chapter 3](https://thedocs.worldbank.org/en/doc/300711529868962964-0160022017/original/2pmMarch8ImpactEvaluationinPractice.pdf).
+
+Collect essential pre-intervention measures in time. Plan consistent follow-up definitions, seasonality, participant tracking, attrition checks and appropriate data protection. Record major contextual changes and delivery differences so findings can inform management. The [baseline guide](../baseline-surveys/README.md) and [sampling and quantitative analysis](../baseline-surveys/sampling-and-quantitative-analysis.md) explain these choices in greater detail.
+
+## Fund implementation and learning
+
+Include staffing, contractor obligations, surveys, grievance handling, corrective action and monitoring in the implementation budget. Confirm who will operate and finance shared services over time. Where government or community organisations are partners, agree responsibilities and assess their capacity with them.
+
+Set review points around material project changes and emerging evidence. A review should compare commitments, delivery, outcomes and unresolved concerns, then assign any corrective action. Retain the earlier plan and the reason for revision so that improvements in performance can be assessed consistently.
+
+See the [social risk methodology](./social-risk-mitigation-ifi.md), [impact analysis](./methods_impact-analysis.md), [dataset curation](https://applied-anthro.com/thematic-issues/baseline-surveys/dataset-curation.html) and [methods references](./references.md).

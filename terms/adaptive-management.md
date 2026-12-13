@@ -4,8 +4,25 @@ date:
 category:
 tags:
 slug: adaptive-management
-summary:
+summary: "Recorded World Bank source wording; expand the source passage for its full text and locator."
 ---
+
+# Adaptive management
+
+## Definition
+
+Adaptive management refers to the practice in which the implementation of mitigation and management measures are responsive to changing conditions and the results of project monitoring.
+
+*Source definition; read with the cited edition and scope.*
+
+## Sources
+
+<span id="citation-wb-capture-0e1d08f1301589e5"></span>World Bank. 2018. “[Acronyms, Abbreviations and Glossary](https://pubdocs.worldbank.org/en/231081530284053156/ESFGuidanceNotesForBorrowersAcronymsAbbreviationsGlossary2018.pdf).” *Environmental and Social Framework: Guidance Notes for Borrowers*. June. Washington, DC: World Bank.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/adaptive-management.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 Adaptive management refers to the practice in which the implementation of mitigation and management
 measures are responsive to changing conditions and the results of project monitoring.
@@ -15,3 +32,5 @@ measures are responsive to changing conditions and the results of project monito
 
 
 World Bank. 2018. "Acronyms, abbreviations and glossary," _[Environmental and Social Framework Resources](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources)_ Washington D.C.: World Bank.
+
+</details>

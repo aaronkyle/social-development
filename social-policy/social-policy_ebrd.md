@@ -7,157 +7,114 @@ slug: social-policy-ebrd
 status: draft
 ---
 
-<!-- summary: -->
 # European Bank for Reconstruction and Development
 
+<div>The 2024 policy is the current starting point; earlier editions remain relevant under the Bank's transition provisions and the governing project agreements.</div>
 
-<div class="warning" label="Note">This is discussion remains fragmented--mostly reflecting sources for Internet that I haven't yet synthesized. I currently have no schedule for updating. Retaining for archival purposes.</div>
+The European Bank for Reconstruction and Development (EBRD) places environmental and social policy within its mandate to support transition towards market-oriented economies and private and entrepreneurial initiative. The [Agreement Establishing the Bank](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/institutional-documents/basic-documents-of-the-ebrd-july-2025-english.pdf), Article 1, connects that purpose to commitment to multiparty democracy, pluralism and market economics. **Article 2.1(vii)** expressly requires the promotion of environmentally sound and sustainable development across the Bank's activities. Environmental and social considerations therefore have an institutional basis in the founding agreement, rather than arising only from individual project assessments.
 
-<!--
-http://www.ebrd.com/who-we-are/our-values/environmental-and-social-sustainability.html
+The current **Environmental and Social Policy (ESP)** was issued in October 2024 and became effective on **1 January 2025**. It sets out the Bank's responsibilities and ten **Environmental and Social Requirements (ESRs)** for clients. Earlier policies called these **Performance Requirements (PRs)**. The [current policy](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf) should be read with the separate information and accountability instruments and the edition applicable to the project.
 
+The EBRD's social policy is wider than a list of mitigation standards. It includes the social implications of economic transition, labor and inclusion, the effects of restructuring and investment, and the relationship between clients, workers and affected communities. The development objectives of an investment and the requirements for managing its harms remain distinct questions.
 
-The EBRD is committed to promoting environmentally and socially sound and sustainable development in the full range of our activities here at the Bank.
+## Founding mandate and operational authority
 
-We seek to ensure that the projects we finance are socially and environmentally sustainable, respect the rights of affected workers and communities and are designed and operated in compliance with applicable regulatory requirements and good international practices.
+The Bank's Agreement entered into force in March 1991. Its geographic scope has subsequently expanded through amendments to Article 1; the [July 2025 Basic Documents](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/institutional-documents/basic-documents-of-the-ebrd-july-2025-english.pdf) record those changes. The older local 2013 edition and contemporary political-mandate papers remain useful historical sources, but their geographic descriptions should not be substituted for the amended Agreement.
 
-ESIA Listings
+The Agreement allocates authority among the Governors, Directors and President. The [corporate governance account](https://www.ebrd.com/home/who-we-are/our-organisation/ebrd-governance-leadership/corporate-governance.html) explains the Governors' retained powers and delegation to the Directors. Article 13 establishes operating principles, including sound banking and the requirement that the Bank complement financing available on reasonable terms. Investment decisions consequently bring together transition objectives, additionality, financial judgment and environmental and social requirements. The ESP establishes how the environmental and social part of that institutional responsibility is exercised.
 
-Full versions of the environmental and social impact assessment (ESIA) documents for our projects can be found using our ESIA listings, or by contacting the local EBRD office in each country. Full details of the local office relevant to each project are also found in the ESIA listings.
+The policy applies to the Bank's financing activities and the clients and projects within its defined scope. Private-sector orientation does not mean that every operation is a single private factory: financing includes public infrastructure, intermediaries and corporate investments. Appraisal must identify the financed activity, the client's responsibilities, the use of proceeds and the ability to influence associated risks. [ESP, scope and integration of environmental and social considerations](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf#page=8)
 
-For the benefit of local stakeholders, the client makes the environmental and social impact assessments available near the project site in the local language. Clients are also obligated to provide at least an executive summary in English.
+## From environmental policy to an integrated social framework
 
-For further information, read the Bank’s Public Information Policy.
+The EBRD adopted its first environmental policy in **1991**. The publisher's archive identifies a **1992 publication**, and the local collection retains that early policy and associated procedures. The date of an archived file is not necessarily the date of policy adoption. Subsequent policy and procedural editions should likewise be distinguished.
 
-Project Complaint Mechanism
+<div role="region">
+<table><caption>Environmental and social policy epochs</caption><thead><tr><th scope="col">Period</th><th scope="col">Source</th><th scope="col">Development of the framework</th></tr></thead><tbody>
+<tr><td>1991 / 1992</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-1992/ESP-1992-English.pdf">Early Environmental Policy — archived 1992 publication</a></td><td>Establishes environmental appraisal, management and monitoring within the transition mandate. Later policy forewords identify the original adoption as 1991.</td></tr>
+<tr><td>1996</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-1996/ESP-1996-English.pdf">Environmental Policy</a></td><td>Develops environmental appraisal, standards, consultation and the Bank's role in institutional capacity and reform.</td></tr>
+<tr><td>2003</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2003/ESP-2003-English.pdf">Environmental Policy</a></td><td>Uses a broad understanding of environment encompassing social issues, including worker protection, cultural property, displacement and Indigenous Peoples.</td></tr>
+<tr><td>2008</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2008/ESP-2008-eng.pdf">Environmental and Social Policy</a></td><td>Approved 12 May; effective 12 November 2008. Introduces the integrated policy and ten PRs, specifying both Bank and client responsibilities.</td></tr>
+<tr><td>2010</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2010/ESP-2010-English.pdf">Environmental and Social Procedures</a></td><td>Describes operational appraisal and monitoring under that period's framework. It is a procedural edition, not a separate replacement policy.</td></tr>
+<tr><td>2014</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2014/ESP-2014-English.pdf">Environmental and Social Policy</a></td><td>Approved 7 May; applicable to projects initiated after 7 November 2014. Revises the integrated policy and PRs while retaining their ten-part structure.</td></tr>
+<tr><td>2019 → 2020</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2019/ESP-2019-English.pdf">Environmental and Social Policy</a></td><td>Approved 25 April 2019; applies to projects initiated after 1 January 2020. Clarifies risk management and social commitments within the continuing PR architecture.</td></tr>
+<tr><td>2024 → 2025</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf">Environmental and Social Policy</a></td><td>Effective 1 January 2025. Replaces the 2019 framework for new operations within its scope and uses the name Environmental and Social Requirements.</td></tr>
+</tbody></table></div>
 
-The Project Complaint Mechanism is EBRD’s new accountability tool, replacing the previous Independent Recourse Mechanism (IRM).
+The [official policy archive](https://www.ebrd.com/home/who-we-are/strategies-governance-compliance/ebrd-strategies-policies/strategies-policies-archive.html) and [2019 publication page](https://www.ebrd.com/home/news-and-events/publications/institutional-documents/environmental-and-social-policy-2019.html) provide access to these earlier editions. The retained local procedures from 1992, 1996, 2003, 2008 and 2010 help explain how the policy was implemented at different times; none should be relabeled as the current procedural instruction merely because its download still works.
 
-It assesses and reviews complaints about our projects. It gives local groups and individuals that may be directly and adversely affected by a project a means of raising complaints or grievances with us, independently from banking operations.
+The substantive history is not a progression from “environment only” to the first appearance of social concerns in 2008. The 2003 policy already treated environment broadly. The 2008 change made an integrated environmental and social framework and ten client requirements explicit, including labor, resettlement, Indigenous Peoples, cultural heritage and engagement. Later editions revise the coverage, processes and institutional commitments within that architecture. [2003 policy](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2003/ESP-2003-English.pdf); [2008 policy](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2008/ESP-2008-eng.pdf)
 
-Civil Society Engagement Unit
- 
-Formal and informal dialogue between the EBRD and non-governmental organisations/local communities is facilitated by the Civil Society Engagement Unit.
+## The current policy architecture
 
-Requests for Information
+The 2024 ESP specifies the EBRD's assessment, decision-making, monitoring and reporting functions. The ESRs identify what the client must do. Guidance notes assist interpretation and implementation; they do not have the same institutional function as the policy or the financing agreement. The [2024 policy publication page](https://www.ebrd.com/home/news-and-events/publications/institutional-documents/environmental-and-social-policy-2024.html) links the policy and the Bank's current ESR guidance.
 
-The Bank also has a procedure for handling requests for information under the Public Information Policy (PIP). If an information request is denied, the Procedure includes the possibility of an appeal to the Secretary General to review the request separately.
+<details id="ebrd-policy-architecture"><summary>Policy, requirements and related operational instruments</summary>
+<div role="region"><table><thead><tr><th scope="col">Instrument</th><th scope="col">Institutional function</th><th scope="col">Reference</th></tr></thead><tbody>
+<tr><td>Founding Agreement</td><td>Purpose, environmental mandate, powers and operating principles.</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/institutional-documents/basic-documents-of-the-ebrd-july-2025-english.pdf">Basic Documents, July 2025</a></td></tr>
+<tr><td>ESP</td><td>The Bank's commitments, appraisal, monitoring, institutional arrangements and transition rules.</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf">2024 policy</a></td></tr>
+<tr><td>ESRs 1–10</td><td>Client requirements, applied according to the project and the scope of each requirement.</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf#page=29">Requirements in the approved policy</a></td></tr>
+<tr><td>ESAP</td><td>Agreed actions to address identified gaps, with implementation arrangements reflected in the financing documentation.</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf#page=15">ESP: assessment and action planning</a></td></tr>
+<tr><td>AIP and Directive</td><td>Institutional disclosure obligations, exceptions and implementation arrangements.</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/access-to-information-policy/Access-to-Information-Policy-2024.pdf">Access to Information Policy</a>; <a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/access-to-information-policy/Directive-on-Access-to-Information-2024.pdf">Directive</a></td></tr>
+<tr><td>PAP</td><td>Independent project accountability, problem solving and review of the Bank's policy compliance.</td><td><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/ipam/ipam-annual-report/ipam-pap/Project-Accountability-Policy.pdf">2019 Project Accountability Policy</a></td></tr>
+<tr><td>Procurement rules</td><td>Purchasing and contracting arrangements for Bank-financed projects; related to implementation but separate from E&S standards.</td><td><a href="https://www.ebrd.com/home/work-with-us/project-procurement.html">Project procurement</a></td></tr>
+</tbody></table></div></details>
 
-Internal evaluation of environmental and social impact
+<details id="ebrd-esrs"><summary>The ten Environmental and Social Requirements</summary>
+<div role="region"><table><caption>Client requirements in the 2024 ESP</caption><thead><tr><th scope="col">Requirement</th><th scope="col">Subject</th><th scope="col">Social-policy relevance</th></tr></thead><tbody>
+<tr><td>ESR 1</td><td>Assessment and management of environmental and social risks and impacts</td><td>Management systems, assessment, organizational capacity and implementation.</td></tr>
+<tr><td>ESR 2</td><td>Labour and working conditions</td><td>Terms of employment, worker representation, labor protection and grievances.</td></tr>
+<tr><td>ESR 3</td><td>Resource efficiency and pollution prevention and control</td><td>Pollution, resource use, exposure pathways and associated impacts on people.</td></tr>
+<tr><td>ESR 4</td><td>Health, safety and security</td><td>Worker and community safety, security arrangements and project-related hazards.</td></tr>
+<tr><td>ESR 5</td><td>Land acquisition, restrictions on land use and involuntary resettlement</td><td>Physical and economic displacement, restrictions, compensation and livelihood restoration.</td></tr>
+<tr><td>ESR 6</td><td>Biodiversity conservation and sustainable management of living natural resources</td><td>Conservation and the relationship between ecosystems, natural resources and livelihoods.</td></tr>
+<tr><td>ESR 7</td><td>Indigenous Peoples</td><td>Culturally appropriate benefits, meaningful engagement and FPIC in specified circumstances.</td></tr>
+<tr><td>ESR 8</td><td>Cultural heritage</td><td>Material and intangible heritage, project impacts and consultation.</td></tr>
+<tr><td>ESR 9</td><td>Financial intermediaries</td><td>Intermediary systems and management of risks associated with financed activities.</td></tr>
+<tr><td>ESR 10</td><td>Stakeholder engagement</td><td>Disclosure, continuing engagement, inclusion and project grievances.</td></tr>
+</tbody></table></div><p><a href="https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf">Read the requirements and their scope in the policy</a>. ESR 9 concerns intermediaries; it should not be equated by number with the IDB's gender standard or another institution's climate standard.</p></details>
 
-Internally, EBRD operations are scrutinised by the Evaluation team who:
+## Appraisal, agreements and implementation
 
-* review project files
-* liaise with the Environment and Sustainability team
-* visit project facilities to draw lessons learned for the Bank
-* assess change against the Bank's environmental and social policy and * national and EU standards
-* evaluate policy and sector strategy implementation prior to review
+The Bank assesses risks in relation to the project's nature and scale, contextual conditions, the client's capacity and leverage, prior performance and stakeholder views. That appraisal determines which ESRs apply and the work needed before financing. **Categorization and risk assessment are related but distinct**: the policy retains A, B and C categories for direct investment and specific arrangements for intermediaries, while its risk assessment also informs the extent and frequency of appraisal and monitoring. [ESP, integration of environmental and social considerations](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf#page=12)
 
-Our key internal issues include:
+The client undertakes the required assessment and engagement, establishes a management system and implements the agreed measures. An **Environmental and Social Action Plan** records actions needed to address gaps. New facilities, existing operations, corporate finance and intermediated lending present different implementation problems. For general corporate finance, working capital or multi-site equity investments whose proceeds are not tied to specific assets, the policy addresses corporate management systems and measures, rather than assuming that the entire operation is one construction site. [ESP §§7.1–7.13; ESRs 1 and 9](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf#page=12)
 
-1. Human capital development
-1. Compensation and benefits
-1. The health and safety of our employees and contractors
-1. Security and emergency preparedness
-1. Diversity, including gender equality
-1. Energy efficiency of buildings
-1. Use of renewable energy
-1. Water consumption
-1. Green procurement of office consumables
-1. Paper consumption
-1. Waste management
-1. CO2 footprint of air and rail travel
+The Bank reviews that work, agrees conditions and monitors performance against the relevant requirements and financing commitments. An assessment or action plan is part of an ongoing obligation to manage risks; approval does not by itself demonstrate that impacts have been avoided or livelihoods restored. The Bank's [client due diligence account](https://www.ebrd.com/home/who-we-are/strategies-governance-compliance/ebrd-client-due-diligence.html) also places environmental and social appraisal alongside legal, integrity, financial and procurement review.
 
+**Transition provisions matter.** Projects receiving initial management approval before the 2024 policy entered into force remain subject to the policy in force at that initial approval. A project disclosed or financed in 2025 can therefore still be governed by an earlier ESP. Read the identified edition and its agreed actions before comparing a project with the newest policy text. [2024 ESP, sections VI–VII](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf#page=21)
 
----->
+## Social policy across the requirements
 
-## Policy
-<br />
+Labor conditions, community safety and livelihoods connect several requirements. ESR 2 addresses workers and their employment relationship; ESR 4 addresses health, safety and security; ESR 5 addresses displacement and loss of access to land and resources. ESR 1 links these findings to management capacity and action, while ESR 10 connects decisions to affected people's information and participation. Treating each standard as an isolated checklist can miss a shared causal pathway—for example, contractor labor influx affecting community safety and access to services. This is a reading across the requirements, rather than an additional standard. [ESRs 1, 2, 4, 5 and 10](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf)
 
-The EBRD is committed to promoting “environmentally sound and sustainable development” in the full range of its investment and technical cooperation activities. The Bank believes that environmental and social sustainability is a fundamental aspect of achieving outcomes consistent with its transition mandate and recognises that projects that foster environmental and social sustainability rank among the highest priorities of its activities.
+Gender-related and differentiated risks, human rights and protection against retaliation are addressed across the current framework. The 2024 text also develops treatment of gender-based violence and harassment and clarifies responsibilities for managing contextual risks and stakeholder concerns. These provisions should be located in their relevant requirements; the EBRD does not use the IDB's separate ESPS 9 architecture for gender equality. [ESP commitments; ESRs 1, 2, 4 and 10](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf)
 
-The EBRD's latest Environmental and Social Policy outlines how the Bank will address the environmental and social impacts of its projects by:
+Indigenous Peoples and cultural heritage have distinct requirements. **FPIC is not new to the EBRD's 2024 policy**: the 2008 PR 7 already recognized it in specified circumstances, and the 2014 and 2019 requirements continued to develop its application. The applicable text determines triggers, negotiation and documentation. Neither recognition of FPIC nor the similarity of headings establishes that the EBRD and IFC have identical requirements. [2008 PR 7](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2008/ESP-2008-eng.pdf#page=52); [2014 PR 7](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2014/ESP-2014-English.pdf#page=47); [2024 ESR 7](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf#page=83)
 
-* Defining the respective roles and responsibilities of both EBRD and its clients in designing, implementing and operating projects;
-* Setting a strategic goal to promote projects with high environmental and social benefits; and
-* Mainstreaming environmental and social sustainability considerations into all its activities.
+The EBRD framework's relationship with European Union environmental standards is another institutional feature. The policy and relevant ESRs specify the benchmarks to be met and the treatment of national requirements and substantive EU standards. This is more precise than saying that every item of EU law automatically applies in every country of operation. [2024 policy and ESR 3](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf)
 
-Along with the Bank's Public Information Policy and Project Complaint Mechanism, the ESP defines the Bank’s commitment to the principles of environmentally sound and sustainable development and good corporate citizenship.
+## Disclosure, grievances and independent accountability
 
-The Environmental and Social Policy is implemented by its Environment & Sustainability Department.
+The **2024 Access to Information Policy and Directive** came into effect on **1 January 2025**. The [policy](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/access-to-information-policy/Access-to-Information-Policy-2024.pdf) establishes the disclosure framework and exceptions; the [Directive](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/access-to-information-policy/Directive-on-Access-to-Information-2024.pdf) contains operational arrangements. Client engagement and disclosure under ESR 10 are separate, complementary duties. For Category A projects, the policy specifies environmental and social impact assessment disclosure periods before Board consideration—60 calendar days for private-sector projects and 120 for public-sector projects—subject to the stated policy provisions. [ESP disclosure requirements](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/environment---sustainability/environmental-and-social-policy-esp/esp-2024/EBRD-Environmental-and-Social-Policy-2024-high-res.pdf#page=18)
 
+Project grievances are addressed through client arrangements under the applicable requirements. Independent accountability is provided by **IPAM**, which operates under the [2019 Project Accountability Policy](https://www.ebrd.com/content/dam/ebrd_dxp/assets/pdfs/ipam/ipam-annual-report/ipam-pap/Project-Accountability-Policy.pdf). It succeeded the Project Complaint Mechanism when the new arrangements became effective in July 2020. IPAM supports problem solving and examines the Bank's compliance with its ESP and the project-specific provisions of its information policy. It is distinct from client grievance handling, integrity investigations and the institutional evaluation function.
 
-----
-
-[**Performance Requirements**](http://www.ebrd.com/who-we-are/our-values/environmental-and-social-policy/performance-requirements.html%20)
-
-EBRD-financed projects are expected to be designed and operated in compliance with good international practices relating to sustainable development. To help our clients and their projects achieve this, we have defined ten performance requirements covering the key areas of environmental and social issues and impacts.
-
-The performance requirements provide a solid base from which clients can improve the sustainability of their business operations.
-
-Where possible, projects should avoid adverse impacts on workers, communities, and the environment. If avoidance is not possible, negative impacts should be reduced, mitigated or compensate for, as appropriate.
-
-New facilities or business activities financed by us must be designed to meet the performance requirements from the outset.
-
-If a proposed business activity relates to existing facilities that do not meet the requirements at the time of Board approval, the client will be required to adopt and implement a satisfactory Environmental and Social Action Plan (ESAP).
-
-If we are to provide general corporate finance, working capital or equity financing for a multi-site company, the client will be required to develop and implement an ESAP at the corporate level (as opposed to the site-specific level).
-
-This must be both technically and financially feasible, and deliverable within an acceptable time frame.
-
-EBRD Performance Requirements (PRs):
-
-* PR 1: Assessment and Management of Environmental and Social Impacts and Issues
-* PR 2: Labour and Working Conditions
-* PR 3: Resource Efficiency and Pollution Prevention and Control
-* PR 4: Health and Safety
-* PR 5: Land Acquisition, Involuntary Resettlement and Economic Displacement
-* PR 6: Biodiversity Conservation and Sustainable Management of Living Natural Resources
-* PR 7: Indigenous Peoples
-* PR 8: Cultural Heritage
-* PR 9: Financial Intermediaries
-* PR 10: Information Disclosure and Stakeholder Engagement
-
-**Key Documents:**
-
-* 2014 [*Environmental and Social Policy*](http://www.ebrd.com/news/publications/policies/environmental-and-social-policy-esp.html) (ESP)
-    - 2010 [*Environmental and Social Procedures*](http://www.ebrd.com/downloads/about/sustainability/esprocs10.pdf)
-    - 2008 [*Environmental and Social Policy and Performance Requirements*](http://www.ebrd.com/downloads/research/policies/2008policy.pdf)
-    - 2003 [*Environmental Policy and Performance Requirements*](http://www.ebrd.com/downloads/about/policies/environmental_policy/2003-07-01,_Environmental_Policy-_English_publication.pdf)
-    - 1996 [*Environmental Policy and Performance Requirements*](http://www.ebrd.com/downloads/research/policies/2008policy.pdf)
-    - 1992 [*Environmental Policy and Performance Requirements*](http://www.ebrd.com/downloads/research/policies/2008policy.pdf)
-
-**Policy Consultation Framework**
-
-<!--
-When the EBRD decided to develop an Indigenous Peoples policy, it naturally followed IFC's lead—oriented as both institutions are to private-sector operations. In terms of both content and structure...
-
-EBRD’s mission is to aid in the “transition” to private sector economic development of the FSU and its eastern European allies. Since its founding in the early 1990s, it has closely modelled its social and environmental policies after those of the World Bank. After IFC separated its policies out from the World Bank a few years ago, the expectation was that EBRD’s new policies would follow closely, if not in lock-step, with those of IFC. To some degree, as point out above, this is indeed the case, but  there are nevertheless important exceptions, as also noted above.
+The [IPAM policy page](https://www.ebrd.com/home/what-we-do/projects/independent-project-accountability-mechanism/our-policies.html) identifies the governing policy and its review process. Consultation and review material should be read as proposals until a successor is approved and effective. Older references to the Independent Recourse Mechanism or the Project Complaint Mechanism describe earlier accountability arrangements and should not be presented as the current route.
 
 
-Two key differences between EBRD and IFC indigenous policies are that EBRD applies its polices to cover impacts both positive and negative, while IFC restricts its policy to adverse impacts only. The other key difference is that EBRD is the first IFI to call for FPIC application to its indigenous-affecting projects, albeit with the proviso that this should only occur in the case of three special circumstances. 
+<details id="ebrd-historical-research"><summary>Retained procedural and institutional research editions</summary>
+<p>These records preserve the earlier working collection. Filename dates identify supplied files where a scan does not establish a publication date; they do not establish policy adoption. Authenticated readers can use the retained-copy controls.</p>
+<ul>
+<li><span>Public Information Policy, May 2008</span></li>
+<li><span>Basic Documents, retained September 2013 edition</span></li>
+<li><span>Environmental procedures (retained 2003 file)</span></li>
+<li><span>Environmental procedures (retained 1996 file)</span></li>
+<li><span>Project Complaint Mechanism Rules, May 2014</span></li>
+<li><span>Early environmental procedures (retained scan)</span></li>
+<li><span>Environmental and Social Procedures, November 2008</span></li>
+<li><span>Political Aspects of the Mandate (historical paper)</span></li>
+<li><span>Political Aspects of the Mandate in Relation to Ethnic Minorities (historical paper)</span></li>
+</ul></details>
 
-Nevertheless, the introduction of FPIC in any manner to IFI indigenous policies is a significant development and even more so when it is estimated that the majority of EBRD projects affecting  indigenous communities will be covered by those at least one of those three special circumstances. 
-
-Counter-balancing this innovation is the observation of some sceptics that as EBRD only recognizes the existence of indigenous Peoples in one of its borrower countries, albeit a major one (Russia), the actual affect of these moves will be limited to a few projects, at most, per year.
-
--->
-
-EBRD’s *[Environmental and Social Policy](http://www.ebrd.com/downloads/research/policies/2008policy.pdf)* (ESP) closely resembles IFC’s integrated safeguard framework.
-
-EBRD names its policy prescripts as 'Performance Requirements'&mdash;terminology that is more compliance-oriented in tone than IFC's 'Performance Standards'.
-
-<!--
-
-EBRD policy makes a few notable structural changes and innovations.
-
-<!--
-
-[[EBRD Performance Requirement 7]]
-
--->
-
-
-## Implementation Resources
-
-*[EBRD Guidance Note on Indigenous Peoples (03 Dec 2010)](http://www.ebrd.com/downloads/research/guides/indp.pdf) [(alt link)](http://www.ebrd.com/pages/research/publications/guides/indp.shtml)
+The historical collection makes it possible to trace changing institutional commitments alongside increasingly explicit client requirements. For a particular investment, the useful starting points remain the governing policy edition, the Bank's appraisal, the client's plans, the financing commitments and evidence of implementation and remedy.

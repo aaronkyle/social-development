@@ -1,94 +1,91 @@
-# Steps for Developing a Migration Management Plan
+# Preparing an in-migration management plan
 
-### Objectives
+An in-migration management plan explains how project-related pressures will be prevented, reduced, and addressed. It connects evidence to decisions, assigns responsibilities, provides resources, and establishes how performance will be reviewed. Its value depends on whether the arrangements can operate through the project schedule and the institutions involved.
 
-The overarching goal is to successfully define and implement measures to manage in-migration and to avoid, prevent, and mitigate the direct and indirect adverse impacts associated with project-induced in-migration. Specific goals include:
+IFC's handbook identifies several complementary approaches: influencing project-related migration, managing settlement effects, enhancing benefits, and mitigating adverse impacts ([IFC, 2009](https://www.ifc.org/content/dam/ifc/doc/2010/handbook-addressing-project-induced-in-migration.pdf), Part 4). The planning approach developed below focuses on project decisions and accessible public services, with safeguards for established residents and newcomers.
 
-* Limiting the rate of population influx / minimising in-migration of speculative job seekers
-* Avoiding and/or mitigating adverse effects of project-induced in-migration on local populations (especially vulnerable groups)
-* Addressing adverse social dynamics brought about by in-migration
+## Set objectives around conditions and outcomes
 
-### Overview
+Objectives need to explain the harm to be prevented and the people or resources to be protected. Examples include avoiding speculative gate-based recruitment, maintaining reliable water access, preventing unsafe rental displacement, protecting customary resource access, and providing effective routes to remedy.
 
-Development of management approach for project-induced in-migration can occur in two phases:
+An unexplained target for the ratio of project workers to other arrivals is a poor substitute. Its denominator may change, categories may overlap, and an apparently favourable result may conceal exclusion or hardship. Use demographic indicators to understand demand and check assumptions. Judge the plan through the conditions it is intended to improve.
 
-1. strategy design
-2. implementation plan in cooperation with government stakeholders and civil society partners.
+Distinguish baseline shortages from additional project demand. The project may contribute to a problem without being its only cause. This distinction supports cost-sharing negotiations, but it should not delay urgent protective measures where foreseeable project effects are material.
 
-#### 1) Contextual & Baseline Data
+## Establish applicable requirements
 
-Preparation of the migration management strategy document relies on two principle data streams:</p>
+Identify the financing requirements, national and local rules, permits, and contractual commitments applicable to the particular investment. Guidance documents inform practice; they do not automatically create new legal obligations. IFC's Performance Standards and the World Bank's Environmental and Social Standards cover assessment, labor, community safety, land, biodiversity, Indigenous Peoples, heritage, and engagement within their respective scopes ([IFC, 2012](https://www.ifc.org/content/dam/ifc/doc/2010/2012-ifc-performance-standards-en.pdf); [World Bank, Environmental and Social Standards](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-standards)).
 
-* Situation Analysis: This analysis is the basis for understanding the likely pattern of development of the in-migration phenomenon and identifying its most significant potential environmental and social impacts, the timeframe in which the impact will develop and become tangible, and the likely effect of the impact on the Project. The situation analysis will inform management options and should lead to the development of a migration management strategy lone
+| Planning issue | IFC standards to examine | World Bank standards to examine |
+| --- | --- | --- |
+| Risk assessment, engagement, monitoring | PS1 | ESS1 and ESS10 |
+| Recruitment, employment, accommodation | PS2 | ESS2 |
+| Pollution, resource use, service pressures | PS3 and PS4 | ESS3 and ESS4 |
+| Community health, protection, security | PS4 | ESS4 |
+| Land acquisition and livelihood restrictions | PS5 | ESS5 |
+| Biodiversity and ecosystem services | PS6 | ESS6 |
+| Indigenous Peoples and cultural heritage | PS7 and PS8 | ESS7 and ESS8 |
 
-* Analysis of Project-Induced Influx on Comparable Projects: This is a review of other large-scale projects which have been developed in similar settings , including a description and analysis of the influx experienced by these projects. Strategy development will require social development team members to make multiple on-site consultation visits to gather key inputs and to prioritise strategy components in dialogue with Project management and staff.
+This is an issue crosswalk, not a finding that every listed standard applies or that the frameworks are equivalent. Indigenous Peoples' consent requirements depend on the circumstances specified in the applicable framework; general consultation is not a substitute where those requirements apply.
 
-#### 2) Migration Management Plan (MMP)
+## Use design to prevent avoidable pressure
 
-The Migration Management Plan details comprehensive and long-term approach to migration management. The results of the strategy document  will be refined, verified and detailed in close coordination with government and other local stakeholders and Project contractors.
+Preventive measures need to be considered while alternatives remain feasible. The following options are practice proposals to test against the assessment.
 
-Continued multi-partite consultations are essential for plan design as well as for revisions to this design during the process of implementation. Component and sub-component design for this plan will likely require a substantial investment in consulting hours and on-going on-site support.
+**Recruitment:** publish realistic vacancies, skill requirements, duration, and selection procedures. Provide accessible channels away from the construction gate, including options for people without digital access. Check whether recruitment intermediaries or subcontractors undermine the stated procedure.
 
-The following list is provided as a general indication of the types of issues the MMP will need to address. This list should not be considered either final or exhaustive.
+**Accommodation:** compare employer-provided housing, private rental, and commuting alternatives. Include the effect on existing tenants, water and waste systems, worker welfare, travel safety, and nearby trade. A remote camp can reduce some rental pressures while increasing transport and service demands elsewhere.
 
-1. Predicting In-Migration
-    - Labour and Workforce Management
-    - Site Access Routes
+**Access and logistics:** examine road alignment, public access, junctions, laydown areas, delivery times, and crossing points. Review whether security or access restrictions obstruct existing livelihoods. Prepare measures before access changes create a new settlement pattern.
 
-1. Village-level spatial planning
-    - Housing
-    - Infrastructure and Utilities
-    - Buffer zones
-    - Food Security
-    - Targeted Health Programming
+**Procurement:** assess whether large purchases can be supplied without undermining household food access or resource sustainability. Support transparent opportunities for local enterprises while verifying labor conditions, sourcing, and dependence on a short construction boom.
 
-1. Community development
-    - Community Health Management
-    - Development of Services
-    - Development of Markets
-    - Strengthening of Cultural Institutions
+**Phasing:** compare the peak workforce, service demand, and readiness of controls. A staged mobilisation may be a practical option where infrastructure cannot be made reliable in time. Establish the decision authority and alternatives in advance.
 
+## Put contractor obligations into the commercial relationship
 
-### Sample Table of Contents
+Contracts need specific requirements, costs, reporting, inspection rights, and remedies consistent with the procurement arrangements. A general promise to comply with the ESMP may leave important responsibilities unresolved.
 
-1. Project Description
-2. Legal Context
-3. Project Setting
-4. Analysis of Project-Induced Influx on Comparable Projects
-5. Stakeholder ID
-6. Risk/Impacts Analysis (predicted migration routes/patterns; env/social/health impacts)
-7. Status of Project-Induced In-migration
-8. Strategy and Objectives
-9. Component Description
-10. Project Implementation
-11. Budget
-12. Monitoring and Evaluation
+Useful provisions include approved recruitment procedures; workforce and accommodation forecasts; subcontractor coverage; transport arrangements; camp and rental inspections; worker and community grievance routes; protection measures; incident reporting; and demobilisation commitments. Define how the supervising engineer or other contract manager verifies implementation.
 
+Fair recruitment is part of this preventive approach. ILO guidance states that workers should not bear recruitment fees or related costs, directly or indirectly ([ILO, 2019](https://www.ilo.org/publications/general-principles-and-operational-guidelines-fair-recruitment-and)). In project application, ask how the client verifies broker charges, communicates terms, and remedies recruitment debt or misleading promises. A signed policy is weaker evidence than confidential worker interviews and reconciled recruitment records.
 
-### Success indicators
+Worker accommodation also requires ongoing management, including services, safety, grievance arrangements, and community relations ([IFC and EBRD, 2009](https://www.ifc.org/content/dam/ifc/doc/mgrt/workers-accomodation.pdf)). Inspect occupied accommodation rather than only approving designs. Avoid restrictions that turn camp management into unjustified control over workers' movement.
 
-Indicators of Success in Migrant Management Planning and Design:
+## Agree what government and the client will deliver
 
-* Clearly articulated roles, responsibilities and expectations of all parties.
-    - To avoid feelings of disappointment from arising between, all stakeholder parties need to have a clear understanding of their roles and responsibilities relative to the MMP and must endeavour to ensure that they are meet expectations and commitments. Establishing clear articulated roles and responsibilities for each party and reasonable expectation and commitments is one measure for successful planning outcomes.
+Public authorities retain responsibilities for public planning, services, land administration, and law enforcement. The client controls its operations, contracts, and commitments. Practitioners can help connect these responsibilities through an agreement that names authorised actors and practical deliverables.
 
-* Spirit of a partnership and cultural respect.
-    - Cultivating a spirit of partnership between the stakeholder parties a key ingredient of success. All parties need to hold an equal position when collaborating for migration/influx-management objectives—even in spite of differences in capacity and representation. To achieve this, all parties need to understand the other’s culture for making joint-decisions and must have an underlying respect for each other.
+| Function | Client and contractors | Government and service providers | Practitioner contribution |
+| --- | --- | --- | --- |
+| Workforce and housing | Manage hiring, accommodation, and transport | Provide relevant oversight and public planning | Verify forecasts, welfare conditions, and off-site effects |
+| Water and sanitation | Manage project demand and agreed mitigation | Operate or regulate public systems within mandate | Assess delivered capacity and compare funding options |
+| Settlement and land use | Avoid harmful project siting and access decisions | Administer public planning and land processes | Document uses, risks, consultation, and safeguard implications |
+| Health and protection | Fund agreed prevention and referral arrangements | Provide public services and specialist response | Test access barriers and service readiness |
+| Monitoring and remedy | Implement commitments and corrective action | Share agreed service data and respond within mandate | Reconcile evidence and facilitate review with affected people |
 
-* Clear benefits to all parties.
-    - Understanding, from the outset, the benefits of collaboration to all parties is a key to successful partnerships. The NGO must understand and welcome the marketing benefit for the company. In this sense, the parties should agree to a framework for promotion. The company also needs to understand and embrace the social benefits.
+This allocation needs to be adapted to the project and jurisdiction. A committee cannot resolve a funding gap simply by meeting regularly. Establish who can commit resources, what is authorised, when funds become available, and who will act if a commitment is missed.
 
+For a water-system upgrade, identify the asset owner, operating organisation, electricity supply, spare parts, staffing, maintenance budget, tariff arrangements, and handover conditions. Test whether the system remains viable after construction demand falls. Capital expenditure and sustainable service provision are different commitments.
 
-Indicators of Successful Migration Management Plan Implementation:
+## Avoid creating harm through the response
 
-* limiting the rate of population influx / minimizing in-migration of speculative job seekers
-    - An in-migration rate not exceeding a 1:3 ratio for project-related to speculative in-migration
+Settlement management can itself create risks. Buffer zones, road closures, enforcement, or relocation proposals may affect land use, livelihood access, personal safety, and displacement. Assess those effects and applicable safeguards before treating the measure as mitigation.
 
-* avoiding and/or mitigating adverse effects of project-induced in-migration on local populations (especially vulnerable groups)
-    - Stable or reduced instances of diseases and other health problems
+Do not make health care or protection contingent on recognised “local” status. Explain employment or compensation eligibility separately from access to essential support. Include tenants, informal traders, temporary residents, and people outside recognised leadership structures in the engagement process.
 
-* addressing adverse social dynamics brought about by in-migration
-    - Promulgation of spatial planning policies and measured compliance
-    - Stable or reduced instances of inter-community conflict and effective power-sharing and joint community planning at the kecamatan level
+In conflict-affected settings, ask whether a proposed benefit or enforcement practice reinforces existing exclusion. Use specialist advice where security forces are involved. A contractor's operational preference is not sufficient justification for a measure affecting community rights or livelihoods.
 
-While specific interventions for migration/influx management are certain to be implemented at the village-level, their design may be more effectively conceptualised by planning at the kecamatan level. Specific focus should be paid to managing the effects of in-migration for the villages nearest to planned project construction sites. The plan may, however, call for actions to be taken in towns further afield and at the regency and provincial levels.
+## Make the plan implementable
+
+Each action needs an impact pathway, location, affected group, responsible organisation, approval authority, deadline, budget, funding source, completion evidence, outcome indicator, and escalation route. Assign a unique identifier so the action remains traceable through contracts, supervision, and later revisions.
+
+Plan by milestones: before recruitment; before workforce mobilisation; before opening an access road; during peak construction; at transition to operation; and before closure or demobilisation. For each milestone, record the evidence required and the consequence of incomplete readiness. For example, an unstaffed referral arrangement requires an alternative response before mobilisation proceeds.
+
+Use a contingency budget for plausible higher-demand conditions, with clear authority to release it. Keep routine service costs, specialist response, data collection, and independent review visible. Monitoring without a budget for corrective action can document harm without changing it.
+
+## Review commitments with affected people
+
+Provide a public summary in accessible formats and languages. Explain what is funded, what is conditional, what remains uncertain, and where concerns can be raised. Review both performance and unintended consequences with groups likely to experience them.
+
+Maintain a decision log when measures change. Record the new evidence, affected people consulted, revised responsibility, and implications for schedule or funding. The [monitoring article](./monitoring-and-evaluation.md) explains how to define indicators and escalation triggers; the [field tools](./field-tools.md) provide a compact action record.

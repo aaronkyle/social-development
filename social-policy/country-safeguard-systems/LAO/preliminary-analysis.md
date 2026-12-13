@@ -1,3 +1,25 @@
+# Lao People's Democratic Republic: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Lao People's Democratic Republic’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover indigenous peoples, involuntary resettlement, environment.
+
+## Country context
+
+The country research brings compensation and resettlement instruments together with environmental assessment, land administration and sectoral rules. Earlier notes examine the 2005 compensation decree, the 2010 environmental assessment framework and related implementation guidance. They show why a resettlement question cannot be answered from a single statute alone.
+
+Continuing analysis needs to follow subsequent legal editions and institutional responsibilities, then connect those requirements with the treatment of affected households and ethnic communities, consultation, implementation budgets and grievance handling. The retained historical instruments remain useful for explaining the basis of earlier project commitments.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/LAO/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Lao People's Democratic Republic: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -42,5 +64,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Indigenous Peoples matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/LPDR_IP_Equivalence%20Assessment%20matrix_draft%20as%20of%20Aug2016.pdf`
 - Involuntary Resettlement matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/LPDR_IR_equivalence%20assessment%20matrix%20revised4_draft%20as%20of%20Aug2016.pdf`
 - Environment matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/LPDR_Env_Equivalence%20assessment%20matrix_draft%20as%20of%20Aug2016.pdf`
+
+</details>
 
 </details>

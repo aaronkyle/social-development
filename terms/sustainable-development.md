@@ -4,9 +4,38 @@ date: 2005-10-13 10:16
 category: terminology
 tags:
 slug: sustainable-development
-summary: ""
+summary: "Sustainable development meets present needs while maintaining the environmental, social and economic conditions on which future generations depend. In this application, assessment makes distribution, resource use, institutional capacity and long-term consequences explicit rather than treating continued project operation alone as sustainability."
 status: draft
 ---
+
+# Sustainable development
+
+## Definition
+
+Sustainable development meets present needs while maintaining the environmental, social and economic conditions on which future generations depend. In this application, assessment makes distribution, resource use, institutional capacity and long-term consequences explicit rather than treating continued project operation alone as sustainability.
+
+*Reconciled working definition; the cited institutions and editions remain distinct.*
+
+## Sources
+
+“PCDP Glossary.” 2013. English–Indonesian Abadi project workbook, October 31. Compiler unverified. Retained original spreadsheet; citations within it are secondary attributions.
+
+CommDev. 2012. “<span title="Source reference no longer available">Glossary of Terms</span>.” Washington, DC: International Finance Corporation. Accessed October 22, 2013.
+
+<span id="citation-ifc-beyond-glossary"></span>International Finance Corporation. n.d. “[Glossary of Key Terms and Concepts](https://www.ifcbeyondthebalancesheet.org/glossary-key-terms-and-concepts).” Accessed November 14, 2026.
+
+<span id="citation-2"></span>International Institute for Sustainable Development. n.d. “[Sustainable Development](https://www.iisd.org/sd/).” Accessed November 14, 2026.
+
+<span id="citation-1"></span>World Commission on Environment and Development. 1987. *[Our Common Future](https://digitallibrary.un.org/record/139811)*. Annex to *Report of the World Commission on Environment and Development: Note by the Secretary-General*, A/42/427, August 4. New York: United Nations.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/sustainable-development.html#sources).
+
+## Related terms
+
+[temporality](./temporality.md)
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 icon: file-code-o
@@ -140,3 +169,5 @@ The question facing countries, cities, corporations, and development organizatio
 ### References
 
 * CommDev. 2012. "Glossary of Terms." CommDev Website. Washington D.C.: International Finance Corporation. Available online at: http://commdev.org/glossary-terms [Accessed: 22 October 2013].
+
+</details>

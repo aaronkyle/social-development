@@ -37,7 +37,7 @@ The study will also map potential sites of past human habitation on the island.
 
 1.2 Historical Survey
 
-Past historical events can augment assessments of the likelihood of encountering artefacts of significance to local cultural groups. For this reason, the second part of the study will survey the historical record for indicators of important events in the project area that would suggest a higher potential for encountering historic archaeological remains. Interviews with key experts (or academics) or other notable historians shall also be conducted.        
+Past historical events can augment assessments of the likelihood of encountering artefacts of significance to local cultural groups. For this reason, the second part of the study will survey the historical record for indicators of important events in the project area that would suggest a higher potential for encountering historic archaeological remains. Interviews with key experts (or academics) or other notable historians shall also be conducted.
 
 1.3 Policy Review
 
@@ -66,7 +66,7 @@ The key tasks necessary to complete this Cultural Heritage Screening are as foll
 
 1.5 Resources
 
-Company will collaborate with [local university] . Company will provide overall Project Management, while [local university] will be responsible for assisting company on the literature review and archaeological assessments. During the all stages of study and report writing, both company and [local university] are expected to seek advice and support from:  
+Company will collaborate with [local university] . Company will provide overall Project Management, while [local university] will be responsible for assisting company on the literature review and archaeological assessments. During the all stages of study and report writing, both company and [local university] are expected to seek advice and support from:
 
 {LIST LOCAL CULTURAL HERITAGE INSTITUTIONS}
 
@@ -77,7 +77,7 @@ Company will collaborate with [local university] . Company will provide overall 
 The deliverable for this cultural heritage screening exercise is a Cultural Heritage Screening Report which will include the following sections:
 
 * Section A: Report of archaeological and historical desk survey outcomes
-   - Presentation of findings of the archaeological and historical surveys
+   - Presentation of findings of of the archaeological and historical surveys
    - Locations and types of known cultural artefacts in the project area
    - Map of potential areas of past human habitation and other potential sites of archaeological significance in the CoW
    - Assessment of the likelihood of encountering new sites of archaeological significance in the project area

@@ -4,8 +4,31 @@ date: 2009-12-19
 category: terminology
 tags: methods
 slug: triangulation
-summary: the technique of integrating multiple lines of investigation and analysis of a topic of inquiry to ensure the integrity of data sources, to enhance the insights of analytical inquiry, as well as to enhance confidence in the ensuing findings
+summary: "Triangulation is the deliberate comparison of evidence from different sources, methods or perspectives to strengthen interpretation and examine uncertainty"
 ---
+
+# Triangulation
+
+## Definition
+
+Triangulation is the deliberate comparison of evidence from different sources, methods or perspectives to strengthen interpretation and examine uncertainty; agreement can increase confidence, while disagreement is retained as a finding to investigate.
+
+## Sources
+
+<span id="citation-1"></span>Bryman, Alan. n.d. “[Types of Triangulation](http://www.referenceworld.com/sage/socialscience/triangulation.pdf).”
+
+<span title="Original citation location; source recovered at the linked location"></span>Jick, Todd D. 1979. “[Mixing Qualitative and Quantitative Methods: Triangulation in Action](https://www.jstor.org/stable/2392366).” *Administrative Science Quarterly* 24 (4): 602–611. https://doi.org/10.2307/2392366. Original citation identified Cornell University.
+
+<span></span>Olsen, Wendy. 2004. “[Triangulation in Social Research: Qualitative and Quantitative Methods Can Really Be Mixed](https://research.manchester.ac.uk/en/publications/triangulation-in-social-research-qualitative-and-quantitative-met/).” In *Developments in Sociology*, edited by Michael Haralambos and M. Holborn. Ormskirk: Causeway Press. The linked author’s institutional record identifies the editors; the original citation incorrectly placed Ormskirk in the editor field.
+
+Wikipedia contributors. n.d. “[Triangulation (Social Science)](http://en.wikipedia.org/wiki/Triangulation_(social_science)).” *Wikipedia*. Last modified November 6, 2014, 16:53. Accessed February 2, 2015.
+
+<span id="citation-2"></span>Yeasmin, Sabina, and Khan Ferdousour Rahman. 2012. “<span title="Source reference no longer available">&#39;Triangulation&#39; Research Method as the Tool of Social Science Research</span>.” *BUP Journal* 1 (1), September. ISSN 2219-4851.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/triangulation.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!---
 tags:
@@ -43,3 +66,5 @@ multi-method research
 
 [^1]: Bryman, Alan. n.d. "[Types of Triangulation](http://www.referenceworld.com/sage/socialscience/triangulation.pdf)".
 [^2]: Yeasmin, Sabina and Khan Ferdousour Rahman. 2012. "['Triangulation' Research Method as the Tool of Social Science Research](http://www.bup.edu.bd/journal/154-163.pdf)" BUP Journal, Volume 1, Issue 1, September 2012, ISSN: 2219-4851
+
+</details>

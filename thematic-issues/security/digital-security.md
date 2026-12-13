@@ -2,7 +2,7 @@
 
 ### Context
 
-Photos seem fairly innocent but, as is the case with just about everything on the web, there's a slightly sinister side. 
+Photos seem fairly innocent but, as is the case with just about everything on the web, there's a slightly sinister side.
 
 With the advent of 'smart' devices, digital photos increasingly are encoded with 'meta-data' (contextual information about the photo) in the form of EXIF (Exchangeable Image File Format) data.
 
@@ -29,12 +29,3 @@ For those interested in maintaining confidentiality, it is important to ensure s
 
 * [no-exif](https://www.npmjs.com/package/no-exif)
     - Remove Exif and GPS location data from JPEG images and create new files with the .noexif.jpg extension while preserving the original files and filenames.
-
-
-
-<!--
-    References:
-
-> - [David Walsh ](https://davidwalsh.name/exif-data)
-
--->

@@ -4,8 +4,33 @@ date: 2005-10-13
 category: terminology
 tags: meta-phenomenon
 slug: social-policy
-summary: 1) regulatory measures (guidelines, principles, legislation and activities) intended to ensure or effect the well-being of a society and its constituent members; 2) an interdisciplinary field of study and (applied) practice that is concerned with societies' responses to social need
+summary: "Social policy comprises the principles, rules, institutions and actions through which societies and organizations address social needs, well-being and the distribution of opportunities and resources"
 ---
+
+# Social policy
+
+## Definition
+
+Social policy comprises the principles, rules, institutions and actions through which societies and organizations address social needs, well-being and the distribution of opportunities and resources; it also names the field of study and practice concerned with those arrangements. Here the term includes development institutions’ social objectives and operational requirements while distinguishing their scope, authority and effects.
+
+## Sources
+
+Carroll. 2009. Reference named in the earlier discussion; full author and publication details have not yet been established.
+
+<span id="fn4"></span>Cheyne, Christine, Mike O’Brien, and Michael Belgrave. 2005. *[Social Policy in Aotearoa New Zealand: A Critical Introduction](https://natlib.govt.nz/records/21589878)*. 3rd ed. Melbourne and Auckland: Oxford University Press. Cited p.3. The National Library records the date as “2005 [i.e. 2004]”; a complete private copy has not been established.
+
+Gray, Mel. 2010. “[Social Development and the Status Quo: Professionalisation and Third Way Co-optation](https://doi.org/10.1111/j.1468-2397.2009.00714.x).” *International Journal of Social Welfare* 19 (4): 463–70.
+
+<span id="fn3"></span>Harvard University, Malcolm Wiener Center for Social Policy. 2012. “<span title="Original page availability unconfirmed">About the Malcolm Wiener Center</span>.” Harvard Kennedy School. Historical citation retained; current retrieval was blocked.
+
+<span id="fn5"></span>London School of Economics and Political Science, Department of Social Policy. n.d. “<span title="Historical page no longer available">About Us</span>.” Historical reference retained.
+
+<span id="fn2"></span>London School of Economics and Political Science, Department of Social Policy. n.d. “[What Is Social Policy?](https://www.lse.ac.uk/social-policy/about-us/what-is-social-policy).” Current page accessed November 15, 2026; the previously cited introduction page and its historical wording remain unverified.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/social-policy.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!---
 tags:
@@ -49,3 +74,5 @@ World Bank. "[Definitions](http://go.worldbank.org/STEWT8SF30)".
 Policy: a statement of broad substantive policy principles that require, permit or constrain Bank activities to achieve institutional goals.
 
 -->
+
+</details>

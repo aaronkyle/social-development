@@ -1,3 +1,6 @@
+***
+---
+
 |	Abbreviations	|	Indonesian Term	|	English Term	|
 |---|---|---|
 |	AMDAL/EIA	|	Analisis Mengenai Dampak Lingkungan	|	Environmental Impact Assessment 	|

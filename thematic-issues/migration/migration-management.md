@@ -55,3 +55,4 @@ Source Cited:
 International Finance Corporation. 2009. Projects and Peoples: A Handbook for Addressing Project-Induced In-Migration. IFC: Washington D.C. 
 http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_Handbook_Inmigration
 
+[Updated discussion and linked material](https://applied-anthro.com/thematic-issues/migration/migration-management.html).

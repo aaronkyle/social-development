@@ -10,7 +10,7 @@ The requirements of Performance Standard 8 apply to cultural heritage regardless
 
 ### IFC requirements for the protection of cultural heritage
 
-IFC expects clients to protect and support cultural heritage by undertaking internationally recognized practices for field-based study and documentation of cultural heritage sites and artefacts.
+IFC expects clients to protect and support cultural heritage by undertaking internationally recognized practices for field-based study and and documentation of cultural heritage sites and artefacts.
 
 Where a project may affect cultural heritage, the client must consult with affected communities within the host country who use, or have used within living memory, the cultural heritage for longstanding cultural purposes to 1) identify cultural heritage of importance, and 2) incorporate the views of the affected communities into the client’s decision-making process on such cultural heritage.
 
@@ -23,7 +23,6 @@ IFC also requires consultations to involve the relevant national or local regula
 
 
 Also noted by the [CSAR](# ) (but not treated in much detail) is the accidental discovery of a potentially “active” cultural heritage site near base camp where human remains were identified. The use and significance of this site also needs to be established by the cultural heritage screening report.
-
 
 
 ## Cultural Heritage Screening Report – WORKING OUTLINE
@@ -82,7 +81,6 @@ ANNEX 1: Annotated bibliography of archaeological and historical research in the
 Contributing inputs from Desk Study Protocol:
 task b)	Conduct a literature review of past archaeological research in the Project area / region to help determine the likelihood for encountering significant archaeological remains
 task c)	Conduct a literature desk study of historical records about the Project area / region to help determine the likelihood of encountering significant historical remains
-
 
 
 ANNEX 2: Annotated list of applicable laws and regulations on cultural heritage preservation

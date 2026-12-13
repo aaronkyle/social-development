@@ -4,8 +4,27 @@ date: 2010-09-11 02:05
 category: terminology
 tags: philosophy, linguistics
 slug: meta-phenomenon
-summary: a high-level categorisation and grouping of facts, acts, ideas or locution [realized](# "Realisation refers to the way abstract levels of language are made more concrete. For example, context is realised through semantics and semantics is realized through lexicogrammar.") as [phenomena](# )
+summary: "A meta-phenomenon is a higher-level analytical grouping used to describe related processes, ideas or events as a broader phenomenon"
 ---
+
+# Meta-phenomenon
+
+## Definition
+
+A meta-phenomenon is a higher-level analytical grouping used to describe related processes, ideas or events as a broader phenomenon; here the term signals that the grouping has an interpretive purpose and should not be mistaken for a single directly observable event.
+
+## Sources
+
+Bartlett, Tom. 2014. *[Analysing Power in Language: A Practical Guide](https://books.google.com/books?id=wSysAgAAQBAJ&source=gbs_navlinks_s)*. Abingdon: Routledge.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/meta-phenomenon.html#sources).
+
+## Related terms
+
+[social development](./social-development.md)
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!--
 icon: file-code-o
@@ -37,3 +56,4 @@ In a rule-based system, a meta-rule is a rule that governs the application of ot
 
 * Bartlett, Tom. 2014. *[Analysing Power in Language: A Practical Guide](https://books.google.com/books?id=wSysAgAAQBAJ&source=gbs_navlinks_s)*. Abingdon: Routledge.
 
+</details>

@@ -1,3 +1,25 @@
+# Philippines: country safeguard systems
+
+[Country safeguard systems](../README.md) · [All countries](../preliminary-analysis-index.md)
+
+The ADB country-systems programme examined Philippines’s legal framework against the objectives and principles of its 2009 Safeguard Policy Statement. The preliminary comparisons below cover involuntary resettlement, indigenous peoples, environment.
+
+## Country context
+
+The country research also brings labour and occupational safety references into the discussion of environmental and social protection. The historical Department of Labor and Employment standards complement the environment, resettlement and Indigenous Peoples comparisons.
+
+Employer responsibilities, inspection capacity and routes to remedy require their own evidence. The analysis therefore needs to identify the relevant legal edition and responsible institution, then examine how workplace protections and other project commitments are implemented.
+
+## References
+
+[Sources: country assessments, laws and studies](https://applied-anthro.com/social-policy/country-safeguard-systems/PHL/preliminary-analysis.html). Historical editions and original-file permissions remain attached to their source records.
+
+These are historical studies and legal texts. Preliminary matrices retain their draft or **for discussion only** status; the collection does not establish current law or approval to use a country system. [Read the historical context](../README.md#reading-a-country-assessment).
+
+
+<details>
+<summary>Earlier collection record (November 2026)</summary>
+
 # Philippines: historical CSS analysis
 
 [Country safeguard systems overview](https://applied-anthro.com/social-policy/country-safeguard-systems/) · [Country coverage](../preliminary-analysis-index.md)
@@ -43,5 +65,7 @@ Assess the legal edition, agency or sector, implementation evidence, consultatio
 - Involuntary Resettlement matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/PHI_IR_Equivalence%20Assessment%20matrix_draft%20as%20of%20Mar2016.pdf`
 - Indigenous Peoples matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/PHI_IP_Equivalence%20Assessment%20matrix_draft%20as%20of%20May2015.pdf`
 - Environment matrix PDF address: `https://countrysafeguardsystems.net/sites/default/files/PHI_Env_Equivalence%20Assessment%20matrix_draft%20as%20of%20Dec2012.pdf`
+
+</details>
 
 </details>

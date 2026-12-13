@@ -3,8 +3,23 @@ title: temporality
 date: 2006-06-05 12:15
 category: terminology
 slug: temporality
-summary: the state of existing within or having some relationship with time
+summary: "Temporality concerns the ways events, experiences and social processes are situated and organized in time"
 ---
+
+# Temporality
+
+## Definition
+
+Temporality concerns the ways events, experiences and social processes are situated and organized in time; in this application it helps examine sequencing, duration, change and differing perceptions of time in development activities.
+
+## Sources
+
+Oxford Dictionaries. n.d. “[Temporality](http://www.oxforddictionaries.com/us/definition/american_english/temporality).”
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/temporality.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 <!---
 tags:
@@ -41,3 +56,5 @@ Social indicators data—when available—are commonly reported as one-year aggr
 ### Further Readings
 
 * Simon Critchley. ["Heidegger's Being and Time, Part 8: Temporality."](http://www.theguardian.com/commentisfree/belief/2009/jul/27/heidegger-being-time-philosophy) *The Guardian*.
+
+</details>

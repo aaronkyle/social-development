@@ -1,326 +1,121 @@
-|		|	QUESTIONS -English	|	QUESTIONS -Bahasa Indonesia	|	PROMPT / OPTIONS -English	|	PROMPT / OPTIONS -Bahasa Indonesia	|	NOTES	|
-|---|---|---|---|---|---|
-|	##	|	WATER ACCESS AND QUALITY	|		|		|		|		|
-|	59	|	What is your household’s main source of drinking water?	|	Sumber air bersih	|		|		|		|
-|	*	|	main	|	utama	|	PDAM	|	PDAM	|		|
-|	*	|	additional	|	tambahan	|	purchased bottled water/ purified/ distilled water	|	beli di toko atau pedagang air keliling	|		|
-|	*	|		|		|	purchased tanker truck/peddler	|		|		|
-|	*	|	relative importance	|		|	piped water system -individual household access	|		|		|
-|	*	|		|		|	piped water system -access via other households (HHS)	|		|		|
-|	*	|		|		|	piped water system -access via single village / community sourcepoint	|		|		|
-|	*	|		|		|	dug/ shallow well - personal use / individual household access	|		|		|
-|	*	|		|		|	dug/ shallow well  - shared access with other households (HHS)	|		|		|
-|		|		|		|	dug/ shallow well -access via single village / community sourcepoint	|		|		|
-|	*	|		|		|	artesian shallow well - personal use / individual household access	|		|		|
-|	*	|		|		|	artesian shallow well  - shared access with other households (HHS)	|		|		|
-|	*	|		|		|	artesian shallow well  -access via single village / community sourcepoint	|		|		|
-|	*	|		|		|	artesian deep well - personal use / individual household access	|		|		|
-|	*	|		|		|	artesian deep well  - shared access with other households (HHS)	|	sumur umum	|		|
-|	*	|		|		|	artesian deep well  -access via single village / community sourcepoint	|		|		|
-|	*	|		|		|	spring water, specify	|	mata air, tentukan	|		|
-|	*	|		|		|	river, stream, lake, spring and/or other natural water sources	|	sungai	|		|
-|	*	|		|		|	rainwater	|	air hujan	|		|
-|	*	|		|		|	other (specify)	|	lainnya (sebutkan)	|		|
-|	60	|	How far is it to this source?	|		|		|		|		|
-|	*	|		|		|	under 100m	|		|		|
-|	*	|		|		|	100m to 1 km	|		|		|
-|	*	|		|		|	over 1 km	|		|		|
-|	61	|	How long does it take for each return trip to gather water from this source?	|		|	(minutes/hours)	|		|		|
-|	62	|	How do you get there, on average? 	|	Bagaimana Anda sampai di sana, rata-rata?	|		|		|		|
-|	*	|		|		|	on foot	|	berjalan kaki	|		|
-|	*	|		|		|	on foot, with hand trolley	|	berjalan kaki, dengan tangan troli	|		|
-|	*	|		|		|	bicycle, self-owned	|	sepeda, milik sendiri	|		|
-|	*	|		|		|	bicycle, borrowed	|	sepeda, dipinjam	|		|
-|	*	|		|		|	bicycle, rented / hired	|	sepeda, menyewa	|		|
-|	*	|		|		|	motorbike, self-owned	|	sepeda motor, milik sendiri	|		|
-|	*	|		|		|	motorbike, borrowed	|	sepeda motor, dipinjam	|		|
-|	*	|		|		|	motorbike taxi	|	ojek	|		|
-|	*	|		|		|	car, self-owned	|	mobil, milik sendiri	|		|
-|	*	|		|		|	car, rented / hired	|	mobil, menyewa	|		|
-|	*	|		|		|	van, self-owned	|	van, milik sendiri	|		|
-|	*	|		|		|	van, rented / hired	|	van, disewa	|		|
-|	*	|		|		|	bus, hired	|	bus, disewa	|		|
-|	*	|		|		|	non-motor boats: catamaran	|	perahu tanpa motor: jukung	|		|
-|	*	|		|		|	non-motor boats: small	|	perahu tanpa motor: kecil	|		|
-|	*	|		|		|	non-motor boats: medium	|	perahu tanpa motor: sedang	|		|
-|	*	|		|		|	non-motor boats: large	|	perahu tanpa motor: besar	|		|
-|	*	|		|		|	outboard motor boat	|	perahu motor tempel	|		|
-|	*	|		|		|	onboard motor boat	|	kapal motor	|		|
-|	*	|		|		|	public transportation	|	transportasi umum	|		|
-|	*	|		|		|	others (specify)	|	lainnya (sebutkan)	|		|
-|	63	|	How much does it cost to get there, if any?	|		|		|		|		|
-|	*	|		|		|	no cost	|		|		|
-|	*	|		|		|	(rupiah)	|		|		|
-|	64	|	What is your daily consumption of water for drinking?	|	Apa konsumsi sehari-hari Anda air untuk minum / mandi?	|	(liters/pails/gallons/tanks)	|		|		|
-|	65	|	How plentiful (quantity) is the availability of your water sources?	|		|		|		|		|
-|	*	|		|		|	abundant	|		|		|
-|	*	|		|		|	adequate	|		|		|
-|	*	|		|		|	scarce	|		|		|
-|	*	|		|		|	unknown / uncertain	|		|		|
-|	66	|	How is the quality of your water sources?	|		|		|		|		|
-|	*	|		|		|	good	|		|		|
-|	*	|		|		|	bad	|		|		|
-|	*	|		|		|	unknown / uncertain	|		|		|
-|	67	|	color	|		|		|		|		|
-|	*	|		|		|	opaque	|		|		|
-|	*	|		|		|	colored / tinted	|		|		|
-|	*	|		|		|	clear	|		|		|
-|	68	|	taste	|		|		|		|		|
-|	*	|		|		|	has good taste	|	memiliki selera yang baik	|		|
-|	*	|		|		|	has bad taste	|	memiliki rasa yang buruk	|		|
-|	*	|		|		|	tasteless	|	hambar	|		|
-|	69	|	odor	|		|		|		|		|
-|	*	|		|		|	has odour	|	memiliki bau	|		|
-|	*	|		|		|	odourless	|	tanpa bau	|		|
-|	70	|	Has the water been tested for chemicals/microbiological contents?	|		|		|		|		|
-|	*	|		|		|	yes (results)	|	ya (hasil)	|		|
-|	*	|		|		|	no (note reason, if given)	|	tidak ada (catatan alasan, jika diberikan)	|		|
-|	*	|		|		|	unknown / uncertain	|	tidak diketahui / tidak pasti	|		|
-|	71	|	Are you aware if your water is treated with any purification process before consuming it?	|		|		|		|		|
-|	*	|		|		|	no purification, drink directly	|	tidak ada pemurnian, minum langsung	|		|
-|	*	|		|		|	sedimentation	|	pengendapan	|		|
-|	*	|		|		|	filtration	|	penyaringan	|		|
-|	*	|		|		|	distillation	|	distilasi	|		|
-|	*	|		|		|	flocculation	|	flokulasi	|		|
-|	*	|		|		|	chlorination	|	klorinasi	|		|
-|	*	|		|		|	UV lights/ozon	|	lampu UV / ozon	|		|
-|	*	|		|		|	others (specify)	|	lainnya (sebutkan)	|		|
-|	72	|	Do you sterilize / disinfect your water before consuming it?	|		|		|		|		|
-|	*	|		|		|	no desinfection, drink directly	|		|		|
-|	*	|		|		|	boiled	|		|		|
-|	*	|		|		|	others (specify)	|		|		|
-|	73	|	What is your primary clean water source for bathing?	|	Apa sumber air utama Anda bersih untuk minum / mandi?	|		|		|		|
-|	*	|	main	|	utama	|	PDAM	|	PDAM	|	(if multiple answers given, record order of priority)	|
-|	*	|	additional	|	tambahan	|	purchased tanker truck/peddler	|		|		|
-|	*	|	relative importance?	|		|	piped water system -individual household access	|		|		|
-|	*	|		|		|	piped water system -access via other households (HHS)	|		|		|
-|	*	|		|		|	piped water system -access via single village / community sourcepoint	|		|		|
-|	*	|		|		|	dug/ shallow well - personal use / individual household access	|	pribadi sumur gali	|		|
-|	*	|		|		|	dug/ shallow well  - shared access with other households (HHS)	|	tetangga 'sumur gali	|		|
-|	*	|		|		|	dug/ shallow well -access via single village / community sourcepoint	|	tetangga 'sumur gali	|		|
-|	*	|		|		|	artesian shallow well - personal use / individual household access	|	sumur bor	|		|
-|	*	|		|		|	artesian shallow well  - shared access with other households (HHS)	|	sumur bor	|		|
-|	*	|		|		|	artesian shallow well  -access via single village / community sourcepoint	|	sumur bor	|		|
-|	*	|		|		|	artesian deep well - personal use / individual household access	|	sumur umum	|		|
-|	*	|		|		|	artesian deep well  - shared access with other households (HHS)	|	sumur umum	|		|
-|	*	|		|		|	artesian deep well  -access via single village / community sourcepoint	|	sumur umum	|		|
-|	*	|		|		|	spring water, specify	|	mata air, tentukan	|		|
-|	*	|		|		|	river, stream, lake, spring and/or other natural water sources	|	sungai, tentukan	|		|
-|	*	|		|		|	rainwater	|	air hujan	|		|
-|	*	|		|		|	other (specify)	|	lainnya (sebutkan)	|		|
-|	74	|	How long does it take to get to your primary water source?	|	Berapa lama waktu yang diperlukan untuk sampai ke sumber air utama Anda?	|		|		|		|
-|	*	|		|		|	(meters/kilometers)	|		|		|
-|	*	|		|		|	(minutes / hours)	|		|		|
-|	75	|	How do you get there, on average? 	|	Bagaimana Anda sampai di sana, rata-rata?	|		|		|		|
-|	*	|		|		|	on foot	|	berjalan kaki	|		|
-|	*	|		|		|	on foot, with hand trolley	|	berjalan kaki, dengan tangan troli	|		|
-|	*	|		|		|	bicycle, self-owned	|	sepeda, milik sendiri	|		|
-|	*	|		|		|	bicycle, borrowed	|	sepeda, dipinjam	|		|
-|	*	|		|		|	bicycle, rented / hired	|	sepeda, menyewa	|		|
-|	*	|		|		|	motorbike, self-owned	|	sepeda motor, milik sendiri	|		|
-|	*	|		|		|	motorbike, borrowed	|	sepeda motor, dipinjam	|		|
-|	*	|		|		|	motorbike taxi	|	ojek	|		|
-|	*	|		|		|	car, self-owned	|	mobil, milik sendiri	|		|
-|	*	|		|		|	car, rented / hired	|	mobil, menyewa	|		|
-|	*	|		|		|	van, self-owned	|	van, milik sendiri	|		|
-|	*	|		|		|	van, rented / hired	|	van, disewa	|		|
-|	*	|		|		|	bus, hired	|	bus, disewa	|		|
-|	*	|		|		|	non-motor boats: catamaran	|	perahu tanpa motor: jukung	|		|
-|	*	|		|		|	non-motor boats: small	|	perahu tanpa motor: kecil	|		|
-|	*	|		|		|	non-motor boats: medium	|	perahu tanpa motor: sedang	|		|
-|	*	|		|		|	non-motor boats: large	|	perahu tanpa motor: besar	|		|
-|	*	|		|		|	outboard motor boat	|	perahu motor tempel	|		|
-|	*	|		|		|	onboard motor boat	|	kapal motor	|		|
-|	*	|		|		|	public transportation	|	transportasi umum	|		|
-|	*	|		|		|	others (specify)	|	lainnya (sebutkan)	|		|
-|	76	|	How much does it cost to get there, if any?	|		|		|		|		|
-|	*	|		|		|	no cost	|		|		|
-|	*	|		|		|	(rupiah)	|		|		|
-|	77	|	For what other purposes do you use water?	|		|		|		|		|
-|	*	|		|		|	irrigation for agriculture	|		|		|
-|	*	|		|		|	irrigation for plantations	|		|		|
-|	*	|		|		|	water for livestock	|		|		|
-|	78	|	How much water would you estimate that you consume on average each day?	|		|	(liters/pails/gallons/tanks)	|		|		|
-|	79	|	Have your ever experienced any water shortage?	|		|		|		|		|
-|	*	|		|		|	yes (duration in month/season)	|	ya (durasi bulan / musim)	|		|
-|	*	|		|		|	yes (duration in days/weeks/months)	|	ya (durasi dalam beberapa hari / minggu / bulan)	|		|
-|	*	|		|		|	no / have not experienced	|	tidak / belum mengalami	|		|
-|	*	|		|		|	cannot recall	|	tidak ingat	|		|
-|	80	|	How do you find an alternate for water resources?	|		|		|		|		|
-|	*	|		|		|	never have needed alternative source	|	pernah diperlukan sumber alternatif	|		|
-|	*	|		|		|	look for other water resources (distance / km)	|	mencari sumber air lainnya (jarak / km)	|		|
-|	*	|		|		|	purchase water (cost /liter/pail/gallon/tank etc.)	|	air pembelian (biaya / liter / pail / galon / tangki dll)	|		|
-|	*	|		|		|	use rainwater	|	menggunakan air hujan	|		|
-|	*	|		|		|	others (specify)	|	lainnya (sebutkan)	|		|
-|	##	|	RESIDENCE / DWELLING LIVING CONDITIONS	|		|		|		|		|
-|	81	|	What is the main source of fuel for household cooking?	|		|		|		|		|
-|	*	|		|		|	wood fuel	|	kayu	|		|
-|	*	|		|		|	charcoal	|	arang	|		|
-|	*	|		|		|	coal	|	batubara	|		|
-|	*	|		|		|	kerosene	|	gas (minyak tanah / kompor minyak tanah)	|		|
-|	*	|		|		|	LPG (or bottled gas) -non-subsidy	|	LPG (atau gas botol) -Non-subsidi	|		|
-|	*	|		|		|	LPG (or bottled gas) -subsidized green gas tank	|	LPG (atau gas botol) -subsidized tangki bensin hijau	|		|
-|	*	|		|		|	LPG (or bottled gas) -subsidized blue gas tank	|	LPG (atau gas botol) -subsidized tangki bensin biru	|		|
-|	*	|		|		|	electricity	|	listrik	|		|
-|	*	|		|		|	other (specify)	|	lainnya (sebutkan)	|		|
-|	82	|	Are cooking activities conducted indoor?	|		|		|		|		|
-|	*	|		|		|	yes	|	ya	|		|
-|	*	|		|		|	no	|	tidak	|		|
-|	83	|	condition of air circulation	|		|		|		|	(filled in based on observation)	|
-|	*	|		|		|	bad	|	buruk	|		|
-|	*	|		|		|	moderate	|	moderat	|		|
-|	*	|		|		|	good	|	baik	|		|
-|	84	|	Does the residence / structure / house have adequate ventilation?	|	Apakah rumah bapak/ibu memiliki ventilasi udara yang cukup memadai?	|		|		|		|
-|	*	|		|		|	yes	|	ya	|		|
-|	*	|		|		|	no	|	tidak	|		|
-|	*	|		|		|	do not know	|	tidak tahu	|		|
-|	85	|	Type of existing ventilation?	|	Jika ya, bagaimana kondisi ventilasi rumah yang bapak/ibu tempatin sekarang?	|		|		|	 (filled in based on observation)	|
-|	*	|		|		|	window	|	jendela	|		|
-|	*	|		|		|	the open roof	|	atap terbuka	|		|
-|	*	|		|		|	spaces between plaited bamboo/rattan wall	|	celah-celah dinding kayu (bambu atau rotan)	|		|
-|	*	|		|		|	other (specify)	|	lainnya (sebutkan): .........	|		|
-|	86	|	Condition of lighting/illumination?	|	“pencahayaan rumah” 	|		|		|	(filled in based on observation)	|
-|	*	|		|		|	dark	|	gelap	|		|
-|	*	|		|		|	moderate	|	moderat	|		|
-|	*	|		|		|	bright	|	cerah	|		|
-|	*	|		|		|		|		|		|
-|	87	|	Does adequate sunlight get into the house?	|	Apakah rumah bapak/ibu mendapatkan sinar matahari yang cukup?	|		|		|		|
-|	*	|		|		|	yes	|	ya	|		|
-|	*	|		|		|	no	|	tidak	|		|
-|	*	|		|		|	do not know	|	tidak tahu	|		|
-|	88	|	What kind of lighting is used? (may give more than one answer)	|	Jenis penerangan apa yang digunakan?	|		|	(may give more than one answer)	|		|
-|	*	|		|		|	electricity	|	listrik	|		|
-|	*	|		|		|	oil/petromax	|		|		|
-|	*	|		|		|	oil/kerosene/petromax light	|	lampu petromax	|	to combine with secondary data or socio-economic survey	|
-|	*	|		|		|		|	lampu minyak tanah	|		|
-|	*	|		|		|	solar cell lamps	|		|		|
-|	*	|		|		|	candle / paraffin	|	lilin / parafin	|		|
-|	*	|		|		|	others (specify)	|	lainnya (sebutkan)	|		|
-|	89	|	Is there any difficulty in getting the energy source?	|	Apakah ada kesulitan dalam mendapatkan sumber energi tersebut?	|	(if not, go to qX)	|	(jika tidak, lanjutkan ke pertanyaan X)	|		|
-|	*	|		|		|	yes	|	ya	|		|
-|	*	|		|		|	do not	|	tidak	|		|
-|	*	|		|		|	do not know	|	tidak tahu	|		|
-|	90	|	If yes, type of difficulties faced in what form?	|	Jika ya, jenis kesulitan yang dihadapi dalam bentuk apa?	|		|		|		|
-|	91	|	How the father / mother face difficulties?	|	Bagaimana bapak/ibu menghadapi kesulitan tersebut?	|		|		|		|
-|	92	|	Is there electricity in the house/ building?	|		|		|		|		|
-|	*	|		|		|	if yes, proceed to qX,	|		|		|
-|	*	|		|		|	if not proceed to qY	|		|		|
-|	94	|	What is the main source of electricity to the dwelling?	|	sumber energi	|		|		|		|
-|	*	|	main	|	utama	|	electric company (name?)	|		|		|
-|	*	|	additional	|	tambahan	|	government electricity (PLN) -direct connection	|	listrik pemerintah (PLN)	|		|
-|	*	|		|		|	government electricity (PLN) -connected from neighbours	|	listrik pemerintah (PLN), yang dihubungkan dari tetangga	|		|
-|	*	|		|		|	personal generator	|	generator pribadi	|		|
-|	*	|		|		|	generator, connected from neighbours	|		|		|
-|	*	|		|		|	gas generator	|	gas generator	|		|
-|	*	|		|		|	kerosene generator	|	minyak tanah	|		|
-|	*	|		|		|	solar	|	Tenaga Surya	|		|
-|	*	|		|		|	battery	|		|		|
-|	*	|		|		|		|	obor	|		|
-|	*	|		|		|		|	lampu minyak tanah	|		|
-|	*	|		|		|	others (specify)	|	lainnya (sebutkan)	|		|
-|	##	|	RESIDENCE / DWELLING STRUCTURAL CONDITIONS	|		|		|		|		|
-|	95	|	Does your household own the dwelling in which you are currently living?	|	Status kepemilikan tempat tinggal / struktur / rumah yang sekarang ditempati?	|		|		|		|
-|	*	|		|		|	yes -personally owned	|	dimiliki secara pribadi	|		|
-|	*	|		|		|	no -rented/contracted	|	menyewa / kontrak	|		|
-|	*	|		|		|	no -boarding with others	|	asrama dengan orang lain	|		|
-|	*	|		|		|	no -living in others’ yard	|	tinggal di halaman orang lain	|		|
-|	96	|	Permanency of the residence/ structure/ house currently occupied?	|	Pekerjaan tetap tempat tinggal / struktur / rumah yang sekarang ditempati? // Bagaimana kondisi rumah bapak/ibu?	|		|		|		|
-|	*	|		|		|	permanent	|	permanen	|		|
-|	*	|		|		|	semi permanent	|	semi permanen	|		|
-|	*	|		|		|	shack/temporary shelter	|	sementara	|		|
-|	97	|	What is the size of the house?	|		|	(area in m2)	|		|		|
-|	98	|	How many rooms does the house have?	|		|		|		|		|
-|	99	|	From what materials was the residence / household / structure built?	|	Dari bahan apa yang kediaman / rumah tangga / struktur dibangun?	|		|		|		|
-|	*	|		|	Apa kondisi fisik dari rumah bapak/ibu?	|	wooden simple house	|		|		|
-|	*	|		|		|	wooden stilt house	|	(rumah panggung)	|		|
-|	*	|		|		|	brick	|		|		|
-|	*	|		|		|	concrete	|		|		|
-|	*	|		|		|	other (specify)	|	lainnya (sebutkan)	|		|
-|	100	|	What is the wall material for your house?	|		|		|		|		|
-|	101	|	Roof typed of occupied house?	|	Bagaimana kondisi atap rumah bapak/ibu?	|		|		|	(filled in based on observation)	|
-|	*	|		|		|	thatched roof	|	atap rumbia/alang-alang	|		|
-|	*	|		|		|	shingle roof	|	atap sirap - ulin	|		|
-|	*	|		|		|	tile	|	genteng	|		|
-|	*	|		|		|	pottery	|	tembikar	|		|
-|	*	|		|		|	zinc	|	seng	|		|
-|	*	|		|		|	galvanized corrugated roof	|		|		|
-|	*	|		|		|	asbestos	|	asbes	|		|
-|	*	|		|		|	asbestos corrugated roof	|		|		|
-|	*	|		|		|	wood/plywood	|	kayu/triplek	|		|
-|	*	|		|		|	other (specify)	|	lainnya (sebutkan)	|		|
-|	102	|	Floor typed of occupied house (filled in based on observation)	|	Bagaimana kondisi lantai rumah bapak/ibu?	|		|		|		|
-|	*	|		|		|	hard soil	|	tanah keras (lantai tanah)	|		|
-|	*	|		|		|	plywood	|	triplek	|		|
-|	*	|		|		|	wood	|	kayu	|		|
-|	*	|		|		|	cemented floor	|	semen	|		|
-|	*	|		|		|	tile/ceramic tile (lantai ubin)	|	ubin/keramik (lantai ubin)	|		|
-|	*	|		|		|	others (specify)	|	lainnya (sebutkan)	|		|
-|	103	|	What are the characteristics of traditional housing?	|		|		|		|		|
-|	104	|	What materials are commonly used in creating shelters?	|	Bahan apa yang lazim digunakan dalam membangun bivak?	|		|		|		|
-|	105	|	Are any building materials hard to come by?	|	Apakah ada bahan bangunan yang sulit diperoleh?	|		|		|		|											
-|	106	|	What is the average value for different types of houses in this area?	|		|		|		|		|
-|	107	|	Do you estimate there is an active market for renting houses in this area?	|		|		|		|		|											
-|	108	|	Can you please help us try to estimate the  rent different house types in this area?	|		|		|		|		|
-|	109	|	Can you estimate the rent for a single room?	|		|		|		|		|
-|	##	|	SANITATION AND PERSONAL HYGENE	|		|		|		|		|									
-|	110	|	What facilities does your family use for bathing?	|		|		|		|		|
-|	*	|	season:	|		|	bucket, in own home	|		|		|
-|	*	|	dry	|		|	bucket, in neighbour's home	|		|		|
-|	*	|	rainy	|		|	personal bath, indoors	|		|		|
-|	*	|		|		|	personal bath, outdoors	|		|		|
-|	*	|		|		|	neighbours’ bath, indoors	|		|		|
-|	*	|		|		|	neighbours’ bath, outdoors	|		|		|
-|	*	|		|		|	public MCK (bathing, washing & latrine)	|		|		|
-|	*	|		|		|	river	|		|		|
-|	*	|		|		|	mangrove	|		|		|
-|	*	|		|		|	ocean	|		|		|
-|	*	|		|		|	other (specify)	|		|		|
+# Housing, water and living conditions
 
-|	111	|	What kind of toilet facility does the household mainly use?	|		|		|		|		|
-|	*	|	season:	|		|	no toilet	|		|		|
-|	*	|	dry	|		|	bucket, in own home	|		|		|
-|	*	|	rainy	|		|	bucket, in neighbour's home	|		|		|
-|	*	|		|		|	personal water-flush latrine, indoors	|		|		|
-|	*	|		|		|	personal water-flush latrine, outdoors	|		|		|
-|	*	|		|		|	personal pit latrine, outdoors	|		|		|
-|	*	|		|		|	neighbours’ water-flush latrine, indoors	|		|		|
-|	*	|		|		|	neighbours’ water-flush latrine, outdoors	|		|		|
-|	*	|		|		|	neighbours’ pit latrine, outdoors	|		|		|
-|	*	|		|		|	public / community closed pit latrine (shared)	|		|		|
-|	*	|		|		|	public / community open pit latrine (shared)	|		|		|
-|	*	|		|		|	public / community MCK (bathing, washing & latrine)	|		|		|
-|	*	|		|		|	open yard	|		|		|
-|	*	|		|		|	in the forest	|		|		|
-|	*	|		|		|	in a river	|		|		|
-|	*	|		|		|	in a mangrove	|		|		|
-|	*	|		|		|	in the ocean	|		|		|
-|	*	|		|		|	others (specify)	|		|		|
+The living conditions questions cover water, dwelling conditions, sanitation and environmental exposure. Distinguish the presence of infrastructure from household access, affordability, reliability and actual use.
 
-|	112	|	Disposal of bathing/cleaning wastewater	|		|		|		|		|
-|	*	|		|		|	in the forest	|		|		|
-|	*	|		|		|	seep on ground	|		|		|
-|	*	|		|		|	to gutter near house	|		|		|
-|	*	|		|		|	to pond near house	|		|		|
-|	*	|		|		|	in the river (specify)	|		|		|
-|	*	|		|		|	mangrove	|		|		|
-|	*	|		|		|	ocean	|		|		|
-|	*	|		|		|	storage cesspool (cubluk)	|		|		|
-|	*	|		|		|	septic tank	|		|		|
-|	*	|		|		|	other (specify)	|		|		|
-|	113	|	How do you mainly dispose of household solid waste/ garbage (e.g. food/kitchen/domestic waste)	|		|		|		|		|
-|	*	|		|		|	landfill near house, burnt when pile up	|		|		|
-|	*	|		|		|	landfill near house, pick up by municipal waste service	|		|		|
-|	*	|		|		|	collected by village/ LGU	|		|		|
-|	*	|		|		|	compost	|		|		|
-|	*	|		|		|	burn	|		|		|
-|	*	|		|		|	bury in the ground	|		|		|
-|	*	|		|		|	throw in the river	|		|		|
-|	*	|		|		|	throw to open yard	|		|		|
-|	*	|		|		|	other (specify)	|		|		|
-|	##	|	ENVIRONMENTAL HEALTH AND SECURITY	|		|		|		|		|
-|	114	|	What is your perception of the quality/health of the environment around your house?	|		|		|		|		|
-|	*	|		|		|	good	|	baik	|		|
-|	*	|		|		|	moderate	|	moderat	|		|
-|	*	|		|		|	bad / poor	|	buruk / miskin	|		|
-|	115	|	How many traffic accidents, spills, releases or injuries have there been in the last 12 months?	|		|		|		|		|
-|	116	|	What potentially hazardous materials is the community currently exposed to in the area?	|		|		|		|		|
+Project questionnaire · [Indonesia/Maluku](./baseline-survey-indonesia.md) · [Survey design](./questionnaire-and-fieldwork.md)
+
+
+## Design use
+
+Identify which fields are observed and which are reported. Record seasonal variation and interruptions alongside the principal water or energy source. Keep household-level access linked to the dwelling and to any shared facility.
+
+## Water access and quality
+
+<div role="region">
+<table>
+<caption>English and Bahasa Indonesia follow the recorded language columns. Scroll horizontally on smaller screens.</caption>
+<colgroup><col><col><col></colgroup>
+<thead><tr><th scope="col">Item</th><th scope="col">Question / field</th><th scope="col">Response options and notes</th></tr></thead><tbody>
+<tr><th scope="row">59</th><td><div>What is your household’s main source of drinking water?</div><div lang="id"><span>Bahasa Indonesia</span>Sumber air bersih</div></td><td><ul><li><div><div>main</div><div lang="id"><span>Bahasa Indonesia</span>utama</div></div><div>PDAM</div><div lang="id"><span>Bahasa Indonesia</span>PDAM</div></li><li><div><div>additional</div><div lang="id"><span>Bahasa Indonesia</span>tambahan</div></div><div>purchased bottled water/ purified/ distilled water</div><div lang="id"><span>Bahasa Indonesia</span>beli di toko atau pedagang air keliling</div></li><li><div>purchased tanker truck/peddler</div></li><li><div><div>relative importance</div></div><div>piped water system -individual household access</div></li><li><div>piped water system -access via other households (HHS)</div></li><li><div>piped water system -access via single village / community sourcepoint</div></li><li><div>dug/ shallow well - personal use / individual household access</div></li><li><div>dug/ shallow well - shared access with other households (HHS)</div></li><li><div>dug/ shallow well -access via single village / community sourcepoint</div></li><li><div>artesian shallow well - personal use / individual household access</div></li><li><div>artesian shallow well - shared access with other households (HHS)</div></li><li><div>artesian shallow well -access via single village / community sourcepoint</div></li><li><div>artesian deep well - personal use / individual household access</div></li><li><div>artesian deep well - shared access with other households (HHS)</div><div lang="id"><span>Bahasa Indonesia</span>sumur umum</div></li><li><div>artesian deep well -access via single village / community sourcepoint</div></li><li><div>spring water, specify</div><div lang="id"><span>Bahasa Indonesia</span>mata air, tentukan</div></li><li><div>river, stream, lake, spring and/or other natural water sources</div><div lang="id"><span>Bahasa Indonesia</span>sungai</div></li><li><div>rainwater</div><div lang="id"><span>Bahasa Indonesia</span>air hujan</div></li><li><div>other (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">60</th><td><div>How far is it to this source?</div></td><td><ul><li><div>under 100m</div></li><li><div>100m to 1 km</div></li><li><div>over 1 km</div></li></ul></td></tr>
+<tr><th scope="row">61</th><td><div>How long does it take for each return trip to gather water from this source?</div></td><td><div>(minutes/hours)</div></td></tr>
+<tr><th scope="row">62</th><td><div>How do you get there, on average?</div><div lang="id"><span>Bahasa Indonesia</span>Bagaimana Anda sampai di sana, rata-rata?</div></td><td><ul><li><div>on foot</div><div lang="id"><span>Bahasa Indonesia</span>berjalan kaki</div></li><li><div>on foot, with hand trolley</div><div lang="id"><span>Bahasa Indonesia</span>berjalan kaki, dengan tangan troli</div></li><li><div>bicycle, self-owned</div><div lang="id"><span>Bahasa Indonesia</span>sepeda, milik sendiri</div></li><li><div>bicycle, borrowed</div><div lang="id"><span>Bahasa Indonesia</span>sepeda, dipinjam</div></li><li><div>bicycle, rented / hired</div><div lang="id"><span>Bahasa Indonesia</span>sepeda, menyewa</div></li><li><div>motorbike, self-owned</div><div lang="id"><span>Bahasa Indonesia</span>sepeda motor, milik sendiri</div></li><li><div>motorbike, borrowed</div><div lang="id"><span>Bahasa Indonesia</span>sepeda motor, dipinjam</div></li><li><div>motorbike taxi</div><div lang="id"><span>Bahasa Indonesia</span>ojek</div></li><li><div>car, self-owned</div><div lang="id"><span>Bahasa Indonesia</span>mobil, milik sendiri</div></li><li><div>car, rented / hired</div><div lang="id"><span>Bahasa Indonesia</span>mobil, menyewa</div></li><li><div>van, self-owned</div><div lang="id"><span>Bahasa Indonesia</span>van, milik sendiri</div></li><li><div>van, rented / hired</div><div lang="id"><span>Bahasa Indonesia</span>van, disewa</div></li><li><div>bus, hired</div><div lang="id"><span>Bahasa Indonesia</span>bus, disewa</div></li><li><div>non-motor boats: catamaran</div><div lang="id"><span>Bahasa Indonesia</span>perahu tanpa motor: jukung</div></li><li><div>non-motor boats: small</div><div lang="id"><span>Bahasa Indonesia</span>perahu tanpa motor: kecil</div></li><li><div>non-motor boats: medium</div><div lang="id"><span>Bahasa Indonesia</span>perahu tanpa motor: sedang</div></li><li><div>non-motor boats: large</div><div lang="id"><span>Bahasa Indonesia</span>perahu tanpa motor: besar</div></li><li><div>outboard motor boat</div><div lang="id"><span>Bahasa Indonesia</span>perahu motor tempel</div></li><li><div>onboard motor boat</div><div lang="id"><span>Bahasa Indonesia</span>kapal motor</div></li><li><div>public transportation</div><div lang="id"><span>Bahasa Indonesia</span>transportasi umum</div></li><li><div>others (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">63</th><td><div>How much does it cost to get there, if any?</div></td><td><ul><li><div>no cost</div></li><li><div>(rupiah)</div></li></ul></td></tr>
+<tr><th scope="row">64</th><td><div>What is your daily consumption of water for drinking?</div><div lang="id"><span>Bahasa Indonesia</span>Apa konsumsi sehari-hari Anda air untuk minum / mandi?</div></td><td><div>(liters/pails/gallons/tanks)</div></td></tr>
+<tr><th scope="row">65</th><td><div>How plentiful (quantity) is the availability of your water sources?</div></td><td><ul><li><div>abundant</div></li><li><div>adequate</div></li><li><div>scarce</div></li><li><div>unknown / uncertain</div></li></ul></td></tr>
+<tr><th scope="row">66</th><td><div>How is the quality of your water sources?</div></td><td><ul><li><div>good</div></li><li><div>bad</div></li><li><div>unknown / uncertain</div></li></ul></td></tr>
+<tr><th scope="row">67</th><td><div>color</div></td><td><ul><li><div>opaque</div></li><li><div>colored / tinted</div></li><li><div>clear</div></li></ul></td></tr>
+<tr><th scope="row">68</th><td><div>taste</div></td><td><ul><li><div>has good taste</div><div lang="id"><span>Bahasa Indonesia</span>memiliki selera yang baik</div></li><li><div>has bad taste</div><div lang="id"><span>Bahasa Indonesia</span>memiliki rasa yang buruk</div></li><li><div>tasteless</div><div lang="id"><span>Bahasa Indonesia</span>hambar</div></li></ul></td></tr>
+<tr><th scope="row">69</th><td><div>odor</div></td><td><ul><li><div>has odour</div><div lang="id"><span>Bahasa Indonesia</span>memiliki bau</div></li><li><div>odourless</div><div lang="id"><span>Bahasa Indonesia</span>tanpa bau</div></li></ul></td></tr>
+<tr><th scope="row">70</th><td><div>Has the water been tested for chemicals/microbiological contents?</div></td><td><ul><li><div>yes (results)</div><div lang="id"><span>Bahasa Indonesia</span>ya (hasil)</div></li><li><div>no (note reason, if given)</div><div lang="id"><span>Bahasa Indonesia</span>tidak ada (catatan alasan, jika diberikan)</div></li><li><div>unknown / uncertain</div><div lang="id"><span>Bahasa Indonesia</span>tidak diketahui / tidak pasti</div></li></ul></td></tr>
+<tr><th scope="row">71</th><td><div>Are you aware if your water is treated with any purification process before consuming it?</div></td><td><ul><li><div>no purification, drink directly</div><div lang="id"><span>Bahasa Indonesia</span>tidak ada pemurnian, minum langsung</div></li><li><div>sedimentation</div><div lang="id"><span>Bahasa Indonesia</span>pengendapan</div></li><li><div>filtration</div><div lang="id"><span>Bahasa Indonesia</span>penyaringan</div></li><li><div>distillation</div><div lang="id"><span>Bahasa Indonesia</span>distilasi</div></li><li><div>flocculation</div><div lang="id"><span>Bahasa Indonesia</span>flokulasi</div></li><li><div>chlorination</div><div lang="id"><span>Bahasa Indonesia</span>klorinasi</div></li><li><div>UV lights/ozon</div><div lang="id"><span>Bahasa Indonesia</span>lampu UV / ozon</div></li><li><div>others (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">72</th><td><div>Do you sterilize / disinfect your water before consuming it?</div></td><td><ul><li><div>no desinfection, drink directly</div></li><li><div>boiled</div></li><li><div>others (specify)</div></li></ul></td></tr>
+<tr><th scope="row">73</th><td><div>What is your primary clean water source for bathing?</div><div lang="id"><span>Bahasa Indonesia</span>Apa sumber air utama Anda bersih untuk minum / mandi?</div></td><td><ul><li><div><div>main</div><div lang="id"><span>Bahasa Indonesia</span>utama</div></div><div>PDAM</div><div lang="id"><span>Bahasa Indonesia</span>PDAM</div><div><strong>Note:</strong> (if multiple answers given, record order of priority)</div></li><li><div><div>additional</div><div lang="id"><span>Bahasa Indonesia</span>tambahan</div></div><div>purchased tanker truck/peddler</div></li><li><div><div>relative importance?</div></div><div>piped water system -individual household access</div></li><li><div>piped water system -access via other households (HHS)</div></li><li><div>piped water system -access via single village / community sourcepoint</div></li><li><div>dug/ shallow well - personal use / individual household access</div><div lang="id"><span>Bahasa Indonesia</span>pribadi sumur gali</div></li><li><div>dug/ shallow well - shared access with other households (HHS)</div><div lang="id"><span>Bahasa Indonesia</span>tetangga 'sumur gali</div></li><li><div>dug/ shallow well -access via single village / community sourcepoint</div><div lang="id"><span>Bahasa Indonesia</span>tetangga 'sumur gali</div></li><li><div>artesian shallow well - personal use / individual household access</div><div lang="id"><span>Bahasa Indonesia</span>sumur bor</div></li><li><div>artesian shallow well - shared access with other households (HHS)</div><div lang="id"><span>Bahasa Indonesia</span>sumur bor</div></li><li><div>artesian shallow well -access via single village / community sourcepoint</div><div lang="id"><span>Bahasa Indonesia</span>sumur bor</div></li><li><div>artesian deep well - personal use / individual household access</div><div lang="id"><span>Bahasa Indonesia</span>sumur umum</div></li><li><div>artesian deep well - shared access with other households (HHS)</div><div lang="id"><span>Bahasa Indonesia</span>sumur umum</div></li><li><div>artesian deep well -access via single village / community sourcepoint</div><div lang="id"><span>Bahasa Indonesia</span>sumur umum</div></li><li><div>spring water, specify</div><div lang="id"><span>Bahasa Indonesia</span>mata air, tentukan</div></li><li><div>river, stream, lake, spring and/or other natural water sources</div><div lang="id"><span>Bahasa Indonesia</span>sungai, tentukan</div></li><li><div>rainwater</div><div lang="id"><span>Bahasa Indonesia</span>air hujan</div></li><li><div>other (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">74</th><td><div>How long does it take to get to your primary water source?</div><div lang="id"><span>Bahasa Indonesia</span>Berapa lama waktu yang diperlukan untuk sampai ke sumber air utama Anda?</div></td><td><ul><li><div>(meters/kilometers)</div></li><li><div>(minutes / hours)</div></li></ul></td></tr>
+<tr><th scope="row">75</th><td><div>How do you get there, on average?</div><div lang="id"><span>Bahasa Indonesia</span>Bagaimana Anda sampai di sana, rata-rata?</div></td><td><ul><li><div>on foot</div><div lang="id"><span>Bahasa Indonesia</span>berjalan kaki</div></li><li><div>on foot, with hand trolley</div><div lang="id"><span>Bahasa Indonesia</span>berjalan kaki, dengan tangan troli</div></li><li><div>bicycle, self-owned</div><div lang="id"><span>Bahasa Indonesia</span>sepeda, milik sendiri</div></li><li><div>bicycle, borrowed</div><div lang="id"><span>Bahasa Indonesia</span>sepeda, dipinjam</div></li><li><div>bicycle, rented / hired</div><div lang="id"><span>Bahasa Indonesia</span>sepeda, menyewa</div></li><li><div>motorbike, self-owned</div><div lang="id"><span>Bahasa Indonesia</span>sepeda motor, milik sendiri</div></li><li><div>motorbike, borrowed</div><div lang="id"><span>Bahasa Indonesia</span>sepeda motor, dipinjam</div></li><li><div>motorbike taxi</div><div lang="id"><span>Bahasa Indonesia</span>ojek</div></li><li><div>car, self-owned</div><div lang="id"><span>Bahasa Indonesia</span>mobil, milik sendiri</div></li><li><div>car, rented / hired</div><div lang="id"><span>Bahasa Indonesia</span>mobil, menyewa</div></li><li><div>van, self-owned</div><div lang="id"><span>Bahasa Indonesia</span>van, milik sendiri</div></li><li><div>van, rented / hired</div><div lang="id"><span>Bahasa Indonesia</span>van, disewa</div></li><li><div>bus, hired</div><div lang="id"><span>Bahasa Indonesia</span>bus, disewa</div></li><li><div>non-motor boats: catamaran</div><div lang="id"><span>Bahasa Indonesia</span>perahu tanpa motor: jukung</div></li><li><div>non-motor boats: small</div><div lang="id"><span>Bahasa Indonesia</span>perahu tanpa motor: kecil</div></li><li><div>non-motor boats: medium</div><div lang="id"><span>Bahasa Indonesia</span>perahu tanpa motor: sedang</div></li><li><div>non-motor boats: large</div><div lang="id"><span>Bahasa Indonesia</span>perahu tanpa motor: besar</div></li><li><div>outboard motor boat</div><div lang="id"><span>Bahasa Indonesia</span>perahu motor tempel</div></li><li><div>onboard motor boat</div><div lang="id"><span>Bahasa Indonesia</span>kapal motor</div></li><li><div>public transportation</div><div lang="id"><span>Bahasa Indonesia</span>transportasi umum</div></li><li><div>others (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">76</th><td><div>How much does it cost to get there, if any?</div></td><td><ul><li><div>no cost</div></li><li><div>(rupiah)</div></li></ul></td></tr>
+<tr><th scope="row">77</th><td><div>For what other purposes do you use water?</div></td><td><ul><li><div>irrigation for agriculture</div></li><li><div>irrigation for plantations</div></li><li><div>water for livestock</div></li></ul></td></tr>
+<tr><th scope="row">78</th><td><div>How much water would you estimate that you consume on average each day?</div></td><td><div>(liters/pails/gallons/tanks)</div></td></tr>
+<tr><th scope="row">79</th><td><div>Have your ever experienced any water shortage?</div></td><td><ul><li><div>yes (duration in month/season)</div><div lang="id"><span>Bahasa Indonesia</span>ya (durasi bulan / musim)</div></li><li><div>yes (duration in days/weeks/months)</div><div lang="id"><span>Bahasa Indonesia</span>ya (durasi dalam beberapa hari / minggu / bulan)</div></li><li><div>no / have not experienced</div><div lang="id"><span>Bahasa Indonesia</span>tidak / belum mengalami</div></li><li><div>cannot recall</div><div lang="id"><span>Bahasa Indonesia</span>tidak ingat</div></li></ul></td></tr>
+<tr><th scope="row">80</th><td><div>How do you find an alternate for water resources?</div></td><td><ul><li><div>never have needed alternative source</div><div lang="id"><span>Bahasa Indonesia</span>pernah diperlukan sumber alternatif</div></li><li><div>look for other water resources (distance / km)</div><div lang="id"><span>Bahasa Indonesia</span>mencari sumber air lainnya (jarak / km)</div></li><li><div>purchase water (cost /liter/pail/gallon/tank etc.)</div><div lang="id"><span>Bahasa Indonesia</span>air pembelian (biaya / liter / pail / galon / tangki dll)</div></li><li><div>use rainwater</div><div lang="id"><span>Bahasa Indonesia</span>menggunakan air hujan</div></li><li><div>others (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+</tbody></table>
+</div>
+
+## Residence / dwelling living conditions
+
+<div role="region">
+<table>
+<caption>English and Bahasa Indonesia follow the recorded language columns. Scroll horizontally on smaller screens.</caption>
+<colgroup><col><col><col></colgroup>
+<thead><tr><th scope="col">Item</th><th scope="col">Question / field</th><th scope="col">Response options and notes</th></tr></thead><tbody>
+<tr><th scope="row">81</th><td><div>What is the main source of fuel for household cooking?</div></td><td><ul><li><div>wood fuel</div><div lang="id"><span>Bahasa Indonesia</span>kayu</div></li><li><div>charcoal</div><div lang="id"><span>Bahasa Indonesia</span>arang</div></li><li><div>coal</div><div lang="id"><span>Bahasa Indonesia</span>batubara</div></li><li><div>kerosene</div><div lang="id"><span>Bahasa Indonesia</span>gas (minyak tanah / kompor minyak tanah)</div></li><li><div>LPG (or bottled gas) -non-subsidy</div><div lang="id"><span>Bahasa Indonesia</span>LPG (atau gas botol) -Non-subsidi</div></li><li><div>LPG (or bottled gas) -subsidized green gas tank</div><div lang="id"><span>Bahasa Indonesia</span>LPG (atau gas botol) -subsidized tangki bensin hijau</div></li><li><div>LPG (or bottled gas) -subsidized blue gas tank</div><div lang="id"><span>Bahasa Indonesia</span>LPG (atau gas botol) -subsidized tangki bensin biru</div></li><li><div>electricity</div><div lang="id"><span>Bahasa Indonesia</span>listrik</div></li><li><div>other (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">82</th><td><div>Are cooking activities conducted indoor?</div></td><td><ul><li><div>yes</div><div lang="id"><span>Bahasa Indonesia</span>ya</div></li><li><div>no</div><div lang="id"><span>Bahasa Indonesia</span>tidak</div></li></ul></td></tr>
+<tr><th scope="row">83</th><td><div>condition of air circulation</div></td><td><ul><li><div><strong>Note:</strong> (filled in based on observation)</div></li><li><div>bad</div><div lang="id"><span>Bahasa Indonesia</span>buruk</div></li><li><div>moderate</div><div lang="id"><span>Bahasa Indonesia</span>moderat</div></li><li><div>good</div><div lang="id"><span>Bahasa Indonesia</span>baik</div></li></ul></td></tr>
+<tr><th scope="row">84</th><td><div>Does the residence / structure / house have adequate ventilation?</div><div lang="id"><span>Bahasa Indonesia</span>Apakah rumah bapak/ibu memiliki ventilasi udara yang cukup memadai?</div></td><td><ul><li><div>yes</div><div lang="id"><span>Bahasa Indonesia</span>ya</div></li><li><div>no</div><div lang="id"><span>Bahasa Indonesia</span>tidak</div></li><li><div>do not know</div><div lang="id"><span>Bahasa Indonesia</span>tidak tahu</div></li></ul></td></tr>
+<tr><th scope="row">85</th><td><div>Type of existing ventilation?</div><div lang="id"><span>Bahasa Indonesia</span>Jika ya, bagaimana kondisi ventilasi rumah yang bapak/ibu tempatin sekarang?</div></td><td><ul><li><div><strong>Note:</strong> (filled in based on observation)</div></li><li><div>window</div><div lang="id"><span>Bahasa Indonesia</span>jendela</div></li><li><div>the open roof</div><div lang="id"><span>Bahasa Indonesia</span>atap terbuka</div></li><li><div>spaces between plaited bamboo/rattan wall</div><div lang="id"><span>Bahasa Indonesia</span>celah-celah dinding kayu (bambu atau rotan)</div></li><li><div>other (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan): .........</div></li></ul></td></tr>
+<tr><th scope="row">86</th><td><div>Condition of lighting/illumination?</div><div lang="id"><span>Bahasa Indonesia</span>“pencahayaan rumah”</div></td><td><ul><li><div><strong>Note:</strong> (filled in based on observation)</div></li><li><div>dark</div><div lang="id"><span>Bahasa Indonesia</span>gelap</div></li><li><div>moderate</div><div lang="id"><span>Bahasa Indonesia</span>moderat</div></li><li><div>bright</div><div lang="id"><span>Bahasa Indonesia</span>cerah</div></li></ul></td></tr>
+<tr><th scope="row">87</th><td><div>Does adequate sunlight get into the house?</div><div lang="id"><span>Bahasa Indonesia</span>Apakah rumah bapak/ibu mendapatkan sinar matahari yang cukup?</div></td><td><ul><li><div>yes</div><div lang="id"><span>Bahasa Indonesia</span>ya</div></li><li><div>no</div><div lang="id"><span>Bahasa Indonesia</span>tidak</div></li><li><div>do not know</div><div lang="id"><span>Bahasa Indonesia</span>tidak tahu</div></li></ul></td></tr>
+<tr><th scope="row">88</th><td><div>What kind of lighting is used? (may give more than one answer)</div><div lang="id"><span>Bahasa Indonesia</span>Jenis penerangan apa yang digunakan?</div></td><td><ul><li><div lang="id"><span>Bahasa Indonesia</span>(may give more than one answer)</div></li><li><div>electricity</div><div lang="id"><span>Bahasa Indonesia</span>listrik</div></li><li><div>oil/petromax</div></li><li><div>oil/kerosene/petromax light</div><div lang="id"><span>Bahasa Indonesia</span>lampu petromax</div><div><strong>Note:</strong> to combine with secondary data or socio-economic survey</div></li><li><div lang="id"><span>Bahasa Indonesia</span>lampu minyak tanah</div></li><li><div>solar cell lamps</div></li><li><div>candle / paraffin</div><div lang="id"><span>Bahasa Indonesia</span>lilin / parafin</div></li><li><div>others (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">89</th><td><div>Is there any difficulty in getting the energy source?</div><div lang="id"><span>Bahasa Indonesia</span>Apakah ada kesulitan dalam mendapatkan sumber energi tersebut?</div></td><td><ul><li><div>(if not, go to qX)</div><div lang="id"><span>Bahasa Indonesia</span>(jika tidak, lanjutkan ke pertanyaan X)</div></li><li><div>yes</div><div lang="id"><span>Bahasa Indonesia</span>ya</div></li><li><div>do not</div><div lang="id"><span>Bahasa Indonesia</span>tidak</div></li><li><div>do not know</div><div lang="id"><span>Bahasa Indonesia</span>tidak tahu</div></li></ul></td></tr>
+<tr><th scope="row">90</th><td><div>If yes, type of difficulties faced in what form?</div><div lang="id"><span>Bahasa Indonesia</span>Jika ya, jenis kesulitan yang dihadapi dalam bentuk apa?</div></td><td></td></tr>
+<tr><th scope="row">91</th><td><div>How the father / mother face difficulties?</div><div lang="id"><span>Bahasa Indonesia</span>Bagaimana bapak/ibu menghadapi kesulitan tersebut?</div></td><td></td></tr>
+<tr><th scope="row">92</th><td><div>Is there electricity in the house/ building?</div></td><td><ul><li><div>if yes, proceed to qX,</div></li><li><div>if not proceed to qY</div></li></ul></td></tr>
+<tr><th scope="row">94</th><td><div>What is the main source of electricity to the dwelling?</div><div lang="id"><span>Bahasa Indonesia</span>sumber energi</div></td><td><ul><li><div><div>main</div><div lang="id"><span>Bahasa Indonesia</span>utama</div></div><div>electric company (name?)</div></li><li><div><div>additional</div><div lang="id"><span>Bahasa Indonesia</span>tambahan</div></div><div>government electricity (PLN) -direct connection</div><div lang="id"><span>Bahasa Indonesia</span>listrik pemerintah (PLN)</div></li><li><div>government electricity (PLN) -connected from neighbours</div><div lang="id"><span>Bahasa Indonesia</span>listrik pemerintah (PLN), yang dihubungkan dari tetangga</div></li><li><div>personal generator</div><div lang="id"><span>Bahasa Indonesia</span>generator pribadi</div></li><li><div>generator, connected from neighbours</div></li><li><div>gas generator</div><div lang="id"><span>Bahasa Indonesia</span>gas generator</div></li><li><div>kerosene generator</div><div lang="id"><span>Bahasa Indonesia</span>minyak tanah</div></li><li><div>solar</div><div lang="id"><span>Bahasa Indonesia</span>Tenaga Surya</div></li><li><div>battery</div></li><li><div lang="id"><span>Bahasa Indonesia</span>obor</div></li><li><div lang="id"><span>Bahasa Indonesia</span>lampu minyak tanah</div></li><li><div>others (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+</tbody></table>
+</div>
+
+## Residence / dwelling structural conditions
+
+<div role="region">
+<table>
+<caption>English and Bahasa Indonesia follow the recorded language columns. Scroll horizontally on smaller screens.</caption>
+<colgroup><col><col><col></colgroup>
+<thead><tr><th scope="col">Item</th><th scope="col">Question / field</th><th scope="col">Response options and notes</th></tr></thead><tbody>
+<tr><th scope="row">95</th><td><div>Does your household own the dwelling in which you are currently living?</div><div lang="id"><span>Bahasa Indonesia</span>Status kepemilikan tempat tinggal / struktur / rumah yang sekarang ditempati?</div></td><td><ul><li><div>yes -personally owned</div><div lang="id"><span>Bahasa Indonesia</span>dimiliki secara pribadi</div></li><li><div>no -rented/contracted</div><div lang="id"><span>Bahasa Indonesia</span>menyewa / kontrak</div></li><li><div>no -boarding with others</div><div lang="id"><span>Bahasa Indonesia</span>asrama dengan orang lain</div></li><li><div>no -living in others’ yard</div><div lang="id"><span>Bahasa Indonesia</span>tinggal di halaman orang lain</div></li></ul></td></tr>
+<tr><th scope="row">96</th><td><div>Permanency of the residence/ structure/ house currently occupied?</div><div lang="id"><span>Bahasa Indonesia</span>Pekerjaan tetap tempat tinggal / struktur / rumah yang sekarang ditempati? // Bagaimana kondisi rumah bapak/ibu?</div></td><td><ul><li><div>permanent</div><div lang="id"><span>Bahasa Indonesia</span>permanen</div></li><li><div>semi permanent</div><div lang="id"><span>Bahasa Indonesia</span>semi permanen</div></li><li><div>shack/temporary shelter</div><div lang="id"><span>Bahasa Indonesia</span>sementara</div></li></ul></td></tr>
+<tr><th scope="row">97</th><td><div>What is the size of the house?</div></td><td><div>(area in m2)</div></td></tr>
+<tr><th scope="row">98</th><td><div>How many rooms does the house have?</div></td><td></td></tr>
+<tr><th scope="row">99</th><td><div>From what materials was the residence / household / structure built?</div><div lang="id"><span>Bahasa Indonesia</span>Dari bahan apa yang kediaman / rumah tangga / struktur dibangun?</div></td><td><ul><li><div><div lang="id"><span>Bahasa Indonesia</span>Apa kondisi fisik dari rumah bapak/ibu?</div></div><div>wooden simple house</div></li><li><div>wooden stilt house</div><div lang="id"><span>Bahasa Indonesia</span>(rumah panggung)</div></li><li><div>brick</div></li><li><div>concrete</div></li><li><div>other (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">100</th><td><div>What is the wall material for your house?</div></td><td></td></tr>
+<tr><th scope="row">101</th><td><div>Roof typed of occupied house?</div><div lang="id"><span>Bahasa Indonesia</span>Bagaimana kondisi atap rumah bapak/ibu?</div></td><td><ul><li><div><strong>Note:</strong> (filled in based on observation)</div></li><li><div>thatched roof</div><div lang="id"><span>Bahasa Indonesia</span>atap rumbia/alang-alang</div></li><li><div>shingle roof</div><div lang="id"><span>Bahasa Indonesia</span>atap sirap - ulin</div></li><li><div>tile</div><div lang="id"><span>Bahasa Indonesia</span>genteng</div></li><li><div>pottery</div><div lang="id"><span>Bahasa Indonesia</span>tembikar</div></li><li><div>zinc</div><div lang="id"><span>Bahasa Indonesia</span>seng</div></li><li><div>galvanized corrugated roof</div></li><li><div>asbestos</div><div lang="id"><span>Bahasa Indonesia</span>asbes</div></li><li><div>asbestos corrugated roof</div></li><li><div>wood/plywood</div><div lang="id"><span>Bahasa Indonesia</span>kayu/triplek</div></li><li><div>other (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">102</th><td><div>Floor typed of occupied house (filled in based on observation)</div><div lang="id"><span>Bahasa Indonesia</span>Bagaimana kondisi lantai rumah bapak/ibu?</div></td><td><ul><li><div>hard soil</div><div lang="id"><span>Bahasa Indonesia</span>tanah keras (lantai tanah)</div></li><li><div>plywood</div><div lang="id"><span>Bahasa Indonesia</span>triplek</div></li><li><div>wood</div><div lang="id"><span>Bahasa Indonesia</span>kayu</div></li><li><div>cemented floor</div><div lang="id"><span>Bahasa Indonesia</span>semen</div></li><li><div>tile/ceramic tile (lantai ubin)</div><div lang="id"><span>Bahasa Indonesia</span>ubin/keramik (lantai ubin)</div></li><li><div>others (specify)</div><div lang="id"><span>Bahasa Indonesia</span>lainnya (sebutkan)</div></li></ul></td></tr>
+<tr><th scope="row">103</th><td><div>What are the characteristics of traditional housing?</div></td><td></td></tr>
+<tr><th scope="row">104</th><td><div>What materials are commonly used in creating shelters?</div><div lang="id"><span>Bahasa Indonesia</span>Bahan apa yang lazim digunakan dalam membangun bivak?</div></td><td></td></tr>
+<tr><th scope="row">105</th><td><div>Are any building materials hard to come by?</div><div lang="id"><span>Bahasa Indonesia</span>Apakah ada bahan bangunan yang sulit diperoleh?</div></td><td></td></tr>
+<tr><th scope="row">106</th><td><div>What is the average value for different types of houses in this area?</div></td><td></td></tr>
+<tr><th scope="row">107</th><td><div>Do you estimate there is an active market for renting houses in this area?</div></td><td></td></tr>
+<tr><th scope="row">108</th><td><div>Can you please help us try to estimate the rent different house types in this area?</div></td><td></td></tr>
+<tr><th scope="row">109</th><td><div>Can you estimate the rent for a single room?</div></td><td></td></tr>
+</tbody></table>
+</div>
+
+## Sanitation and personal hygene
+
+<div role="region">
+<table>
+<caption>English and Bahasa Indonesia follow the recorded language columns. Scroll horizontally on smaller screens.</caption>
+<colgroup><col><col><col></colgroup>
+<thead><tr><th scope="col">Item</th><th scope="col">Question / field</th><th scope="col">Response options and notes</th></tr></thead><tbody>
+<tr><th scope="row">110</th><td><div>What facilities does your family use for bathing?</div></td><td><ul><li><div><div>season:</div></div><div>bucket, in own home</div></li><li><div><div>dry</div></div><div>bucket, in neighbour's home</div></li><li><div><div>rainy</div></div><div>personal bath, indoors</div></li><li><div>personal bath, outdoors</div></li><li><div>neighbours’ bath, indoors</div></li><li><div>neighbours’ bath, outdoors</div></li><li><div>public MCK (bathing, washing &amp; latrine)</div></li><li><div>river</div></li><li><div>mangrove</div></li><li><div>ocean</div></li><li><div>other (specify)</div></li></ul></td></tr>
+<tr><th scope="row">111</th><td><div>What kind of toilet facility does the household mainly use?</div></td><td><ul><li><div><div>season:</div></div><div>no toilet</div></li><li><div><div>dry</div></div><div>bucket, in own home</div></li><li><div><div>rainy</div></div><div>bucket, in neighbour's home</div></li><li><div>personal water-flush latrine, indoors</div></li><li><div>personal water-flush latrine, outdoors</div></li><li><div>personal pit latrine, outdoors</div></li><li><div>neighbours’ water-flush latrine, indoors</div></li><li><div>neighbours’ water-flush latrine, outdoors</div></li><li><div>neighbours’ pit latrine, outdoors</div></li><li><div>public / community closed pit latrine (shared)</div></li><li><div>public / community open pit latrine (shared)</div></li><li><div>public / community MCK (bathing, washing &amp; latrine)</div></li><li><div>open yard</div></li><li><div>in the forest</div></li><li><div>in a river</div></li><li><div>in a mangrove</div></li><li><div>in the ocean</div></li><li><div>others (specify)</div></li></ul></td></tr>
+<tr><th scope="row">112</th><td><div>Disposal of bathing/cleaning wastewater</div></td><td><ul><li><div>in the forest</div></li><li><div>seep on ground</div></li><li><div>to gutter near house</div></li><li><div>to pond near house</div></li><li><div>in the river (specify)</div></li><li><div>mangrove</div></li><li><div>ocean</div></li><li><div>storage cesspool (cubluk)</div></li><li><div>septic tank</div></li><li><div>other (specify)</div></li></ul></td></tr>
+<tr><th scope="row">113</th><td><div>How do you mainly dispose of household solid waste/ garbage (e.g. food/kitchen/domestic waste)</div></td><td><ul><li><div>landfill near house, burnt when pile up</div></li><li><div>landfill near house, pick up by municipal waste service</div></li><li><div>collected by village/ LGU</div></li><li><div>compost</div></li><li><div>burn</div></li><li><div>bury in the ground</div></li><li><div>throw in the river</div></li><li><div>throw to open yard</div></li><li><div>other (specify)</div></li></ul></td></tr>
+</tbody></table>
+</div>
+
+## Environmental health and security
+
+<div role="region">
+<table>
+<caption>English and Bahasa Indonesia follow the recorded language columns. Scroll horizontally on smaller screens.</caption>
+<colgroup><col><col><col></colgroup>
+<thead><tr><th scope="col">Item</th><th scope="col">Question / field</th><th scope="col">Response options and notes</th></tr></thead><tbody>
+<tr><th scope="row">114</th><td><div>What is your perception of the quality/health of the environment around your house?</div></td><td><ul><li><div>good</div><div lang="id"><span>Bahasa Indonesia</span>baik</div></li><li><div>moderate</div><div lang="id"><span>Bahasa Indonesia</span>moderat</div></li><li><div>bad / poor</div><div lang="id"><span>Bahasa Indonesia</span>buruk / miskin</div></li></ul></td></tr>
+<tr><th scope="row">115</th><td><div>How many traffic accidents, spills, releases or injuries have there been in the last 12 months?</div></td><td></td></tr>
+<tr><th scope="row">116</th><td><div>What potentially hazardous materials is the community currently exposed to in the area?</div></td><td></td></tr>
+</tbody></table>
+</div>
+
+## Source
+
+[Questionnaire working file](https://github.com/aaronkyle/social-development/blob/6874ccb1ddd81ae5777934682c99624ea8713616/thematic-issues/social-impact-assessment/baseline-surveys/survey-form_living-conditions.md) in the versioned project survey collection.

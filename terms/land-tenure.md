@@ -4,9 +4,26 @@ date: 2005-10-13 10:16
 category: terminology
 tags:
 slug: land-tenure
-summary: "" 
+summary: "Land tenure is the set of formal and customary arrangements governing rights to access, use, control and transfer land and related resources, together with the responsibilities and constraints attached to those rights"
 status: draft
 ---
+
+# Land tenure
+
+## Definition
+
+Land tenure is the set of formal and customary arrangements governing rights to access, use, control and transfer land and related resources, together with the responsibilities and constraints attached to those rights; several interests may coexist over the same area.
+
+## Sources
+
+<span id="source-land-tenure-fao"></span>Food and Agriculture Organization of the United Nations. 2002. “[3. What Is Land Tenure?](https://www.fao.org/4/y4307e/y4307e05.htm)” In *Land Tenure and Rural Development*. FAO Land Tenure Studies 3. Rome: Food and Agriculture Organization.
+
+Wikipedia contributors. n.d. “[Land Tenure](https://en.wikipedia.org/wiki/Land_tenure).” *Wikipedia*.
+
+[Sources: edition-specific wording and document records](https://applied-anthro.com/terms/land-tenure.html#sources).
+
+<details>
+<summary>Earlier wording and discussion</summary>
 
 Land tenure is an institution, i.e., rules invented by societies to regulate behaviour. Rules of tenure define how property rights to land are to be allocated within societies. They define how access is granted to rights to use, control, and transfer land, as well as associated responsibilities and restraints. In most countries of the Pacific islands customary land remains the dominant land tenure form.[REF](# "Wikipedia")
 
@@ -61,3 +78,4 @@ There is a great variety of modes of land ownership and tenure:
 
 In addition, there are various forms of collective ownership, which typically take either the form of membership in a cooperative, or shares in a corporation, which owns the land (typically by fee simple, but possibly under other arrangements). There are also various hybrids; in many communist states, government ownership of most agricultural land has combined in various ways with tenure for farming collectives.
 
+</details>

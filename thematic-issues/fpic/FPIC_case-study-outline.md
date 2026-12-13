@@ -1,7 +1,6 @@
 ## FPIC Case Study Outline
 
 
-
 ### General Project Context
 
 * Context about project location, including salient national and regional issues relevant to community engagement

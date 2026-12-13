@@ -1,27 +1,26 @@
 # IFC Implementation Resources
 
-<p>&nbsp;</p>
 
 ## Good Practice Notes & Handbooks
 
-The [IFC resource catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_ifc.html) brings these and other publications together. Keep the policy edition separate from the date of implementation guidance: the 2023 resettlement handbook explains practice under PS5; it is not a new edition of that Performance Standard.
+The [IFC policy discussion](../social-policy/social-policy_ifc.md) sets out the policy context. The [IFC resource catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_ifc.html) brings these and other publications together. Keep the policy edition separate from the date of implementation guidance: the 2023 resettlement handbook explains practice under PS5; it is not a new edition of that Performance Standard.
 
-* [Good Practice Handbook: Land Acquisition and Involuntary Resettlement](https://www.ifc.org/en/insights-reports/2023/handbook-land-acquisition-and-involuntary-resettlement) (2023). Covers planning, compensation, livelihood restoration, implementation, and monitoring. The 2002 handbook below remains a separate historical publication.
+* International Finance Corporation (IFC). (2023). [*Good Practice Handbook: Land Acquisition and Involuntary Resettlement*](https://www.ifc.org/en/insights-reports/2023/handbook-land-acquisition-and-involuntary-resettlement). The 2002 resettlement action planning handbook below remains a separate historical publication.
 
-* [Stakeholder Engagement: A Good Practice Handbook for Companies Doing Business in Emerging Markets](https://www.ifc.org/en/insights-reports/2000/publications-handbook-stakeholderengagement--wci--1319577185063 "original URL: http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_StakeholderEngagement_Full/$FILE/IFC_StakeholderEngagement.pdf")
-* [Handbook on Stakeholder Engagement](https://www.ifc.org/en/insights-reports/2000/publications-handbook-stakeholderengagement--wci--1319577185063 "original URL: http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_Handbook_StakeholderEngagement")
-* [Handbook on Doing Better Business through Effective Public Consultation](https://www.ifc.org/en/insights-reports/1990/publications-handbook-doingbetterbusiness--wci--1319576642349 "original URL:http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_Handbook_DoingBetterBusiness")
-* [Good Practice Note on Non-Discrimination and Equal Opportunity](https://www.ifc.org/en/insights-reports/2000/publications-gpn-nondiscrimination "original URL: http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_GPN_NonDiscrimination")
-* [Good Practice Note: Managing Contractors' Environmental and Social Performance](https://www.ifc.org/en/insights-reports/2017/publications-gpn-escontractormanagement)
-* [Good Practice Note on Managing Retrenchment](https://www.ifc.org/en/insights-reports/2000/publications-gpn-retrenchment "original URL: http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_GPN_Retrenchment")
-* [Handbook on Preparing a Resettlement Action Plan](https://documents1.worldbank.org/curated/ru/492791468153884773/pdf/246740PUB0REPL020020Box12600PUBLIC0.pdf "original URl: http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_Handbook_RAP")
-* [Cumulative Impact Assessment and Management : Guidance for the Private Sector in Emerging Markets](https://openknowledge.worldbank.org/handle/10986/17842) | [PDF](https://openknowledge.worldbank.org/bitstream/handle/10986/17842/864920WP0IFC0G0IC00Department0CESPQ.pdf?sequence=1&isAllowed=y)
-* [Projects and People: A Handbook for Addressing Project-Induced In-Migration (2009)](https://www.ifc.org/en/insights-reports/2011/handbook-for-addressing-project-induced-in-migration "original URL: http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_Handbook_Inmigration") [[PDF]](http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/rep_influx_full.pdf/$FILE/Influx_Full.pdf)
-* [ESMS Implementation Handbook](https://www.ifc.org/content/dam/ifc/doc/mgrt/esms-handbook-general-v21.pdf "original URL: https://www.ifc.org/wps/wcm/connect/22dc7500483774689335f7299ede9589/ESMS+Handbook+General+v2.1.pdf?MOD=AJPERES")
-* [Good Practice Note: IFC Life and Fire Safety: Hospitals](https://www.ifc.org/en/insights-reports/2017/publications-gpn-lfs-hospitals)
-* [Good Practice Note: IFC Life and Fire Safety: Hotels](https://www.ifc.org/en/insights-reports/2017/publications-gpn-lfs-hotels)
-* [Good Practice Note: Environmental, Health, and Safety Approaches for Hydropower Projects](https://www.ifc.org/en/insights-reports/2018/publications-gpn-ehshydropwer)
-* [Good Practice Handbook on Environmental Flows for Hydropower Projects](https://www.ifc.org/en/insights-reports/2018/publications-handbook-eflows)
+* IFC. (2007). [*Stakeholder Engagement: A Good Practice Handbook for Companies Doing Business in Emerging Markets*](https://www.ifc.org/en/insights-reports/2000/publications-handbook-stakeholderengagement--wci--1319577185063).
+
+* IFC. (1998). [*Doing Better Business through Effective Public Consultation and Disclosure: A Good Practice Manual*](https://www.ifc.org/en/insights-reports/1990/publications-handbook-doingbetterbusiness--wci--1319576642349).
+* IFC. (2006, January). [*Non-Discrimination and Equal Opportunity*](https://www.ifc.org/en/insights-reports/2000/publications-gpn-nondiscrimination). Good Practice Note 5.
+* IFC. (2017). [*Managing Contractors’ Environmental and Social Performance*](https://www.ifc.org/en/insights-reports/2017/publications-gpn-escontractormanagement). Good Practice Note.
+* IFC. (2005, August). [*Managing Retrenchment*](https://www.ifc.org/en/insights-reports/2000/publications-gpn-retrenchment). Good Practice Note 4.
+* IFC. (2002). [*Handbook for Preparing a Resettlement Action Plan*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/492791468153884773).
+* IFC. (2013). [*Cumulative Impact Assessment and Management: Guidance for the Private Sector in Emerging Markets*](https://www.ifc.org/content/dam/ifc/doc/mgrt/ifc-goodpracticehandbook-cumulativeimpactassessment.pdf). Good Practice Handbook (PDF).
+* IFC. (2009). [*Projects and People: A Handbook for Addressing Project-Induced In-Migration*](https://www.ifc.org/en/insights-reports/2011/handbook-for-addressing-project-induced-in-migration).
+
+* IFC. (2017). [*IFC Life and Fire Safety: Hospitals*](https://www.ifc.org/en/insights-reports/2017/publications-gpn-lfs-hospitals). Good Practice Note.
+* IFC. (2017). [*IFC Life and Fire Safety: Hotels*](https://www.ifc.org/en/insights-reports/2017/publications-gpn-lfs-hotels). Good Practice Note.
+* IFC. (2018). [*Environmental, Health, and Safety Approaches for Hydropower Projects*](https://www.ifc.org/en/insights-reports/2018/publications-gpn-ehshydropwer). Good Practice Note.
+* IFC. (2018). [*Good Practice Handbook on Environmental Flows for Hydropower Projects*](https://www.ifc.org/en/insights-reports/2018/publications-handbook-eflows).
 
 <!--* [Doing Better Business through Effective Public Consultation and Disclosure](http://www.ifc.org/ifcext/enviro.nsf/AttachmentsByTitle/p_pubconsult/$FILE/PublicConsultation.pdf)-->
 
@@ -136,15 +135,21 @@ This Good Practice Note supports the private sector in the fight against modern 
 
 -->
 
+* IFC. (2017). [*Use of Security Forces: Assessing and Managing Risks and Impacts*](https://www.ifc.org/en/insights-reports/2017/publications-handbook-securityforces). Good Practice Handbook.
+
+* IFC, EBRD, & CDC Group. (2020). [*Addressing Gender-Based Violence and Harassment: Emerging Good Practice for the Private Sector*](https://www.ifc.org/en/insights-reports/2020/publications-gpn-addressinggbvh).
+
+* IFC. (2025). [*Addressing Child Safeguarding in the Private Sector*](https://www.ifc.org/en/insights-reports/2025/addressing-child-safeguarding-in-the-private-sector).
+
 ## Implementation Guides
 
 
-* [Doing Better Business through Effective Public Consultation and Disclosure](https://www.ifc.org/en/insights-reports/1990/publications-handbook-doingbetterbusiness--wci--1319576642349 "original URL: http://www.ifc.org/ifcext/enviro.nsf/AttachmentsByTitle/p_pubconsult/$FILE/PublicConsultation.pdf")
-* [Addressing Grievances from Project-Affected Communities: Guidance for Projects and Companies on Designing Grievance Mechanisms](https://www.ifc.org/en/insights-reports/2000/publications-gpn-grievances "original URL: http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_GrievanceMechanisms/$FILE/IFC+Grievance+Mechanisms.pdf")
-* [Workers' Accommodation: Processes and Standards](https://www.ifc.org/en/insights-reports/2000/publications-gpn-workersaccommodation "original URL: http://www.ifc.org/ifcext/sustainability.nsf/Content/Publications_GPN_WorkersAccommodation")
-* [Labor Toolkit: A Practical Screening and Due Diligence Tool for Project Review](https://web.archive.org/web/20110810020910/http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_LaborToolkit/$FILE/Labor+Toolkit.pdf "original URL: http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_LaborToolkit/$FILE/Labor+Toolkit.pdf")
-* [Environmental and Social Management System (ESMS) Implementation Handbook - GENERAL](https://www.ifc.org/en/insights-reports/2015/publications-handbook-esms-general)
-* [ESMS Self-Assessment and Improvement Guide](https://www.ifc.org/content/dam/ifc/doc/mgrt/esms-self-assessment-v23-en.pdf "original URL: https://www.ifc.org/wps/wcm/connect/e44e08004a5a44c58a0ecf9c54e94b00/ESMS+Self+Assessment+v2.3+EN.pdf?MOD=AJPERES") | [*.XLSX](https://www.ifc.org/content/dam/ifc/doc/2010/esms-self-assessment-en.xlsx)
+* IFC. (2009, September). [*Addressing Grievances from Project-Affected Communities: Guidance for Projects and Companies on Designing Grievance Mechanisms*](https://www.ifc.org/en/insights-reports/2000/publications-gpn-grievances). Good Practice Note 7.
+* IFC & European Bank for Reconstruction and Development (EBRD). (2009). [*Workers’ Accommodation: Processes and Standards*](https://www.ifc.org/en/insights-reports/2000/publications-gpn-workersaccommodation). Guidance Note.
+* IFC. (2008, September). [*Labor Toolkit: A Practical Screening and Due Diligence Tool for Project Review*](https://web.archive.org/web/20110810020910/http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_LaborToolkit/$FILE/Labor+Toolkit.pdf). Version 2. Historical archived reference, captured 10 August 2011.
+* IFC. (2015). [*Environmental and Social Management System Implementation Handbook: General*](https://www.ifc.org/en/insights-reports/2015/publications-handbook-esms-general). Version 2.1 (November 2015); the publisher page also links sector handbooks and translated editions.
+* IFC. (2025). [*ESMS Self-Assessment and Improvement Guide*](https://www.ifc.org/content/dam/ifc/doc/2025/esms-self-assessment-en-2025.xlsx). Updated workbook (Excel). Earlier edition: version 2.3 (October 2015).
+* IFC. (2025, August). [*Environmental and Social Management System Toolkit: General*](https://www.ifc.org/content/dam/ifc/doc/2025/esms-toolkit-general-2025.pdf). Updated toolkit (PDF). Earlier [2015 edition, World Bank repository record](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/794121486383424061).
 
 <!--
 * [Addressing Grievances from Project-Affected Communities: Guidance for Projects and Companies on Designing Grievance Mechanisms](http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_GrievanceMechanisms/$FILE/IFC+Grievance+Mechanisms.pdf)
@@ -177,7 +182,7 @@ The ESMS Implementation Handbook is for firms who wish to implement a management
 
 ## Industry Standards
 
-* [Environmental, Health, and Safety Guidelines](https://www.ifc.org/en/insights-reports/2000/general-environmental-health-and-safety-guidelines "original URL: http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines") <!--| [русский](http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines_Russian) | [简体中文](http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines_Chinese)-->
+* World Bank Group. (2007; sector editions vary). [*Environmental, Health, and Safety Guidelines*](https://www.ifc.org/en/insights-reports/2000/general-environmental-health-and-safety-guidelines). General Guidelines and industry-sector guidance hosted by IFC; check the date of the applicable sector document.<!--| [русский](http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines_Russian) | [简体中文](http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines_Chinese)-->
 
 <!--
 * [IFC Guide to Human Rights Impact Assessment and Management (online tool)](http://www.guidetohriam.org/welcome) [(alt link; short PDF intro)](http://www.guidetohriam.org/app/images/documents/Guide%20to%20HRIAM%20booklet%20English.pdf)
@@ -186,14 +191,16 @@ The ESMS Implementation Handbook is for firms who wish to implement a management
 
 ## Briefing Notes
 
-* [BRIEF: Community Engagement Strategies](https://openknowledge.worldbank.org/handle/10986/29473) | [PDF](https://openknowledge.worldbank.org/bitstream/handle/10986/29473/124290-BRI-PUBLIC-KN15.pdf?sequence=1&isAllowed=y)
+* IFC. (2018). [*Community Engagement Strategies*](https://openknowledge.worldbank.org/handle/10986/29473). IFC SME Ventures Knowledge Note 15.
 
 
 ## Additional Resources
 
-* [ESG RESOURCES FOR COMPANIES](https://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/sustainability-at-ifc/company-resources/tools+for+clients)
-* [ESMS Toolkit - General](https://www.ifc.org/content/dam/ifc/doc/mgrt/esms-toolkit-general.pdf "original URL: https://www.ifc.org/wps/wcm/connect/38089d8048377ccb9384f7299ede9589/ESMS_Toolkit_General.pdf?MOD=AJPERES")
-* [IFC Sustainability Webinar Series](https://www.youtube.com/playlist?list=PLGBe_3fRx1V6OTdsmx2BhMrWLZJVYLG5B)
+* Office of the Compliance Advisor Ombudsman (CAO). (2026). [*Labor and Working Conditions: Insights from CAO Cases*](https://www.cao-ombudsman.org/resource/labor-and-working-conditions-insights-cao-cases). Cross-case lessons from the IFC/MIGA accountability mechanism.
+
+* IFC. (n.d.). [*ESG Knowledge, Resources & Tools*](https://www.ifc.org/en/what-we-do/sector-expertise/sustainability/tools-for-clients). Online tools and guidance collection.
+
+* IFC. (n.d.). [*IFC Sustainability Webinar Series*](https://www.youtube.com/playlist?list=PLGBe_3fRx1V6OTdsmx2BhMrWLZJVYLG5B). Video collection.
 
 <!-- | Français | Español | Português | Türkçe | русский | 简体中文 | عربي
 The ESMS Toolkit - General provides tools — checklists, templates, and forms — to help you implement your ESMS improvement plan.
@@ -235,7 +242,6 @@ Resources for Financial Institutions
 <!--
 * [Free Prior Informed Consultation](http://www.ifc.org/wps/wcm/connect/1ab9f60048855b56889cda6a6515bb18/FPIC.pdf?MOD=AJPERES&attachment=true&id=1322807873478)
 -->
-
 
 
 <!--

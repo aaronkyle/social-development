@@ -1,8 +1,7 @@
 # ADB Implementation Resources
 
-ADB's [Environmental and Social Framework](https://www.adb.org/documents/environmental-social-framework) took effect on 1 January 2026, with [transition arrangements](https://www.adb.org/who-we-are/environmental-social-requirements/environmental-social-framework/faqs) for operations governed by the 2009 Safeguard Policy Statement. The earlier handbooks below retain their dates and framework context; do not assume that an SPS sourcebook describes the ESF requirements. The [ADB resource catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_adb.html) supports thematic and edition-based source review.
+ADB's [Environmental and Social Framework](https://www.adb.org/documents/environmental-social-framework) took effect on 1 January 2026, with [transition arrangements](https://www.adb.org/who-we-are/environmental-social-requirements/environmental-social-framework/faqs) for operations governed by the 2009 Safeguard Policy Statement. The earlier handbooks below retain their dates and framework context; do not assume that an SPS sourcebook describes the ESF requirements. See the [ADB policy discussion](../social-policy/social-policy_adb.md) for framework context. The [ADB resource catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_adb.html) supports thematic and edition-based source review.
 
-<p>&nbsp;</p>
 
 <!--
 *NOTE:* These documents are no longer available at the given links
@@ -21,17 +20,19 @@ Indigenous Peoples [[PDF]](http://www.adb.org/Documents/Guidelines/IndigenousPeo
 
 ### Handbooks & Implementation Guides
 
-* [ADB Environmental Assessment Guidelines](https://www.adb.org/documents/adb-environmental-assessment-guidelines) (2003) <!--[[PDF]](http://www.adb.org/documents/guidelines/environmental_assessment/)-->
-* [Environment Safeguards: A Good Practice Sourcebook (Draft Working Document)](https://www.adb.org/documents/environment-safeguards-good-practice-sourcebook) (2012)
-* [Handbook on Resettlement: A Guide to Good Practice](https://www.adb.org/documents/handbook-resettlement-guide-good-practice) (1998)
-* [Involuntary Resettlement Safeguards: A Planning and Implementation Good Practice Sourcebook (Draft Working Document)](https://www.adb.org/documents/involuntary-resettlement-safeguards-planning-and-implementation-good-practice-sourcebook-d) (2012)
-* [Indigenous Peoples Safeguards: A Planning and Implementation Good Practice Sourcebook (Draft Working Document)](https://www.adb.org/documents/indigenous-peoples-safeguards-planning-and-implementation-good-practice-sourcebook) (2013)
-* [Handbook on Poverty and Social Analysis: A Working Document](https://www.adb.org/documents/handbook-poverty-and-social-analysis-working-document) (2012)
-* [Strengthening Participation for Development Results: An Asian Development Bank Guide to Participation](https://www.adb.org/documents/strengthening-participation-development-results-asian-development-bank-guide-participation) (2012)
-* [Guidance Note: Poverty and Social Dimensions of Urban Projects](https://www.adb.org/documents/guidance-note-poverty-and-social-dimensions-urban-projects)
-* [Implementation Notes on Public Consultation and Disclosure](# "Public_Consultation_Information_Disclosure.pdf")
-* [Impact Evaluation of Development Interventions: A Practical Guide](https://www.adb.org/publications/impact-evaluation-development-interventions-practical-guide) (2017) <!--| [PDF](https://www.adb.org/sites/default/files/publication/392376/impact-evaluation-development-interventions-guide.pdf)-->
-* [Guidelines for Preparing a Design and Monitoring Framework](https://www.adb.org/sites/default/files/institutional-document/32509/guidelines-preparing-dmf.pdf)
+* ADB. (n.d.). [*Environmental and Social Standards (ESSs): Guidance Notes*](https://www.adb.org/documents/series/environmental-social-standards-ess-guidance-notes). Collection of working guidance notes for the ESF; consult each note for its date and revision.
+
+* ADB. (2003). [*ADB Environmental Assessment Guidelines*](https://www.adb.org/documents/adb-environmental-assessment-guidelines).<!--[[PDF]](http://www.adb.org/documents/guidelines/environmental_assessment/)-->
+* ADB. (2012, December). [*Environment Safeguards: A Good Practice Sourcebook*](https://www.adb.org/documents/environment-safeguards-good-practice-sourcebook). Draft working document; accompanies the 2009 Safeguard Policy Statement.
+* ADB. (1998). [*Handbook on Resettlement: A Guide to Good Practice*](https://www.adb.org/documents/handbook-resettlement-guide-good-practice).
+* ADB. (2012, November). [*Involuntary Resettlement Safeguards: A Planning and Implementation Good Practice Sourcebook*](https://www.adb.org/documents/involuntary-resettlement-safeguards-planning-and-implementation-good-practice-sourcebook-d). Draft working document; accompanies the 2009 Safeguard Policy Statement.
+* ADB. (2013, June). [*Indigenous Peoples Safeguards: A Planning and Implementation Good Practice Sourcebook*](https://www.adb.org/documents/indigenous-peoples-safeguards-planning-and-implementation-good-practice-sourcebook). Revised draft working document; accompanies the 2009 Safeguard Policy Statement.
+* ADB. (2012). [*Handbook on Poverty and Social Analysis: A Working Document*](https://www.adb.org/documents/handbook-poverty-and-social-analysis-working-document).
+* ADB. (2012). [*Strengthening Participation for Development Results: An Asian Development Bank Guide to Participation*](https://www.adb.org/documents/strengthening-participation-development-results-asian-development-bank-guide-participation).
+* ADB. (2014). [*Guidance Note: Poverty and Social Dimensions of Urban Projects*](https://www.adb.org/documents/guidance-note-poverty-and-social-dimensions-urban-projects).
+* ADB. (n.d.). *Implementation Notes on Public Consultation and Disclosure*. Reference retained from the original list; publication identity and link remain unresolved.
+* White, H., & Raitzer, D. A. (2017). [*Impact Evaluation of Development Interventions: A Practical Guide*](https://www.adb.org/publications/impact-evaluation-development-interventions-practical-guide). Manila: ADB.<!--| [PDF](https://www.adb.org/sites/default/files/publication/392376/impact-evaluation-development-interventions-guide.pdf)-->
+* ADB. (2020, October). [*Guidelines for Preparing and Using a Design and Monitoring Framework: Sovereign Operations and Technical Assistance*](https://www.adb.org/documents/guidelines-preparing-design-and-monitoring-framework).
 
 <!--
 *NOTE:* These documents are no longer available at the given links
@@ -72,20 +73,21 @@ Indigenous Peoples [[PDF]](http://www.adb.org/Documents/Guidelines/IndigenousPeo
 * [Public_Consultation_Information_Disclosure.pdf Implementation Notes on Public Consultation and Disclosure](http://www.adb.org/documents/guidelines/environmental_assessment/)
 -->
 
-<h3 id="evaluation-tools">Evaluation Tools</h3>
-<ul>
-<li>Rapid Environment Assessment checklists for many different sectors are available <a href="https://web.archive.org/web/20120120095356/http://www.adb.org/Documents/Guidelines/Environmental_Assessment/eaguidelines002.asp" title="original URL: http://www.adb.org/documents/Guidelines/Environmental_Assessment/eaguidelines002.asp">here</a>.</li>
-</ul>
+### Evaluation Tools
 
-_See also:_
+* ADB. (n.d.). [*Rapid Environmental Assessment Checklists*](https://web.archive.org/web/20120120095356/http://www.adb.org/Documents/Guidelines/Environmental_Assessment/eaguidelines002.asp). Archived collection, captured 20 January 2012; earlier environmental assessment tools.
 
-* [Gender Checklists and Toolkits in Sector Work](https://web.archive.org/web/20191114002817/https://www.adb.org/themes/gender/checklists-toolkits "original URL: https://www.adb.org/themes/gender/checklists-toolkits")
-* [Tool Kit on Gender Equality Results and Indicators](https://www.adb.org/documents/tool-kit-gender-equality-results-and-indicators)
 
-<h3 id="case-studies">Case Studies</h3>
-<ul>
-<li><a href="https://web.archive.org/web/20110313055746/http://www.adb.org/Documents/Books/Fostering-Public-Participation/fostering-public-participation.pdf" title="original URL: http://www.adb.org/Documents/Books/Fostering-Public-Participation/fostering-public-participation.pdf">Fostering Public Participation in Budget-making: Case studies from Indonesia, Marshall Islands and Pakistan</a> (2006)</li>
-</ul>
+Related checklists and indicators:
+
+
+* ADB. (n.d.). [*Gender Checklists and Toolkits in Sector Work*](https://web.archive.org/web/20191114002817/https://www.adb.org/themes/gender/checklists-toolkits). Archived collection, captured 14 November 2019.
+* ADB & Australian Aid. (2013). [*Tool Kit on Gender Equality Results and Indicators*](https://www.adb.org/documents/tool-kit-gender-equality-results-and-indicators). Manila: ADB.
+
+### Case Studies
+
+* Ahmad, R., & Weiser, E. T. (Eds.). (2006). [*Fostering Public Participation in Budget-making: Case Studies from Indonesia, Marshall Islands, and Pakistan*](https://www.adb.org/publications/fostering-public-participation-budget-making-case-studies-indonesia-marshall-islands). ADB and The Asia Foundation.
+
 
 
 <!--

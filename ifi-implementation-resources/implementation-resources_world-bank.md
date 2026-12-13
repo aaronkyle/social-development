@@ -1,27 +1,27 @@
 # World Bank Implementation Resources
 
-<p>&nbsp;</p>
+
 <!--
 ### Project categorization forms
 -->
 
 ## Handbooks / Sourcebooks / Toolkits
 
-The Bank's [ESF resources](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources) include borrower Guidance Notes, good practice notes, and templates. These support implementation; they are not themselves World Bank policy. Keep that distinction when reading the historical sourcebooks below. The [website catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_world-bank.html) provides a wider source register.
+The Bank's [ESF resources](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources) include borrower Guidance Notes, good practice notes, and templates. These support implementation; they are not themselves World Bank policy. Keep that distinction when reading the historical sourcebooks below. The [World Bank policy discussion](../social-policy/social-policy_world-bank.md) provides the policy context. The [website catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_world-bank.html) provides a wider source register.
 
-* [Handbook on Poverty and Inequality](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/488081468157174849/handbook-on-poverty-and-inequality "original URL: http://siteresources.worldbank.org/INTPA/Resources/429966-1259774805724/Poverty_Inequality_Handbook_FrontMatter.pdf")
-    - [Poverty Reduction Strategy Papers (PRSP) Sourcebook — historical website](https://web.archive.org/web/20100616071820/http://web.worldbank.org/WBSITE/EXTERNAL/TOPICS/EXTPOVERTY/EXTPRS/0,,contentMDK:20175742~pagePK:210058~piPK:210062~theSitePK:384201,00.html "original URL: http://go.worldbank.org/3I8LYLXO80")<!-- - *[printable versions of the sourcebook chapters](http://web.worldbank.org/WBSITE/EXTERNAL/TOPICS/EXTPOVERTY/EXTPRS/0,,contentMDK:22404376~pagePK:210058~piPK:210062~theSitePK:384201~isCURL:Y,00.html) -->
-    - Jeni Klugman, ed. (2002), *A Sourcebook for Poverty Reduction Strategies*: [Volume 1, Core Techniques and Cross-Cutting Issues (PDF)](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf) and [Volume 2, Macroeconomic and Sectoral Approaches (PDF)](https://documents1.worldbank.org/curated/en/681651468147315119/pdf/298000v-2.pdf). These published volumes remain distinct from earlier working chapters and archived web editions.
-* [Social Accountability Sourcebook](https://web.archive.org/web/20160331010810/http://www.worldbank.org/socialaccountability_sourcebook/ "original URL: http://www.worldbank.org/socialaccountability_sourcebook/")<!--- *[printable versions of the sourcebook chapters](http://www.worldbank.org/socialaccountability_sourcebook/backgroundDocs/printversions.html)*    -->
-* [Handbook on Impact Evaluation : Quantitative Methods and Practices](https://openknowledge.worldbank.org/handle/10986/2693) <!--    - *[data files](http://econ.worldbank.org/WBSITE/EXTERNAL/EXTDEC/EXTRESEARCH/0,,contentMDK:22335540~pagePK:64214825~piPK:64214943~theSitePK:469382,00.html)*    -->
-* [Participation Sourcebook (1996)](https://documents1.worldbank.org/curated/en/289471468741587739/pdf/The-World-Bank-participation-sourcebook.pdf "original URL: http://documents.worldbank.org/curated/en/1996/02/696745/world-bank-participation-sourcebook") <!--| [PDF](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjtgsvzmPrMAhVGPz4KHZkDDmIQFggdMAA&url=http%3A%2F%2Fwww-wds.worldbank.org%2Fservlet%2FWDSContentServer%2FIW3P%2FIB%2F1996%2F02%2F01%2F000009265_3961214175537%2FRendered%2FPDF%2Fmulti_page.pdf&usg=AFQjCNF1NGVYxRx0gtS1HVFFKiaM_uP02w) | [ALT](http://www-wds.worldbank.org/external/default/WDSContentServer/WDSP/IB/1996/02/01/000009265_3961214175537/Rendered/PDF/multi_page.pdf)-->
-    - [Reflections from the Participation Sourcebook](https://openknowledge.worldbank.org/handle/10986/11638) | [PDF](https://openknowledge.worldbank.org/bitstream/handle/10986/11638/273850sdn250see0also018201.pdf?sequence=1&isAllowed=y)
-* [Empowerment and Poverty Reduction : A Sourcebook](https://openknowledge.worldbank.org/entities/publication/bdc9ff61-d597-5a3e-b1ee-c2b5b2ec3be5 "original URL: http://web.worldbank.org/WBSITE/EXTERNAL/TOPICS/EXTPOVERTY/EXTEMPOWERMENT/0,,contentMDK:20260036~menuPK:543261~pagePK:148956~piPK:216618~theSitePK:486411,00.html") <!-- | [ALT](http://siteresources.worldbank.org/INTEMPOWERMENT/Resources/486312-1095094954594/draft.pdf)-->
-* [Development Communications Sourcebook: Broadening the Boundaries of Communication](https://documents1.worldbank.org/curated/zh/752011468314090450/pdf/446360Dev0Comm1ns0handbook01PUBLIC1.pdf "original URL: http://siteresources.worldbank.org/EXTDEVCOMMENG/Resources/DevelopmentCommSourcebook.pdf")
-* [Gender in Agriculture Sourcebook](https://openknowledge.worldbank.org/handle/10986/6603)  | [PDF](https://openknowledge.worldbank.org/bitstream/handle/10986/6603/461620PUB0Box3101OFFICIAL0USE0ONLY1.pdf?sequence=1&isAllowed=y)
-* [Sustainable Land Management Sourcebook](https://documents1.worldbank.org/curated/pt/495041468338511373/pdf/448340PUB0Box3101official0use0only1.pdf)
-* [Involuntary Resettlement Sourcebook : Planning and Implementation in Development Projects (2004)](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/206671468782373680/involuntary-resettlement-sourcebook-planning-and-implementation-in-development-projects "original URL: http://documents.worldbank.org/curated/en/2004/01/5159399/involuntary-resettlement-sourcebook-planning-implementation-development-projects-vol-1-2") <!--| [PDF](http://www-wds.worldbank.org/external/default/WDSContentServer/WDSP/IB/2004/10/04/000012009_20041004165645/Rendered/PDF/301180v110PAPE1ettlement0sourcebook.pdf) | [ALT](https://openknowledge.worldbank.org/handle/10986/14914)-->
-* [Environmental and Social Management System Toolkit (2015)](http://documents.worldbank.org/curated/en/794121486383424061/Environmental-and-social-management-system-toolkit-general) [PDF](http://documents.worldbank.org/curated/en/794121486383424061/pdf/112174-WP-ESMS-Toolkit-General-PUBLIC.pdf)
+* Haughton, J., & Khandker, S. R. (2009). [*Handbook on Poverty and Inequality*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/488081468157174849/handbook-on-poverty-and-inequality). Washington, DC: World Bank.
+* World Bank. (n.d.). [*Poverty Reduction Strategy Sourcebook*](https://web.archive.org/web/20040404012816/http://www.worldbank.org/poverty/strategies/sourctoc.htm). Historical web collection, captured 4 April 2004; earlier working chapters and web editions are distinct from the published volumes.<!-- - *[printable versions of the sourcebook chapters](http://web.worldbank.org/WBSITE/EXTERNAL/TOPICS/EXTPOVERTY/EXTPRS/0,,contentMDK:22404376~pagePK:210058~piPK:210062~theSitePK:384201~isCURL:Y,00.html) -->
+* Klugman, J. (Ed.). (2002). *A Sourcebook for Poverty Reduction Strategies*. [Volume 1: Core Techniques and Cross-Cutting Issues (PDF)](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf); [Volume 2: Macroeconomic and Sectoral Approaches (PDF)](https://documents1.worldbank.org/curated/en/681651468147315119/pdf/298000v-2.pdf). Washington, DC: World Bank.
+* World Bank. (n.d.). [*Social Accountability Sourcebook*](https://web.archive.org/web/20160331010810/http://www.worldbank.org/socialaccountability_sourcebook/). Archived web collection, captured 31 March 2016.<!--- *[printable versions of the sourcebook chapters](http://www.worldbank.org/socialaccountability_sourcebook/backgroundDocs/printversions.html)*    -->
+* Khandker, S. R., Koolwal, G. B., & Samad, H. A. (2010). [*Handbook on Impact Evaluation: Quantitative Methods and Practices*](https://openknowledge.worldbank.org/handle/10986/2693). Washington, DC: World Bank.<!--    - *[data files](http://econ.worldbank.org/WBSITE/EXTERNAL/EXTDEC/EXTRESEARCH/0,,contentMDK:22335540~pagePK:64214825~piPK:64214943~theSitePK:469382,00.html)*    -->
+* World Bank. (1996). [*The World Bank Participation Sourcebook*](https://documents1.worldbank.org/curated/en/289471468741587739/pdf/The-World-Bank-participation-sourcebook.pdf). Washington, DC: World Bank (PDF).<!--| [PDF](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjtgsvzmPrMAhVGPz4KHZkDDmIQFggdMAA&url=http%3A%2F%2Fwww-wds.worldbank.org%2Fservlet%2FWDSContentServer%2FIW3P%2FIB%2F1996%2F02%2F01%2F000009265_3961214175537%2FRendered%2FPDF%2Fmulti_page.pdf&usg=AFQjCNF1NGVYxRx0gtS1HVFFKiaM_uP02w) | [ALT](http://www-wds.worldbank.org/external/default/WDSContentServer/WDSP/IB/1996/02/01/000009265_3961214175537/Rendered/PDF/multi_page.pdf)-->
+* World Bank. (1996). [*Reflections from the Participation Sourcebook*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/925531468762375740). Social Development Notes 25; a separate brief excerpted from the Sourcebook.
+* Narayan, D. (Ed.). (2002). [*Empowerment and Poverty Reduction: A Sourcebook*](https://openknowledge.worldbank.org/entities/publication/bdc9ff61-d597-5a3e-b1ee-c2b5b2ec3be5). Washington, DC: World Bank.<!-- | [ALT](http://siteresources.worldbank.org/INTEMPOWERMENT/Resources/486312-1095094954594/draft.pdf)-->
+* Mefalopulos, P. (2008). [*Development Communication Sourcebook: Broadening the Boundaries of Communication*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/752011468314090450). Washington, DC: World Bank.
+* World Bank, Food and Agriculture Organization (FAO), & International Fund for Agricultural Development (IFAD). (2009). [*Gender in Agriculture Sourcebook*](https://openknowledge.worldbank.org/handle/10986/6603). Washington, DC: World Bank.
+* World Bank. (2008). [*Sustainable Land Management Sourcebook*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/495041468338511373). Washington, DC: World Bank.
+* World Bank. (2004). [*Involuntary Resettlement Sourcebook: Planning and Implementation in Development Projects*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/206671468782373680/involuntary-resettlement-sourcebook-planning-and-implementation-in-development-projects). Washington, DC: World Bank.<!--| [PDF](http://www-wds.worldbank.org/external/default/WDSContentServer/WDSP/IB/2004/10/04/000012009_20041004165645/Rendered/PDF/301180v110PAPE1ettlement0sourcebook.pdf) | [ALT](https://openknowledge.worldbank.org/handle/10986/14914)-->
+* International Finance Corporation (IFC). (2015; updated 2025). [*Environmental and Social Management System Toolkit: General*](./implementation-resources_ifc.md#implementation-guides). See the IFC implementation guides for the two editions.
 
 
 <!--
@@ -61,7 +61,6 @@ The Bank's [ESF resources](https://www.worldbank.org/en/projects-operations/envi
 -->
 
 
-
 <!---
 To guide clients and World Bank staff in their use of the [Environmental and Social Framework (ESF)](http://pubdocs.worldbank.org/en/837721522762050108/Environmental-and-Social-Framework.pdf), the World Bank is developing resources, including Good Practice Notes, Templates and Checklists. They are not World Bank policy and their use is not mandatory. 
 
@@ -83,10 +82,13 @@ To guide clients and World Bank staff in their use of the [Environmental and So
 
 ## Good Practice Notes
 
-* [Addressing Gender Based Violence](http://pubdocs.worldbank.org/en/399881538336159607/Good-Practice-Note-Addressing-Gender-Based-Violence.pdf)
-* [Assessing and Managing the Risks and Impacts of the Use of Security Personnel](http://pubdocs.worldbank.org/en/692931540325377520/2018-ESF-GPN-Security-Personnel.pdf)
-* [Non-Discrimination and Disability](http://pubdocs.worldbank.org/en/573841530208492785/ESF-GPN-Disability-June-2018.pdf)
-* [Third Party Monitoring](http://pubdocs.worldbank.org/en/578001530208566471/ESF-Good-Practice-Note-Third-Party-Monitoring.pdf)
+* World Bank. (n.d.). [*Environmental and Social Framework Resources: Guidance Notes for Borrowers*](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources). Guidance for ESS1–ESS10; the collection also links good practice notes, templates, translations, and revisions.
+
+* World Bank. (2022, October). [*Addressing Sexual Exploitation and Abuse and Sexual Harassment (SEA/SH) in Investment Project Financing Involving Major Civil Works*](https://documents1.worldbank.org/curated/en/099430304232515972/pdf/IDU-0df177e9-284c-4850-bdf5-10a5cb6607b3.pdf). Good Practice Note, third edition (PDF). Replaces the earlier 2018 GBV note in this list.
+* World Bank. (2022, September). [*Addressing Sexual Exploitation and Abuse and Sexual Harassment (SEA/SH) in Human Development Operations*](https://thedocs.worldbank.org/en/doc/0e0825d39c28f61080380c6be9c40811-0290032022/original/SEA-SH-GPN-for-HD-Operations-CESSO-Issue-Version-September-26-2022.pdf). Good Practice Note (PDF).
+* World Bank. (2018, October). [*Assessing and Managing the Risks and Impacts of the Use of Security Personnel*](https://pubdocs.worldbank.org/en/692931540325377520/2018-ESF-GPN-Security-Personnel.pdf). Good Practice Note, first edition (PDF).
+* World Bank. (2018, June). [*Non-Discrimination and Disability*](https://thedocs.worldbank.org/en/doc/34656743d7bfa71a4664b70368a2ca3b-0290012025/original/ESF-Good-Practice-Note-Disability-English.pdf). Good Practice Note, first edition (PDF).
+* World Bank. (2018, June). [*Third Party Monitoring*](https://documents1.worldbank.org/curated/en/578001530208566471/Good-Practice-Note-Third-Party-Monitoring.pdf). Good Practice Note, first edition (PDF).
 
 <!--
 * Addressing Gender Based Violence ([English](http://pubdocs.worldbank.org/en/399881538336159607/Good-Practice-Note-Addressing-Gender-Based-Violence.pdf), [Arabic](http://pubdocs.worldbank.org/en/931541548448688183/ESF-Good-Practice-Note-Addressing-Gender-Based-Violence-arabic.pdf), [Chinese](http://pubdocs.worldbank.org/en/575711551303290521/Good-Practice-Note-Addressing-Gender-Based-Violence-chinese.docx), [French](http://pubdocs.worldbank.org/en/296041548955886585/Good-Practice-Note-Addressing-Gender-Based-Violence-french.pdf), [Portuguese](http://pubdocs.worldbank.org/en/518561554482623556/Good-Practice-Note-on-Addressing-Gender-Based-Violence-Portuguese.pdf), [Russian](http://pubdocs.worldbank.org/en/393791555517112329/Good-Practice-Note-Addressing-Gender-Based-Violence-russian.pdf), [Spanish](http://pubdocs.worldbank.org/en/568961548950959796/Good-Practice-Note-Addressing-Gender-Based-Violence-Spanish.pdf))
@@ -97,10 +99,13 @@ To guide clients and World Bank staff in their use of the [Environmental and So
 
 ## Templates and Checklists
 
-* [Environmental and Social Commitment Plan (ESCP)](http://pubdocs.worldbank.org/en/222861541013090414/Environmental-social-committment-plan-template.docx)
-* [Grievance Redress Mechanism Checklist](http://pubdocs.worldbank.org/en/354161530209334228/ESF-Checklist-ESS10-GRM-June-2018.pdf)
-* [Labor Management Procedures Template](http://pubdocs.worldbank.org/en/755121538513950752/Labor-Management-Procedures.docx)
-* [Stakeholder Engagement Plan Template](http://pubdocs.worldbank.org/en/909361530209278896/ESF-Template-ESS10-SEP-June-2018.pdf)
+The [ESF resources page](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources) maintains the current template collection. The references below identify particular versions; choose the template appropriate to the project’s risk level.
+
+* World Bank. (2024, July). [*Environmental and Social Commitment Plan (ESCP) Template*](https://thedocs.worldbank.org/en/doc/00ff273a9a4e75b975f4a63118c2af5c-0290012024/original/General-ESCP-Template-July-2024-FINAL-ext.docx). Word template.
+* World Bank. (2023, November). [*Grievance Mechanism Checklist*](https://thedocs.worldbank.org/en/doc/b684199beada4d6602e537f18b847464-0290012023/original/Grievance-Mechanism-Checklist-Nov-2023.pdf). PDF.
+* World Bank. (n.d.). [*Labor Management Procedures Template*](https://pubdocs.worldbank.org/en/755121538513950752/Labor-Management-Procedures.docx). Word template; listed on the [ESF resources page](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources).
+* World Bank. (2023, November). [*Stakeholder Engagement Plan (SEP) Template for Substantial Risk and High Risk Projects*](https://thedocs.worldbank.org/en/doc/1c4a63fdbac0b98a1f80deb9becefe2d-0290012023/original/SEP-Template-for-H-S-Risk-Projects-Nov-2023.pdf). PDF.
+* World Bank. (2023, November). [*Stakeholder Engagement Plan (SEP) Template for Moderate Risk Projects*](https://thedocs.worldbank.org/en/doc/fc2a81685b3c223032ff45047a56af67-0290012023/original/SEP-Simplified-Template-Final-Nov-2023.docx). Word template.
 
 <!--
 * Environmental and Social Commitment Plan (ESCP) ([English](http://pubdocs.worldbank.org/en/222861541013090414/Environmental-social-committment-plan-template.docx), [Arabic](http://pubdocs.worldbank.org/en/889631545931458365/ESF-Template-ESCP-arabic.pdf), [Chinese](http://pubdocs.worldbank.org/en/594701545931472364/ESF-Template-ESCP-chinese.pdf),[ French](http://pubdocs.worldbank.org/en/570051545931489500/ESF-Template-ESCP-french.pdf), [Portuguese](http://pubdocs.worldbank.org/en/656781554482975681/ESF-Template-ESCP-Portuguese.docx), [Russian](http://pubdocs.worldbank.org/en/692101545931509144/ESF-Template-ESCP-russian.pdf), [Spanish](http://pubdocs.worldbank.org/en/161211545931523214/ESF-Template-ESCP-spanish.pdf))
@@ -111,7 +116,11 @@ To guide clients and World Bank staff in their use of the [Environmental and So
 
 ## Additional Resources
 
-* [World Bank Group Environmental, Health and Safety Guidelines](http://www.ifc.org/wps/wcm/connect/Topics_Ext_Content/IFC_External_Corporate_Site/Sustainability-At-IFC/Policies-Standards/EHS-Guidelines/)
+* World Bank. (n.d.). [*Poverty and Inequality Platform*](https://pip.worldbank.org/home). [Methodology handbook](https://datanalytics.worldbank.org/PIP-Methodology/); living data service.
+* World Bank. (n.d.). [*World Development Indicators*](https://datatopics.worldbank.org/world-development-indicators/user-guide.html). User guide and [DataBank](https://databank.worldbank.org/source/world-development-indicators); living data service.
+* World Bank. (n.d.). [*Indicators API: Developer Information*](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589-developer-information). API documentation; related [data resources](../data/README.md).
+
+* World Bank Group. (2007; sector editions vary). [*Environmental, Health, and Safety Guidelines*](https://www.ifc.org/en/insights-reports/2000/general-environmental-health-and-safety-guidelines). General Guidelines and industry-sector guidance hosted by IFC.
 
 <!--
 **Archived information:**

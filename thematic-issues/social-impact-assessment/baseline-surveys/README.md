@@ -8,6 +8,10 @@ A key consideration in planning and conducting baseline surveys is to establish 
 
 Project-affected communities should also be involved in baseline survey design, as these stakeholders hold pertinent information about social and cultural receptors that may be sensitive to change (e.g., structures of governance and societal organization, demographic measures of well-being, cultural identity, etc.).
 
+Start with the decision and the measure it needs. An affected-person register, a household survey, a parcel inventory, and a village service profile have different units and purposes. Record the respondent, reference period, unit, source date, and denominator alongside each measure. Village totals and district averages can help establish context while leaving important differences in access or resource use unexplained.
+
+Keep observed conditions, project expectations, and proposed responses separate. A pre-project baseline supports later comparison, but a before-and-after difference alone does not establish that the project caused the change. Missing information also needs a reason: refusal, uncertainty, and a question that did not apply should not all become zero in the dataset.
+
 Baseline surveys provide quantifiable information for project performance evaluation, measured by unit and category. Commonly tracked measures for resettlement or economic displacement, for instance, include the size of households, levels of income, standards of living, and estimated value of assets affected by project activities. Other important factors include transaction costs and inflation adjustments.
 
 
@@ -46,6 +50,8 @@ Implementation tools discussed here seek to capture pertinent data from both pri
 ---
 
 This repository presents two example baseline surveys, one intended for [Indonesia](./baseline-survey-indonesia.md) and the other intended for application across [Nepal](./baseline-survey-nepal.md). Peppered throughout are reflections and abstractions.
+
+The [current baseline-survey section](https://applied-anthro.com/thematic-issues/baseline-surveys/index.html) develops questionnaire design, sampling, and source comparison. The [Tanimbar case](https://applied-anthro.com/case-studies/tanimbar/index.html) connects the Maluku questions with project decisions. [Nepal district evidence](https://applied-anthro.com/case-studies/nepal/index.html) provides a separate worked discussion of statistical sources and geographic comparability.
 
 <!--
 Currently [creating a user interface](https://observablehq.com/d/7db4cdf65b4ff32d) in Observable.

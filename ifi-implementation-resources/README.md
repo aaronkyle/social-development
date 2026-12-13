@@ -8,9 +8,11 @@ This [repository](https://github.com/aaronkyle/social-development/tree/master/if
 * [`implementation-resources_ifc`](./implementation-resources_ifc.md)
 * [`implementation-resources_world_bank`](./implementation-resources_world-bank.md) <!--\*-->
 
-ADB and World Bank pages rendered differently for legacy purposes.
+The [searchable resource catalogue](https://applied-anthro.com/ifi-implementation-resources/index.html) brings the institutional lists together with thematic and language filters. These Markdown pages retain a smaller selection for reading on GitHub.
 
-My early logic is separating out resources by institution for this link lists is that I am often interested in how an institution informs its staff to interpret or implement a policy.
+My early logic in separating these resource lists by institution is that I am often interested in how an institution informs its staff to interpret or implement a policy. That remains useful, but the document's role also matters: a policy, guidance note, sourcebook, and worked project example provide different kinds of evidence. Record the edition and publication date, and check whether an older handbook addresses the framework governing the operation.
+
+Publisher pages and document links are provided here. Where the website also offers a retained source copy, access to that copy depends on its own permissions; a bibliographic reference does not make an original document public.
 
 Additional examples and resources from international practice:
 * [implementation-resources_external-standards-and-guidelines](./implementation-resources_external-standards-and-guidelines.md)

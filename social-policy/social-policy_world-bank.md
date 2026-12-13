@@ -11,7 +11,11 @@ status: draft
 
 # World Bank
 
-<div class="warning" label="Note">This is discussion is outdated and I currently have no schedule for updating. Retaining for archival purposes.</div>
+This discussion retains the earlier Operational Policy/Bank Procedure (OP/BP) safeguards and their historical context. Here, “World Bank” refers to IBRD and IDA; [IFC](./social-policy_ifc.md) has its own Sustainability Framework.
+
+**December 2026 update:** The Bank adopted its Environmental and Social Framework (ESF) in 2016 and applies it to new Investment Project Financing from 1 October 2018. Older operations can remain under their applicable safeguards. The financing instrument, project documents, and transition arrangements determine what governs an operation; the ESF is not a blanket replacement for every form of World Bank financing. See the Bank's [environmental and social policies](https://projects.worldbank.org/en/projects-operations/environmental-and-social-policies) and [current Operational Manual](https://policies.worldbank.org/en/policies/operational-manual).
+
+The ESF distinguishes the Bank's environmental and social policy from the ten Environmental and Social Standards addressed to borrowers. [Guidance Notes, good practice notes, and templates](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources) support implementation without becoming additional policy simply by appearing in that collection. The [expanded website discussion](https://applied-anthro.com/social-policy/social-policy_world-bank.html) connects the newer framework with the earlier instruments retained below.
 
 <!--
 <div id="accordion" role="tablist" aria-multiselectable="true">

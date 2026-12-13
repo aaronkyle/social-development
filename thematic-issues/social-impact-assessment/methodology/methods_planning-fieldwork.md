@@ -1,5 +1,7 @@
 # Logistical Planning
 
+These notes retain the staffing, itinerary, and interview assumptions of a historical Maluku planning exercise. Before reusing the schedule, pilot the questionnaire and field procedures, including introductions, consent, translation, travel, breaks, unsuccessful contacts, callbacks, supervision, and daily data review. Estimate capacity from that full cycle. The [current fieldwork discussion](https://applied-anthro.com/thematic-issues/social-impact-assessment/methodology/methods_planning-fieldwork.html) develops the method beyond this example.
+
 ## Questionnaire Household Surveys
 
 <div class="card" style="max-width: 440px;">
@@ -12,7 +14,7 @@
 
 ### Estimating Potential Number of Questions Per Surveyor
 
-Baseline questionnaire surveys will last approximately one hour. The survey team anticipates that on average respondents will answer one question every minute. This results in approximately 60 questions per hour&mdash;although it is possible for a skilled enumerator and rapid respondent to make it through one question every 10 seconds, reaching up to 360 questions per hour.
+The original schedule allowed approximately one hour for a baseline questionnaire. Questions vary in the recall, explanation, and checking they require, so a questions-per-minute target is a poor measure of either field capacity or interview quality. Use pilot timings for the actual modules and respondent groups, and allow people time to ask questions or decline an answer.
 
 Enumerators will ask as many questions as possible within that hour according to a structured interview schedule organized in priority 'modules'. In situations where enumerators are able to work through a multitude of questions, they will be asked to work through (and select) different modules in order of priority.
 
@@ -33,7 +35,7 @@ Order of priority for structured surveys is as follows:
 
 The ESMS baseline schedule anticipates that one field enumerator can conduct 6 one-hour surveys in one day, and to keep this pace for a maximum of three days between rests.  Combining days of rest with transportation between and around study sites to maximize productive time, each period of ESMS field survey can only be reasonably planned for periods of up to four weeks in duration.
 
-Dedicating two enumerators per team full-time to this task would allow for up to a maximum of 468 one-on-one interviews to be gathered during fieldwork. Sampling 468 people provides only ca. 60% confidence values for a populations of 105,341 [MTB total population according to BPS 2010 data] at a 0.018% degree of accuracy. This means that questionnaire surveys cannot be relied on alone to describe village socio-economic conditions with a high degree of certainty that the results reflect normal distributions (e.g., incidents of disease within a village).
+Under the original schedule, two dedicated enumerators per team were expected to complete at most 468 one-on-one interviews. That is a capacity assumption, not a confidence calculation. The earlier confidence and accuracy claim has been withdrawn: precision depends on the indicator, probability design, clustering, nonresponse, and intended reporting groups. An overall sample does not establish village-level precision. Define the required estimates and [sampling design](./methods_representative-samples.md) before deciding whether the available capacity can support them.
 
 
 ##  Focus Group Discussions / Participatory Rapid Appraisal

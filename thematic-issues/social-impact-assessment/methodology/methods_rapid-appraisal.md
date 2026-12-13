@@ -2,7 +2,7 @@
 
 The term 'Rapid Appraisal' refers to a systematic, semi-structured field activity by a multidisciplinary team, designed to obtain new information and formulate new hypotheses regarding rural life. RRA emphasizes the multidisciplinary nature of the team, as it should have a wide representation of skills and tools at its disposal.
 
-Rapid appraisal encompasses:<sup><a href="http://www.fao.org/docrep/w3241e/w3241e09.htm" title="Food and Agriculture Organization of the United Nations (FAO). n.d. “Chapter 8: Rapid Rural Appraisal,” ''Marketing Research and Information Systems'' <i>Web page</i>. Rome: FAO. [Accessed 20 November 2013]"></a></sup>
+Rapid appraisal encompasses the following techniques; see FAO's [“Chapter 8: Rapid Rural Appraisal,” *Marketing Research and Information Systems*](https://www.fao.org/4/W3241E/w3241e09.htm):
 
 * methods for gathering quantitative data within a short time frame;
 * key informant interviews;
@@ -10,6 +10,12 @@ Rapid appraisal encompasses:<sup><a href="http://www.fao.org/docrep/w3241e/w3241
 * [fit-for-purpose sampling techniques](./methods_representative-samples.md);
 * methods for direct observation on-site;
 * [methods to cross-check information originating from different sources (incl. primary and secondary data sources)](./methods_impact-analysis.md);
+
+Use these methods to investigate questions that could change a decision. In the Maluku example below, access to usable health care, seasonal transport costs, and dependence on landing places can affect workforce provision, procurement, and siting. An inventory of facilities is a starting point; staff, service users, traders, and resource users can help explain what those facilities actually provide.
+
+Choose participants and places to examine different experiences, recording missing perspectives and contradictory accounts. Purposive interviews and group discussions can explain mechanisms and priorities; their participant counts do not measure population prevalence. Cross-checking also requires attention to whether apparently separate accounts repeat the same underlying source.
+
+The planning material below retains its historical Maluku context, agency names, and proposed data requests. The [updated appraisal discussion](https://applied-anthro.com/thematic-issues/social-impact-assessment/methodology/methods_rapid-appraisal.html) connects it with the newer assessment. [Map and case: Tanimbar](https://applied-anthro.com/case-studies/tanimbar/index.html) · [Sources: methods and source periods](https://applied-anthro.com/case-studies/tanimbar/methods-and-sources.html).
 
 ---
 
@@ -101,9 +107,9 @@ Local-level (*kecamaten*) government agencies currently support data collection 
 
 #### Questionnaire Household Surveys
 
-* [check out my survey template repository](https://github.com/aaronkyle/social-development/tree/master/context/thematic-issues/social-impact-assessment/baseline-studies/survey-forms)
+* [check out my survey templates and baseline discussions](../baseline-surveys/README.md)
 
-A questionnaire household survey is a method of direct data collection. General census surveys tend to ask a large number of questions in order to describe comparatively large populations.  A questionnaire household survey is a shorter form of questionnaire survey that focuses on a narrowly-defined set of targeted inquiries and collects data from only a small representative sample of respondents. Close-ended  design helps to facilitate a quantifiable dataset for subsequent statistical analysis, but these surveys are limited in how their results can credibly be generalized or extrapolated. Short surveys are therefore used primarily to augment and verify existing data sources. ESMS questionnaire surveys will therefore focus on obtaining nuanced quantification and measurements from respondents that are less likely to vary according to individual circumstances (e.g., costs, distances, time, and common forms of infrastructure) but reflect community-wide practice or experience. //%% {[IMPROVE]} %%//
+A questionnaire household survey is a method of direct data collection. Its length and number of respondents do not establish representativeness: inference depends on the population, sampling frame, selection probabilities, nonresponse, and analysis. Closed response categories can help structure a dataset, but questions still need clear units, periods, and respondents. For the historical ESMS exercise, measures such as costs, distances, travel time, and service access help investigate the differences that government summaries leave unresolved; those experiences should not be assumed uniform across a community. See [sampling and representativeness](./methods_representative-samples.md).
 
 
 #### Focus Group Discussions / Participatory Rapid Appraisal

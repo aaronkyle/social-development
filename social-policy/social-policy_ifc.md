@@ -4,7 +4,7 @@
 # International Finance Corporation 
 
 
-<div class="warning" label="Note">While this is discussion remains current, IFC is undergoing an update to their Performance Standards that will render some information obsolete once finished.  Also, IFC continually updates the links to their policy documents, and consequently some of the hyperlinks below may no longer work.</div>
+**December 2026 reference update:** This discussion retains the 2006 and 2012 editions and their historical context. Consult IFC's [Performance Standards page](https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards) for the published standards and its [Sustainability Framework update page](https://www.ifc.org/en/what-we-do/sector-expertise/sustainability/policies-and-standards/update-of-ifc-s-sustainability-framework) for the revision process. A consultation or proposed revision does not, by itself, change a project's governing requirements.
 
 The International Finance Corporation's over-arching social policy aims and objectives are established in its [Sustainability Framework](#ifc-sustainability-framework "source URL: https://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/sustainability-at-ifc/policies-standards/sustainability+framework").<!--The Sustainability Framework is comprised of the *[Policy on Social and Environmental Sustainability](https://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/sustainability-at-ifc/policies-standards/sustainability-policy/sustainability-policy)*, which defines institutional commitments, the [Performance Standards on Social and Environmental Sustainability](https://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/sustainability-at-ifc/policies-standards/performance-standards), which define operational requirements for borrowers and clients, as well as the [Access to Information Policy](https://disclosures.ifc.org/#/accessInfoPolicy), which articulates IFC's commitment to transparency.--> IFC's Sustainability Framework first entered into force on April 30, 2006 <!-- original URL: https://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/sustainability-at-ifc/policies-standards/ifcsustainabilityframework_2006--> and was updated in 2012 <!-- original URL: https://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/sustainability-at-ifc/policies-standards/ifcsustainabilityframework_2012-->.<!--The 2006 edition of IFC's Sustainability Framework applies to investments that go through IFC's initial credit review process from April 30, 2006 to December 31, 2011. The 2012 edition of IFC's Sustainability Framework applies to all investment and advisory clients whose projects go through IFC's initial credit review process after January 1, 2012.--> Prior to the 2006 Performance Standards, investments were subject to [contemporaneous versions](#ifc-safeguards-pre-2006 "source URL:https://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/sustainability-at-ifc/policies-standards/safeguards-pre2006") of the IFC and World Bank Group safeguard policies.
 
@@ -14,6 +14,8 @@ The International Finance Corporation's over-arching social policy aims and obje
 In addition to the Sustainability Framework, social policy at IFC is also manifested in the form of operational guidance to its staff and clients in the form of procedures, operational guidelines, and guidance notes.
 
 The discussion that follows elaborates each facet of IFC's social policy.
+
+The distinction matters in practice: the Sustainability Policy describes IFC's commitments, the Performance Standards address client responsibilities, and the Access to Information Policy addresses IFC's disclosure. Guidance Notes and [implementation handbooks](../ifi-implementation-resources/implementation-resources_ifc.md) help explain practice, while the [2025 review procedures manual](https://www.ifc.org/en/insights-reports/2025/environmental-and-social-review-procedures-manual) describes institutional work. Read each document with its purpose, edition, and the project's commitments in view. The [website discussion](https://applied-anthro.com/social-policy/social-policy_ifc.html) follows these sources in more detail.
 
 ---
 
@@ -39,7 +41,7 @@ The discussion that follows elaborates each facet of IFC's social policy.
 <li><a href="https://www.ifc.org/content/dam/ifc/doc/2010/2012-ifc-performance-standards-en.pdf">Performance Standards on Social &amp; Environmental Sustainability [PDF]</a></li>
 <li><a href="https://www.ifc.org/content/dam/ifc/doc/2010/2012-ifc-performance-standards-guidance-note-en.pdf">Guidance Notes: Performance Standards on Social &amp; Environmental Sustainability</a></li>
 </ul>
-<li><a href="https://disclosures.ifc.org/access-info-policy">Access to Information Policy [website]</a> <a href="https://www.ifc.org/content/dam/ifc/doc/2010/2012-ifc-access-to-information-policy-en.pdf">[PDF]</a></li>
+<li><a href="https://www.ifc.org/en/insights-reports/2012/ifc-access-to-information-policy">Access to Information Policy [website]</a> <a href="https://www.ifc.org/content/dam/ifc/doc/2010/2012-ifc-access-to-information-policy-en.pdf">[PDF]</a></li>
 </ul>
 <li>
 <p><a href="https://www.ifc.org/en/what-we-do/sector-expertise/sustainability/ifc-exclusion-list-2007">

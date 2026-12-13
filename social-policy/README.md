@@ -48,13 +48,11 @@ Adding a layer of complexity to any discussion of 'social policy' among internat
 
 The aim of this work is to help track the evolution and applicability of development policy and to help disambiguate and nuance terms and concepts.  For the moment, I focus on the social policies of three development finance institutions: [Asian Development Bank](./social-policy_adb.md), [International Finance Corporation](./social-policy_ifc.md), and [World Bank](./social-policy_world-bank.md)&mdash;identifying policy origins, tracing their evolution, and distinguishing between obligatory and aspirational standards.  While my professional work has at times touched on the policies of other financial institutions, and while these may one day find a place in this discussion, history has proven that it's hard enough to maintain the discussion of these three. So for now, this is it.
 
+For a particular operation, I start by asking which institution, financing instrument, policy edition, and project agreements establish the relevant responsibilities. A policy governing the institution's own work, a requirement addressed to its client, and a handbook explaining implementation may address the same issue while doing different things. Publication of a newer framework does not establish which edition governs an older project. The institution pages below retain the historical discussions alongside selected updates; the [current website discussion](https://applied-anthro.com/social-policy/index.html) develops the wider comparison.
+
 Meanwhile, in case you're looking to skip my verbose discussions and to [cut directly to the chase](https://docs.google.com/spreadsheets/d/1GeGQl7taWmntXbuk69gHTbsK6IxpseJtHeawqcMvFDk/edit?usp=sharing), here's [a list](https://github.com/aaronkyle/social-development/blob/master/social-policy/social-policy_ifi.xlsx) (now outdated) of IFI social development policies and implementation resources for quick reference. See something missing?  A broken link? Leave a comment, file an issue, or reach out to me directly. 
 
-<div style="position: relative; width: 100%; height: 500px; overflow: hidden;">
-    <iframe style="width: 100%; height: 550px; border: 0; margin-top: -40px;" 
-        src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQbZKVMwPGTYgxzrg_Gc6MUCeHUo1vlr1tIaGWxeEFHkb1aJc236BtgOI7KmZGNOiEYIHm8I4--caVh/pubhtml?widget=true&amp;headers=false">
-    </iframe>
-</div>
+[Historical policy spreadsheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vQbZKVMwPGTYgxzrg_Gc6MUCeHUo1vlr1tIaGWxeEFHkb1aJc236BtgOI7KmZGNOiEYIHm8I4--caVh/pubhtml?widget=true&headers=false). The spreadsheet remains a historical reference rather than a current policy register.
 
 
 

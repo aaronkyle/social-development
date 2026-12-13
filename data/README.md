@@ -28,5 +28,12 @@ Please reach out to me if you are interested in this work! I would like to enjoi
 
 ## related work
 
+The [spatial-analysis discussion](https://applied-anthro.com/thematic-issues/spatial-analysis/index.html) connects geography with survey coverage, resource use, exposure, and access to services. Preserve the observation period, boundary edition, units, and source attribution when comparing places or rounds. A map's display date does not establish the age or completeness of its underlying data.
+
+For interactive material, a short link can carry the discussion to its maintained presentation:
+
+- [Map: Tanimbar coastal assessment](https://applied-anthro.com/case-studies/tanimbar/index.html) · [Sources: methods and geographic evidence](https://applied-anthro.com/case-studies/tanimbar/methods-and-sources.html).
+- [Map: OpenGeo Map Folio](https://opengeo.tools/map-folio/) — a cartographic example using retained 2022 Bali OpenStreetMap snapshots. Changing layers or projection changes the presentation of that extract, rather than refreshing the observations.
+
 - [social impact assessment baseline surveys](../thematic-issues/social-impact-assessment/baseline-surveys/README.md)
 - [social impact assessment methods](../thematic-issues/social-impact-assessment/methodology/README.md)

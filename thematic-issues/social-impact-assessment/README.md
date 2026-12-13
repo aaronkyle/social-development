@@ -4,7 +4,9 @@
 
 ## Discussion Context
 
-An early step is to ascertain the nature and form of potential social and economic changes that might result from project implementation&mdash;in terms of both positive and negative potential impacts&mdash;by taking account of the pre-project situation through '[baseline](#)' studies.
+An early step is to ascertain the nature and form of potential social and economic changes that might result from project implementation&mdash;in terms of both positive and negative potential impacts&mdash;by taking account of the pre-project situation through [baseline studies](./baseline-surveys/README.md).
+
+The assessment needs to explain a pathway between an activity and a consequence for particular people. For a coastal development, the presence of a clinic tells us little about whether it has staff, affordable treatment, or transport when people need it. Similarly, a training count cannot establish that a displaced trader has recovered a livelihood. The [Tanimbar case](https://applied-anthro.com/case-studies/tanimbar/index.html) and [safeguard-delivery discussion](https://applied-anthro.com/case-studies/social-risk/safeguard-delivery.html) connect evidence with choices about siting, services, participation, and follow-up.
 
 ## Historical Context
 
@@ -26,9 +28,11 @@ The goal is to ensure equitable development, minimize negative consequences, and
 
 The **International Finance Corporation (IFC) Performance Standards** (PS) provide a widely recognized framework for managing environmental and social risks in private-sector investments. The most relevant standards for SIA include:
 
-* **PS 1: Assessment and Management of Environmental and Social Risks and Impacts** – Establishes the need for a robust SIA as part of Environmental and Social Impact Assessment (ESIA).
-* **PS 5: Land Acquisition and Involuntary Resettlement** – Focuses on minimizing displacement and ensuring fair compensation.
-* **PS 7: Indigenous Peoples** – Protects indigenous rights and requires Free, Prior, and Informed Consent (FPIC).
+* **PS 1: Assessment and Management of Environmental and Social Risks and Impacts** – Connects risk identification, assessment, management, engagement, and monitoring through an environmental and social management system.
+* **PS 5: Land Acquisition and Involuntary Resettlement** – Addresses avoidance and minimization of displacement, compensation, and the restoration or improvement of livelihoods and living standards. Physical and economic displacement each need attention.
+* **PS 7: Indigenous Peoples** – Addresses affected Indigenous Peoples, culturally appropriate engagement, and development benefits. Free, Prior, and Informed Consent (FPIC) is required in the circumstances specified by the standard; it should not be described as a universal requirement for every project interaction.
+
+Read the [2012 Performance Standards](https://www.ifc.org/en/insights-reports/2012/ifc-performance-standards) and their Guidance Notes for the scope and requirements of each standard.
 
 **Good International Practice (GIP)** includes participatory approaches, gender-sensitive assessments, and adaptive management strategies to ensure that social impacts are addressed effectively.
 

@@ -1,12 +1,17 @@
 # thematic issues
 
+These discussions connect assessment methods with decisions about project design and implementation. A baseline describes conditions; an impact assessment examines how an activity could change them; follow-up asks whether the response worked for the people affected. The newer [case studies](https://applied-anthro.com/case-studies/index.html) develop those connections without requiring their maps and application code to be copied into this repository.
+
 *  [`social impact assessment`](./social-impact-assessment/README.md)
     - [`methods / field implementation protocols`](./social-impact-assessment/methodology/README.md)
 *  [`baseline surveys`](./social-impact-assessment/baseline-surveys/README.md)<!--*  [`public consultation and disclosure`](./public-consultation-and-disclosure/README.md)-->
 *  [`migration management`](./migration/README.md)
 *  [`fpic`](./fpic/FPIC_definitions.md)
-<!--
 *  [`involuntary resettlement`](./involuntary-resettlement/README.md)
+
+The [discussion of safeguard delivery](https://applied-anthro.com/case-studies/social-risk/safeguard-delivery.html) follows the difference between a plan, a delivered measure, and an outcome that affected people can use. Its Sakhalin, Maldives, Tripura, Nikachhu, and Tanimbar cases examine community authority, services, and implementation choices; reported findings and open questions remain distinct.
+
+<!--
 *  [`cultural heritage`](./cultural-heritage/README.md)
 *  [`cumulative impacts`](./cumulative-impacts/cumulative-impacts_briefing-note.md)
 *  [`country profiles`](./country-profiles/README.md)

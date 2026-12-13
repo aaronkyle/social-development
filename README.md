@@ -6,7 +6,7 @@
 >
 > This repository began as an effort to make my discussions and writing on social development easy to access and share. Years later, I am moving beyond primarily authoring text discussions and increasingly working with interactive data and visualizations.
 >
-> Most of that work will now be developed in the application that powers applied-anthro.com. I will attempt to keep this GitHub repository updated to reflect important changes made there, but the content of the two sites will continue to diverge. Interactive features also do not always translate into GitHub page previews, which restrict JavaScript execution for security reasons.
+> Most of that work is developed in the application that powers applied-anthro.com. The discussions here receive selective text and reference updates from that work, while retaining this repository's organization and earlier writing. Maps, interactive analyses, and document collections are linked where they help explain a discussion; their application code and source files do not need to be duplicated here.
 >
 > This repository will remain a useful companion and historical record, but applied-anthro.com should be treated as the current version of the work.
 

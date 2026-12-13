@@ -1,5 +1,7 @@
 # ADB Implementation Resources
 
+ADB's [Environmental and Social Framework](https://www.adb.org/documents/environmental-social-framework) took effect on 1 January 2026, with [transition arrangements](https://www.adb.org/who-we-are/environmental-social-requirements/environmental-social-framework/faqs) for operations governed by the 2009 Safeguard Policy Statement. The earlier handbooks below retain their dates and framework context; do not assume that an SPS sourcebook describes the ESF requirements. The [ADB resource catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_adb.html) supports thematic and edition-based source review.
+
 <p>&nbsp;</p>
 
 <!--

@@ -5,9 +5,13 @@
 
 Investments of the Asian Development Bank must accord with the [ADB Charter](http://www.adb.org/documents/agreement-establishing-asian-development-bank-adb-charter "*Agreement Establishing the Asian Development Bank*, 1965"), which defines as the bank's purpose "to foster economic growth and co-operation in the region of Asia and the Far East... and to contribute to the acceleration of the process of economic development of the developing member countries in the region, collectively and individually."
 
-Investment decisions are made in deference to internal strategies for reaching developmental targets, and their implementation is guided by ADB's [Regulations of Ordinary and Special Operations (OCR regulations)](http://www.adb.org/site/funds/ocr) as well as by  [a series of operational policies](https://www.adb.org/documents/operations-manual).  [Social Policy](#adb-social-policy), in this context, is defined with respect to specific dimensions of ADB work, e.g. governance and anti-corruption.  Client obligations to avoid and mitigate social and environmental risks are specified in the ADB's **[Safeguard Policy Statement](#adb-safeguards-policy)**.
+Investment decisions are made in deference to internal strategies for reaching developmental targets, and their implementation is guided by ADB's [Regulations of Ordinary and Special Operations (OCR regulations)](http://www.adb.org/site/funds/ocr) as well as by  [a series of operational policies](https://www.adb.org/documents/operations-manual).  [Social Policy](#adb-social-policy), in this context, is defined with respect to specific dimensions of ADB work, e.g. governance and anti-corruption. Client obligations to avoid and mitigate social and environmental risks need to be read under the framework applicable to the operation: the **Environmental and Social Framework (ESF)** or the earlier **[Safeguard Policy Statement](#adb-safeguards-policy)**.
+
+**December 2026 update:** ADB's [ESF](https://www.adb.org/documents/environmental-social-framework) became effective on 1 January 2026. ADB's [transition guidance](https://www.adb.org/who-we-are/environmental-social-requirements/environmental-social-framework/faqs) retains the SPS for projects approved, or with concept notes approved, before that date; the ESF applies to new projects whose concept notes are approved after its effective date. Keep the governing edition with the project record when comparing requirements.
 
 ## The ADB Operations Manual (OM)
+
+The table below preserves the earlier Operations Manual index and its issue dates. Use ADB's [maintained manual](https://www.adb.org/documents/operations-manual) and the [expanded discussion](https://applied-anthro.com/social-policy/social-policy_adb.html) to follow subsequent changes. The Charter, institutional strategies, operational procedures, and borrower requirements each have their own roles and revision histories.
 
 The ADB [Operations Manual (OM)](http://www.adb.org/documents/operations-manual) collects operational policies known as [Bank Policies (BPs)](# "short, focused statements defining borrower and client obligations") that follow from ADB Charter, regulations of the [ADF](http://www.adb.org/site/adf/main) and [OCR](http://www.adb.org/site/funds/ocr), as well as [other operational policies and strategies](http://www.adb.org/about/other-operational-policies-and-strategies) adopted by the [ADB Board of Directors](http://www.adb.org/about/board-directors). The OM also includes [Operational Procedures (OPs)](# "procedural requirements for ABD staff and guidance on policy implementation") that spell out procedural requirements and guidance on policy implementation.
 
@@ -282,7 +286,9 @@ The ADB [Operations Manual (OM)](http://www.adb.org/documents/operations-manual)
 Social policy at the Asian Development Bank can be conceptually divided into two groups:
 
 1. **[safeguard policies](#adb-safeguards-policy)**, which seek to avoid, minimise, or mitigate adverse impacts of ADB operations <!-- one clause elaboration-->,<br /> - and - <br />
-2. **[aspirational / developmental policies](#adb-development-policy)**, which articulate the ABD's aspirational notion of 'social development' and specify how these aims can be realized in practice.
+2. **[aspirational / developmental policies](#adb-development-policy)**, which articulate the ADB's aspirational notion of 'social development' and specify how these aims can be realized in practice.
+
+This is a distinction between areas of policy, rather than a division into mandatory and optional work. Development aims can be accompanied by required analysis, procedures, and project commitments. The newer [ADB discussion](https://applied-anthro.com/social-policy/social-policy_adb.html) follows that relationship alongside the evolution of the safeguards.
 
 <a name="adb-safeguards-policy"></a>
 
@@ -293,7 +299,7 @@ Social policy at the Asian Development Bank can be conceptually divided into two
 In 2009, the Asian Development Bank adopted its *[Safeguard Policy Statement (SPS)](http://www.adb.org/site/safeguards/policy-statement)*. The SPS defines safeguard principles and outlines implementation and delivery processes for safeguard policy compliance. <sup><a href="http://www.adb.org/site/safeguards/main">ref</a></sup> ADB clients are obligated to avoid, where possible, and mitigate, where inevitable, associated social and environmental risks per SPS specification.
 
 <div class="well">
-<p><strong>Current Safeguard Policy Framework</strong></p>
+<p><strong>2009 SPS and the earlier safeguards manual</strong></p>
 <ul>
 <li><em><a href="http://www.adb.org/sites/default/files/institutional-document/32056/safeguard-policy-statement-june2009.pdf">Safeguard Policy Statement</a></em> (Jun 2009) | <sup><a href="http://www.adb.org/documents/safeguard-policy-statement">ADB SPS website</a></sup></li>
 <li><em><a href="http://www.adb.org/sites/default/files/institutional-document/31483/om-f1-20131001.pdf">Operational Manual Section F1</a></em> (2013)</li>

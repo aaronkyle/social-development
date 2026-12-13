@@ -2,9 +2,11 @@ I initially uploaded to this repository a few spreadsheet files of bibliographic
 
 In an attempt to make my work as broadly-accessible as possible (while still retaining some control over the content of the files I curate), I am experimenting with other forms of data management.
 
-I am currently using Google Spreadsheets to share and manage permissions for my reference documents. I do not view this as an ideal solution, and to help make my work better accessible (as well as to make it easier for people to share back with me their changes or contributions), I will make periodic dumps of the Google Spreadsheet, which I will upload here.
+The Google Spreadsheets below record an earlier stage of that work. The [resource catalogue](https://applied-anthro.com/ifi-implementation-resources/index.html) and references beside the newer discussions now provide another way into the material. A citation should identify the author, title, edition or date, and relevant page or section; use the publisher's record or document address where available.
 
-Please refer to the following Google Spreadsheets pages to see my work in progress:
+A short source link can point to the relevant discussion and its document controls, for example [Sources: Tanimbar methods and evidence](https://applied-anthro.com/case-studies/tanimbar/methods-and-sources.html). Retained copies keep their own access permissions. Linking a reference does not authorize publication of its original file, and a newer publication should not silently replace the edition cited in an older analysis.
+
+The following Google Spreadsheets retain the earlier bibliographic work:
 
 
 ### global bibliographies and literature reviews

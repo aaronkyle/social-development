@@ -10,8 +10,8 @@
 The Bank's [ESF resources](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources) include borrower Guidance Notes, good practice notes, and templates. These support implementation; they are not themselves World Bank policy. Keep that distinction when reading the historical sourcebooks below. The [World Bank policy discussion](../social-policy/social-policy_world-bank.md) provides the policy context. The [website catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_world-bank.html) provides a wider source register.
 
 * Haughton, J., & Khandker, S. R. (2009). [*Handbook on Poverty and Inequality*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/488081468157174849/handbook-on-poverty-and-inequality). Washington, DC: World Bank.
-* World Bank. (n.d.). [*Poverty Reduction Strategy Sourcebook*](https://web.archive.org/web/20040404012816/http://www.worldbank.org/poverty/strategies/sourctoc.htm). Historical web collection, captured 4 April 2004; earlier working chapters and web editions are distinct from the published volumes.<!-- - *[printable versions of the sourcebook chapters](http://web.worldbank.org/WBSITE/EXTERNAL/TOPICS/EXTPOVERTY/EXTPRS/0,,contentMDK:22404376~pagePK:210058~piPK:210062~theSitePK:384201~isCURL:Y,00.html) -->
-* Klugman, J. (Ed.). (2002). *A Sourcebook for Poverty Reduction Strategies*. [Volume 1: Core Techniques and Cross-Cutting Issues (PDF)](https://documents.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf); [Volume 2: Macroeconomic and Sectoral Approaches (PDF)](https://documents1.worldbank.org/curated/en/681651468147315119/pdf/298000v-2.pdf). Washington, DC: World Bank.
+* World Bank. (n.d.). [*Poverty Reduction Strategy Sourcebook*](https://web.archive.org/web/20040404012816id_/http://www.worldbank.org/poverty/strategies/sourctoc.htm). Historical web collection, captured 4 April 2004; earlier working chapters and web editions are distinct from the published volumes.<!-- - *[printable versions of the sourcebook chapters](http://web.worldbank.org/WBSITE/EXTERNAL/TOPICS/EXTPOVERTY/EXTPRS/0,,contentMDK:22404376~pagePK:210058~piPK:210062~theSitePK:384201~isCURL:Y,00.html) -->
+* Klugman, J. (Ed.). (2002). *A Sourcebook for Poverty Reduction Strategies*. [Volume 1: Core Techniques and Cross-Cutting Issues (PDF)](https://documents1.worldbank.org/curated/en/156931468138883186/pdf/2980000182131497813.pdf); [Volume 2: Macroeconomic and Sectoral Approaches (PDF)](https://documents1.worldbank.org/curated/en/681651468147315119/pdf/298000v-2.pdf). Washington, DC: World Bank.
 * World Bank. (n.d.). [*Social Accountability Sourcebook*](https://web.archive.org/web/20160331010810/http://www.worldbank.org/socialaccountability_sourcebook/). Archived web collection, captured 31 March 2016.<!--- *[printable versions of the sourcebook chapters](http://www.worldbank.org/socialaccountability_sourcebook/backgroundDocs/printversions.html)*    -->
 * Khandker, S. R., Koolwal, G. B., & Samad, H. A. (2010). [*Handbook on Impact Evaluation: Quantitative Methods and Practices*](https://openknowledge.worldbank.org/handle/10986/2693). Washington, DC: World Bank.<!--    - *[data files](http://econ.worldbank.org/WBSITE/EXTERNAL/EXTDEC/EXTRESEARCH/0,,contentMDK:22335540~pagePK:64214825~piPK:64214943~theSitePK:469382,00.html)*    -->
 * World Bank. (1996). [*The World Bank Participation Sourcebook*](https://documents1.worldbank.org/curated/en/289471468741587739/pdf/The-World-Bank-participation-sourcebook.pdf). Washington, DC: World Bank (PDF).<!--| [PDF](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwjtgsvzmPrMAhVGPz4KHZkDDmIQFggdMAA&url=http%3A%2F%2Fwww-wds.worldbank.org%2Fservlet%2FWDSContentServer%2FIW3P%2FIB%2F1996%2F02%2F01%2F000009265_3961214175537%2FRendered%2FPDF%2Fmulti_page.pdf&usg=AFQjCNF1NGVYxRx0gtS1HVFFKiaM_uP02w) | [ALT](http://www-wds.worldbank.org/external/default/WDSContentServer/WDSP/IB/1996/02/01/000009265_3961214175537/Rendered/PDF/multi_page.pdf)-->
@@ -84,9 +84,23 @@ To guide clients and World Bank staff in their use of the [Environmental and So
 
 * World Bank. (n.d.). [*Environmental and Social Framework Resources: Guidance Notes for Borrowers*](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources). Guidance for ESS1–ESS10; the collection also links good practice notes, templates, translations, and revisions.
 
+* World Bank. (2026, May). [*Youth Inclusion and Job Creation: Leveraging ESF Entry Points*](https://thedocs.worldbank.org/en/doc/4a58f03d04cdd04dd0bdcdb32e60c70b-0290012026/original/ESF-Good-Practice-Note-on-Youth-Jobs-and-Inclusion.pdf). Good Practice Note, first edition (PDF).
+
+* World Bank. (2025, December). [*Managing the Risks of Projects Involving Protected and Conserved Areas*](https://thedocs.worldbank.org/en/doc/345f6737b55b565433d838862b5d56f9-0290012026/original/pca-gpn-with-annexes-i-iii.pdf). Good Practice Note, first edition, with Annexes I–III (PDF). Replaces the January 2025 interim note; [further annexes](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources) accompany the note.
+
+* World Bank. (2021, June). [*Assessing and Managing the Risks of Adverse Impacts on Communities from Project-Related Labor Influx*](https://thedocs.worldbank.org/en/doc/fc074f5b6cc1621dc65675bf83c9d0b8-0290032021/original/ESF-Labor-Influx-Good-Practice-Note.pdf). Good Practice Note, second edition (PDF).
+
+* World Bank. (2021, June). [*Water Use*](https://thedocs.worldbank.org/en/doc/1705244180e2f487ed86b4d74b1a4542-0290032021/original/ESF-Water-Use-Good-Practice-Note.pdf). Good Practice Note, first edition (PDF).
+
+* World Bank. (2020). [*Good Practice Note on Dam Safety*](https://documents1.worldbank.org/curated/en/376861619156795223/pdf/Good-Practice-Note-on-Dam-Safety.pdf). Risk assessment, review and management through the dam life cycle (PDF).
+
+* World Bank. (2019, October). [*Non-Discrimination: Sexual Orientation and Gender Identity (SOGI)*](https://thedocs.worldbank.org/en/doc/590671570796800429-0290022020/original/GoodPracticeNoteSOGI.pdf). Good Practice Note, first edition (PDF).
+
+* World Bank. (2019, October). [*Road Safety*](https://thedocs.worldbank.org/en/doc/648681570135612401-0290022019/original/GoodPracticeNoteRoadSafety.pdf). Good Practice Note, first edition (PDF).
+
 * World Bank. (2022, October). [*Addressing Sexual Exploitation and Abuse and Sexual Harassment (SEA/SH) in Investment Project Financing Involving Major Civil Works*](https://documents1.worldbank.org/curated/en/099430304232515972/pdf/IDU-0df177e9-284c-4850-bdf5-10a5cb6607b3.pdf). Good Practice Note, third edition (PDF). Replaces the earlier 2018 GBV note in this list.
 * World Bank. (2022, September). [*Addressing Sexual Exploitation and Abuse and Sexual Harassment (SEA/SH) in Human Development Operations*](https://thedocs.worldbank.org/en/doc/0e0825d39c28f61080380c6be9c40811-0290032022/original/SEA-SH-GPN-for-HD-Operations-CESSO-Issue-Version-September-26-2022.pdf). Good Practice Note (PDF).
-* World Bank. (2018, October). [*Assessing and Managing the Risks and Impacts of the Use of Security Personnel*](https://pubdocs.worldbank.org/en/692931540325377520/2018-ESF-GPN-Security-Personnel.pdf). Good Practice Note, first edition (PDF).
+* World Bank. (2018, October). [*Assessing and Managing the Risks and Impacts of the Use of Security Personnel*](https://thedocs.worldbank.org/en/doc/692931540325377520-0240012018/original/ESFGoodPracticeNoteSecurityPersonnel.pdf). Good Practice Note, first edition (PDF).
 * World Bank. (2018, June). [*Non-Discrimination and Disability*](https://thedocs.worldbank.org/en/doc/34656743d7bfa71a4664b70368a2ca3b-0290012025/original/ESF-Good-Practice-Note-Disability-English.pdf). Good Practice Note, first edition (PDF).
 * World Bank. (2018, June). [*Third Party Monitoring*](https://documents1.worldbank.org/curated/en/578001530208566471/Good-Practice-Note-Third-Party-Monitoring.pdf). Good Practice Note, first edition (PDF).
 
@@ -103,7 +117,7 @@ The [ESF resources page](https://www.worldbank.org/en/projects-operations/enviro
 
 * World Bank. (2024, July). [*Environmental and Social Commitment Plan (ESCP) Template*](https://thedocs.worldbank.org/en/doc/00ff273a9a4e75b975f4a63118c2af5c-0290012024/original/General-ESCP-Template-July-2024-FINAL-ext.docx). Word template.
 * World Bank. (2023, November). [*Grievance Mechanism Checklist*](https://thedocs.worldbank.org/en/doc/b684199beada4d6602e537f18b847464-0290012023/original/Grievance-Mechanism-Checklist-Nov-2023.pdf). PDF.
-* World Bank. (n.d.). [*Labor Management Procedures Template*](https://pubdocs.worldbank.org/en/755121538513950752/Labor-Management-Procedures.docx). Word template; listed on the [ESF resources page](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources).
+* World Bank. (n.d.). [*Labor Management Procedures Template*](https://thedocs.worldbank.org/en/doc/755121538513950752-0290022018/original/ESFLaborManagementProceduresTemplate.docx). Word template; listed on the [ESF resources page](https://www.worldbank.org/en/projects-operations/environmental-and-social-framework/brief/environmental-and-social-framework-resources).
 * World Bank. (2023, November). [*Stakeholder Engagement Plan (SEP) Template for Substantial Risk and High Risk Projects*](https://thedocs.worldbank.org/en/doc/1c4a63fdbac0b98a1f80deb9becefe2d-0290012023/original/SEP-Template-for-H-S-Risk-Projects-Nov-2023.pdf). PDF.
 * World Bank. (2023, November). [*Stakeholder Engagement Plan (SEP) Template for Moderate Risk Projects*](https://thedocs.worldbank.org/en/doc/fc2a81685b3c223032ff45047a56af67-0290012023/original/SEP-Simplified-Template-Final-Nov-2023.docx). Word template.
 
@@ -114,13 +128,29 @@ The [ESF resources page](https://www.worldbank.org/en/projects-operations/enviro
 * Stakeholder Engagement Plan Template ([English](http://pubdocs.worldbank.org/en/909361530209278896/ESF-Template-ESS10-SEP-June-2018.pdf), [Arabic](http://pubdocs.worldbank.org/en/112371545931927408/ESF-Template-ESS10-arabic.docx), [Chinese](http://pubdocs.worldbank.org/en/789431545931946405/ESF-Template-ESS10-chinese.docx), [French](http://pubdocs.worldbank.org/en/555091545931961298/ESF-Template-ESS10-french.docx), [Portuguese](http://pubdocs.worldbank.org/en/476431554483001009/ESF-Template-ESS10-Portuguese.docx), [Russian](http://pubdocs.worldbank.org/en/422831545931997817/ESF-Templates-ESS10-russian.docx),[ Spanish](http://pubdocs.worldbank.org/en/384171545931978122/ESF-Template-ESS10-spanish.doc))
 -->
 
+* World Bank. (n.d.). [*Environmental and Social Management Framework Template for Low to Moderate Risk Projects*](https://thedocs.worldbank.org/en/doc/8206c4012b465694f8a985ad48a37c9f-0290042023/original/ESMF-Template-Low-Moderate-Risk-Final.docx). Word template, with [companion annexes](https://thedocs.worldbank.org/en/doc/b5928338c858d85e3c87c5d19a975e11-0290042023/original/ESMF-Template-Annexes-for-Low-Moderate-Risk.docx) and [preparation tip sheet](https://thedocs.worldbank.org/en/doc/191eb124c2e5f0e54aa2a42ff8349f74-0290042023/original/ESMF-Template-Tipsheet-for-Low-Moderate-Risk.docx).
+
+* World Bank. (n.d.). [*Resettlement Policy Framework Template for Low or Moderate Risk Projects*](https://thedocs.worldbank.org/en/doc/4c3490bd9a2b51538ca148b091154de9-0290042023/original/RPFtemplateFinal.doc). Word template.
+
+* World Bank. (2023, November). [*Tip Sheet on How to Prepare Stakeholder Engagement Plans According to Risk Levels*](https://thedocs.worldbank.org/en/doc/911695c116a5025365e55ebbe586396b-0290012023/original/SEPTipsheetFinal-Nov-2023.docx). Word document.
+
+* World Bank. (2023, November). [*Tip Sheet on Conducting Meaningful Stakeholder Engagement throughout the Project Cycle*](https://thedocs.worldbank.org/en/doc/c26d1ae6a1bc501b8d67110f3dbf93cb-0290012023/original/Tip-Sheet-on-Stakeholder-Engagement-Project-Cycle-Nov-2023-Clean.pdf). PDF.
+
+## Evaluation Resources
+
+* Gertler, P. J., Martinez, S., Premand, P., Rawlings, L. B., & Vermeersch, C. M. J. (2016). [*Impact Evaluation in Practice*](https://openknowledge.worldbank.org/handle/10986/25030). Second edition. Washington, DC: World Bank and Inter-American Development Bank.
+
+* Ravallion, M. (1999, July). [*The Mystery of the Vanishing Benefits: Ms. Speedy Analyst’s Introduction to Evaluation*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/174131468741304337). Policy Research Working Paper 2153. Historical evaluation guide retained from the earlier HTML page.
+
+* World Bank. (n.d.). [*Poverty Monitoring and Evaluation for Poverty Reduction Strategies*](https://web.archive.org/web/20110510061849id_/http://siteresources.worldbank.org/INTPRS1/Resources/Presentations/pmeprsnt.pdf). Historical training presentation (archived PDF), captured 10 May 2011; publication date not verified.
+
 ## Additional Resources
 
 * World Bank. (n.d.). [*Poverty and Inequality Platform*](https://pip.worldbank.org/home). [Methodology handbook](https://datanalytics.worldbank.org/PIP-Methodology/); living data service.
 * World Bank. (n.d.). [*World Development Indicators*](https://datatopics.worldbank.org/world-development-indicators/user-guide.html). User guide and [DataBank](https://databank.worldbank.org/source/world-development-indicators); living data service.
 * World Bank. (n.d.). [*Indicators API: Developer Information*](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589-developer-information). API documentation; related [data resources](../data/README.md).
 
-* World Bank Group. (2007; sector editions vary). [*Environmental, Health, and Safety Guidelines*](https://www.ifc.org/en/insights-reports/2000/general-environmental-health-and-safety-guidelines). General Guidelines and industry-sector guidance hosted by IFC.
+* World Bank Group. (2007; sector editions vary). [*Environmental, Health, and Safety Guidelines*](https://www.ifc.org/en/insights-reports/general-environmental-health-and-safety-guidelines). General Guidelines and industry-sector guidance hosted by IFC.
 
 <!--
 **Archived information:**

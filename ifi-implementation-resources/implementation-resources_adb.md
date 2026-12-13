@@ -22,15 +22,53 @@ Indigenous Peoples [[PDF]](http://www.adb.org/Documents/Guidelines/IndigenousPeo
 
 * ADB. (n.d.). [*Environmental and Social Standards (ESSs): Guidance Notes*](https://www.adb.org/documents/series/environmental-social-standards-ess-guidance-notes). Collection of working guidance notes for the ESF; consult each note for its date and revision.
 
+#### ESF guidance notes
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 1: Assessment and Management of Environmental and Social Risks and Impacts - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-1-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 2: Labor and Working Conditions - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-2-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 3: Resource Conservation and Pollution Prevention - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-3-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 4: Health, Safety, and Security - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-4-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 5: Land Acquisition and Land Use Restriction - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-5-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 6: Biodiversity and Sustainable Natural Resources Management - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-6-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 7: Indigenous Peoples - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-7-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 8: Cultural Heritage - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-8-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 9: Climate Change - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-9-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Environmental and Social Standard (ESS) 10: Stakeholder Engagement and Information Disclosure - Guidance Note*](https://www.adb.org/documents/environmental-social-standard-ess-10-guidance-note). Working guidance note for the ESF.
+
+* ADB. (2025, December). [*Financial Intermediaries and Corporate Finance: Guidance Note*](https://www.adb.org/documents/financial-intermediaries-corporate-finance-guidance-note). Guidance on ESF Part IV, Sections J and K.
+
+#### Further practice guidance
+
+* ADB. (2025, July). [*Managing Grievances: Good Practice Note*](https://www.adb.org/publications/managing-grievances-good-practice-note).
+
+* ADB. (2024, May). [*Gender Equality and Disability Inclusion: Guidelines to Address the Specific Needs of Women and Girls with Disabilities*](https://www.adb.org/publications/gender-equality-disability-inclusion-guidelines).
+
+* ADB. (2023, December). [*Integrating Sexual Exploitation, Abuse, and Harassment Reporting and Case Handling into Project Grievance Redress Mechanisms: Good Practice Note for ADB-Financed Projects with Civil Works*](https://www.adb.org/publications/seah-reporting-good-practice-note).
+
+* ADB. (2023, April). [*Good Practice Note on Addressing Sexual Exploitation, Abuse, and Harassment in ADB-Financed Projects with Civil Works*](https://www.adb.org/documents/good-practice-seah-adb-financed-projects).
+
+#### Earlier handbooks and sourcebooks
+
 * ADB. (2003). [*ADB Environmental Assessment Guidelines*](https://www.adb.org/documents/adb-environmental-assessment-guidelines).<!--[[PDF]](http://www.adb.org/documents/guidelines/environmental_assessment/)-->
 * ADB. (2012, December). [*Environment Safeguards: A Good Practice Sourcebook*](https://www.adb.org/documents/environment-safeguards-good-practice-sourcebook). Draft working document; accompanies the 2009 Safeguard Policy Statement.
 * ADB. (1998). [*Handbook on Resettlement: A Guide to Good Practice*](https://www.adb.org/documents/handbook-resettlement-guide-good-practice).
 * ADB. (2012, November). [*Involuntary Resettlement Safeguards: A Planning and Implementation Good Practice Sourcebook*](https://www.adb.org/documents/involuntary-resettlement-safeguards-planning-and-implementation-good-practice-sourcebook-d). Draft working document; accompanies the 2009 Safeguard Policy Statement.
 * ADB. (2013, June). [*Indigenous Peoples Safeguards: A Planning and Implementation Good Practice Sourcebook*](https://www.adb.org/documents/indigenous-peoples-safeguards-planning-and-implementation-good-practice-sourcebook). Revised draft working document; accompanies the 2009 Safeguard Policy Statement.
 * ADB. (2012). [*Handbook on Poverty and Social Analysis: A Working Document*](https://www.adb.org/documents/handbook-poverty-and-social-analysis-working-document).
+* ADB. (2007). [*Handbook on Social Analysis: A Working Document*](https://www.adb.org/sites/default/files/institutional-document/32596/files/social-analysis-handbook.pdf). Earlier handbook (PDF), retained separately from the 2012 poverty and social-analysis handbook.
+
 * ADB. (2012). [*Strengthening Participation for Development Results: An Asian Development Bank Guide to Participation*](https://www.adb.org/documents/strengthening-participation-development-results-asian-development-bank-guide-participation).
 * ADB. (2014). [*Guidance Note: Poverty and Social Dimensions of Urban Projects*](https://www.adb.org/documents/guidance-note-poverty-and-social-dimensions-urban-projects).
-* ADB. (n.d.). *Implementation Notes on Public Consultation and Disclosure*. Reference retained from the original list; publication identity and link remain unresolved.
+* ADB. (n.d.). [*Public Consultation and Information Disclosure*](https://web.archive.org/web/20070624111203id_/http://adb.org/Documents/Guidelines/Environmental_Assessment/Public_Consultation_Information_Disclosure.pdf). Historical environmental-assessment guidance chapter, archived 24 June 2007; earlier listed here as “Implementation Notes on Public Consultation and Disclosure.”
 * White, H., & Raitzer, D. A. (2017). [*Impact Evaluation of Development Interventions: A Practical Guide*](https://www.adb.org/publications/impact-evaluation-development-interventions-practical-guide). Manila: ADB.<!--| [PDF](https://www.adb.org/sites/default/files/publication/392376/impact-evaluation-development-interventions-guide.pdf)-->
 * ADB. (2020, October). [*Guidelines for Preparing and Using a Design and Monitoring Framework: Sovereign Operations and Technical Assistance*](https://www.adb.org/documents/guidelines-preparing-design-and-monitoring-framework).
 
@@ -115,3 +153,7 @@ Related checklists and indicators:
 from The International Network on Displacement and Resettlement  www.displacement.net 1
 ](http://indr.org/wp-content/uploads/2013/02/INDR-COMMENTS-ON-ESS5-GUIDANCE-NOTES.pdf)
 --->
+
+### Training Tools
+
+* ADB & International Organization for Migration (IOM). (2009, October). [*For Life, With Love: Training Tool for HIV Prevention and Safe Migration in Road Construction Settings and Affected Communities*](https://www.adb.org/publications/life-love-training-tool-hiv-prevention-and-safe-migration-road-construction-settings). Historical training package retained from the earlier HTML page; the publisher page provides PDF and ePub editions.

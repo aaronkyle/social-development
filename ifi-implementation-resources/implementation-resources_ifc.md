@@ -5,6 +5,18 @@
 
 The [IFC policy discussion](../social-policy/social-policy_ifc.md) sets out the policy context. The [IFC resource catalogue](https://applied-anthro.com/ifi-implementation-resources/implementation-resources_ifc.html) brings these and other publications together. Keep the policy edition separate from the date of implementation guidance: the 2023 resettlement handbook explains practice under PS5; it is not a new edition of that Performance Standard.
 
+* IFC. (2025). [*Environmental and Social Review Procedures Manual*](https://www.ifc.org/en/insights-reports/2025/environmental-and-social-review-procedures-manual). Staff procedures for E&S review and supervision of direct, intermediary, upstream and advisory projects.
+
+* IFC. (2024). [*Investing for Inclusion: Exploring a Disability Lens*](https://www.ifc.org/en/insights-reports/2024/investing-for-inclusion-exploring-a-disability-lens). Practical guide for disability-inclusive investment.
+
+* IFC, British International Investment (BII), & FMO. (2024). [*Inclusive Business Investing Guide*](https://www.ifc.org/en/insights-reports/2024/inclusive-business-investing-guide). Guidance on identifying and managing investments that benefit low-income people.
+
+* IFC, EBRD, & KfW. (2023). [*Good Practice Handbook on Post-construction Bird and Bat Fatality Monitoring for Onshore Wind Energy Facilities in Emerging Market Countries*](https://www.ifc.org/en/insights-reports/2023/bird-bat-fatality-monitoring-onshore-wind-energy-facilities). Publisher page includes the handbook and spreadsheet decision-support tools.
+
+* IFC. (2023, September). [*Advancing UN Sustainable Development Goals through IFC’s Environmental, Social, and Governance Standards*](https://www.ifc.org/en/insights-reports/2023/advancing-sdgs-through-ifc-esg-standards). Private-sector guide; the supporting dataset remains a linked publisher resource.
+
+* IFC, CDC Group, EBRD, & UK Department for International Development (DFID). (2018, December). [*Managing Risks Associated with Modern Slavery*](https://www.ifc.org/en/insights-reports/2018/publications-gpn-modernslavery). Good Practice Note prepared by Ergon Associates and the Ethical Trading Initiative; covers due diligence and supply-chain risks.
+
 * International Finance Corporation (IFC). (2023). [*Good Practice Handbook: Land Acquisition and Involuntary Resettlement*](https://www.ifc.org/en/insights-reports/2023/handbook-land-acquisition-and-involuntary-resettlement). The 2002 resettlement action planning handbook below remains a separate historical publication.
 
 * IFC. (2007). [*Stakeholder Engagement: A Good Practice Handbook for Companies Doing Business in Emerging Markets*](https://www.ifc.org/en/insights-reports/2000/publications-handbook-stakeholderengagement--wci--1319577185063).
@@ -146,9 +158,9 @@ This Good Practice Note supports the private sector in the fight against modern 
 
 * IFC. (2009, September). [*Addressing Grievances from Project-Affected Communities: Guidance for Projects and Companies on Designing Grievance Mechanisms*](https://www.ifc.org/en/insights-reports/2000/publications-gpn-grievances). Good Practice Note 7.
 * IFC & European Bank for Reconstruction and Development (EBRD). (2009). [*Workers’ Accommodation: Processes and Standards*](https://www.ifc.org/en/insights-reports/2000/publications-gpn-workersaccommodation). Guidance Note.
-* IFC. (2008, September). [*Labor Toolkit: A Practical Screening and Due Diligence Tool for Project Review*](https://web.archive.org/web/20110810020910/http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_LaborToolkit/$FILE/Labor+Toolkit.pdf). Version 2. Historical archived reference, captured 10 August 2011.
+* IFC. (2008, September). [*Labor Toolkit: A Practical Screening and Due Diligence Tool for Project Review*](https://web.archive.org/web/20110810020910id_/http://www.ifc.org/ifcext/sustainability.nsf/AttachmentsByTitle/p_LaborToolkit/$FILE/Labor+Toolkit.pdf). Version 2. Historical archived reference, captured 10 August 2011.
 * IFC. (2015). [*Environmental and Social Management System Implementation Handbook: General*](https://www.ifc.org/en/insights-reports/2015/publications-handbook-esms-general). Version 2.1 (November 2015); the publisher page also links sector handbooks and translated editions.
-* IFC. (2025). [*ESMS Self-Assessment and Improvement Guide*](https://www.ifc.org/content/dam/ifc/doc/2025/esms-self-assessment-en-2025.xlsx). Updated workbook (Excel). Earlier edition: version 2.3 (October 2015).
+* IFC. (2025). [*ESMS Self-Assessment and Improvement Guide*](https://www.ifc.org/content/dam/ifc/doc/2025/esms-self-assessment-en-2025.xlsx). Updated workbook (Excel). Earlier edition: [version 2.3 (October 2015), archived 28 May 2024](https://web.archive.org/web/20240528011033id_/https://www.ifc.org/content/dam/ifc/doc/mgrt/esms-self-assessment-v23-en.pdf).
 * IFC. (2025, August). [*Environmental and Social Management System Toolkit: General*](https://www.ifc.org/content/dam/ifc/doc/2025/esms-toolkit-general-2025.pdf). Updated toolkit (PDF). Earlier [2015 edition, World Bank repository record](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/794121486383424061).
 
 <!--
@@ -180,14 +192,28 @@ The ESMS Implementation Handbook is for firms who wish to implement a management
 ](https://www.ifc.org/wps/wcm/connect/topics_ext_content/ifc_external_corporate_site/sustainability-at-ifc/publications/publications_handbook_esms-healthcarefacilities)
 -->
 
+* IFC. (2025). [*ESMS Risk Identification Tool*](https://www.ifc.org/content/dam/ifc/doc/2025/esms-risk-identification-tool-2025.xlsx). Excel workbook accompanying the ESMS handbook and toolkit.
+
+* IFC. (n.d.). [*Environmental and Social Management System Diagnostic Tool for Financial Institutions*](https://www.ifcesmsdiagnostic.org/). Online self-assessment tool; registration may be required.
+
 ## Industry Standards
 
-* World Bank Group. (2007; sector editions vary). [*Environmental, Health, and Safety Guidelines*](https://www.ifc.org/en/insights-reports/2000/general-environmental-health-and-safety-guidelines). General Guidelines and industry-sector guidance hosted by IFC; check the date of the applicable sector document.<!--| [русский](http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines_Russian) | [简体中文](http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines_Chinese)-->
+* World Bank Group. (2007; sector editions vary). [*Environmental, Health, and Safety Guidelines*](https://www.ifc.org/en/insights-reports/general-environmental-health-and-safety-guidelines). General Guidelines and industry-sector guidance hosted by IFC; check the date of the applicable sector document.<!--| [русский](http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines_Russian) | [简体中文](http://www.ifc.org/ifcext/sustainability.nsf/Content/EHSGuidelines_Chinese)-->
 
 <!--
 * [IFC Guide to Human Rights Impact Assessment and Management (online tool)](http://www.guidetohriam.org/welcome) [(alt link; short PDF intro)](http://www.guidetohriam.org/app/images/documents/Guide%20to%20HRIAM%20booklet%20English.pdf)
 -->
 
+
+* IFC. (2026, May). [*Waste, Reimagined: Practical Guidance for Digitalizing Waste Management*](https://www.ifc.org/en/insights-reports/2026/practical-guidance-for-digitalizing-waste-management). Practical tools for collection, treatment, operational management and community engagement.
+
+* IFC. (2024, October). [*Biodiversity Finance Metrics for Impact Reporting*](https://www.ifc.org/content/dam/ifc/doc/2024/ifc-biodiversity-finance-metrics-for-impact-reporting.pdf). Supplement to the Biodiversity Finance Reference Guide (PDF).
+
+* IFC. (2023, May revision). [*Biodiversity Finance Reference Guide*](https://www.ifc.org/en/insights-reports/2022/biodiversity-finance-reference-guide). Originally published November 2022; revised May 2023.
+
+* IFC. (n.d.). [*Nature-Based Solutions in Cities: Solutions and Examples for Municipalities and the Private Sector*](https://www.ifc.org/content/dam/ifc/doc/2024/nbs-for-cities-solutions-and-examples-for-municipalities-and-private-sector.pdf). Catalogue (PDF).
+
+* IFC. (n.d.). [*Catalogue of Nature-Based Solutions for Infrastructure Projects*](https://www.ifc.org/content/dam/ifc/doc/2024/catalogue-of-nature-based-solutions-for-infrastructure-projects.pdf). Practical examples for water utilities, mining and renewable-energy companies (PDF).
 
 ## Briefing Notes
 
